@@ -13,7 +13,7 @@
 - [x] 전이 평가 세트 2판 ([docs/transfer_set.md](docs/transfer_set.md), [개정 내역](docs/transfer_set_changes.md))과 블라인드 검수 ([검수 결과](results/transfer/review_agreement.md))
 - [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md)), 사후 비교 ([results/exp1/posthoc.md](results/exp1/posthoc.md))
 - [x] 실험 2~4의 Validation 단계: 기준선과 klue/bert-base 비교, 학습량, 확신도와 판단 보류 ([exp2](results/exp2/validation_summary.md), [exp3](results/exp3/summary.md), [exp4](results/exp4/validation_summary.md))
-- [x] 오류 분석 표본 뽑기 ([results/error_analysis/summary.md](results/error_analysis/summary.md)) — 작성자의 '라벨 의심' 판단 대기
+- [x] 오류 분석: 표본 뽑기 ([summary.md](results/error_analysis/summary.md))와 작성자의 '라벨 의심' 판단 ([final.md](results/error_analysis/final.md))
 - [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5): 모든 선택을 동결하고 검수가 끝난 뒤 한 번
 - [ ] 보고서와 발표 자료
 
@@ -27,6 +27,7 @@
 - 실험 3 (Validation 뒤 절반): BERT − 기준선 차이는 1% +0.377, 10% +0.222, 100% +0.108로 Train이 작을수록 크다(가설 3 지지). 단, 1%를 3 에포크로만 학습하면 차이가 +0.171로 줄어, 1% 조건의 이점에는 에포크 수의 영향이 섞여 있다.
 - 실험 4 (Validation): 보정 전 기준선은 과소확신(평균 확신도 − 정확도 −0.066), BERT는 과확신(+0.051)이다. 확률로만 보류하면 두 모델 모두 억양 의존·수사 표현 문장의 보류율이 나머지보다 20%p 이상 높다. 최종 ECE와 기대 비용은 Test에서 낸다.
 - 전이 세트 검수: 작성자와 검수자의 4분류 Cohen's κ는 0.808, 요청 여부 일치율은 91.9%다. 라벨이 다른 16문장은 모두 암시 간접 문장으로, 작성자는 '문맥 의존'으로 두었고 검수자는 요청 13, 진술 3, 판단 불가 4로 봤다. 희망·가능 40쌍과 통제 40문장은 모두 일치해 주 분석에서 빠지는 쌍이 없다.
+- 오류 분석 (Validation): 작성자가 주석 지침과 대조해 3i4K 라벨이 의심된다고 본 비율은 BERT 오류의 35.7% [29.6%, 41.7%], 기준선 오류의 18.4% [13.4%, 23.9%]다. BERT가 남긴 오류일수록 라벨 문제의 비중이 크고(+17.2%p [+9.3, +25.2]), BERT의 라벨 의심 71문장 가운데 60문장은 지침상 라벨에 모델 예측이 들어 있다. 가장 많은 경우는 3i4K가 진술로 단 문장이 지침상 억양 의존으로 보이는 경우다(27문장).
 
 ## 저장소 구조
 
@@ -63,6 +64,7 @@ python -I src/exp2_validation.py         # 실험 2 Validation 단계
 python -I src/exp3_learning_curve.py     # 실험 3 (Validation 절반으로 에포크 선택, 나머지 절반으로 평가)
 python -I src/exp4_calibration.py        # 실험 4 Validation 단계 (온도, ECE, 보류, 비용)
 python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 검토 시트는 저장소 밖에 저장)
+python -I src/error_review.py            # 작성자의 라벨 의심 판단으로 최종 유형 집계 (완료 시트는 --import로 한 번만 읽음)
 ```
 
 모든 결과 파일에는 분할 지문과 결과 지문(SHA-256 앞 16자리)을 남긴다. 분할 지문은 `d1cfefdff50a8fb5`, 학습량 표본 지문은 `f95a072cc9ebe0f3`, 실험 1의 결과 지문은 `e4c0708b684ebdeb`(재실행 일치), BERT 실행의 결과 지문은 `f860fe1f597c866a`다. BERT 체크포인트는 Kaggle 커널 출력(비공개)에 두고, 에포크별 예측과 최고 에포크의 Validation 로짓은 `results/exp2/raw/`에 있다.
@@ -102,5 +104,5 @@ python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 �
 | 역할 | 담당 | 내용 |
 | --- | --- | --- |
 | 기획, 문장·라벨 확정, 결과 해석 | 송용휘 | 연구 질문과 가설 결정, 전이 세트 확정, 오류 유형 판단, 결론 |
-| 전이 세트 검수 | 검수자 1명 (동의 후 기재) | 문장만 보고 독립적으로 라벨링 |
+| 전이 세트 검수 | 이하서 (기재 동의) | 정답을 보지 않고 문장만 보고 독립적으로 라벨링 |
 | 코드·문서 초안 | Claude (생성형 AI) | 위 'AI 사용 기록'의 범위 |
