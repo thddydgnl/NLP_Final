@@ -10,7 +10,7 @@
 - [x] 데이터 내려받기와 검증 ([results/data/verification.md](results/data/verification.md))
 - [x] 탐색적 분석 ([results/eda/eda.md](results/eda/eda.md))
 - [x] 정제·분할 고정과 근접 중복 점검 ([results/data/split_summary.md](results/data/split_summary.md))
-- [x] 전이 평가 세트 확정 ([docs/transfer_set.md](docs/transfer_set.md)) — 검수자 독립 라벨링 진행 중
+- [x] 전이 평가 세트 2판 ([docs/transfer_set.md](docs/transfer_set.md), [개정 내역](docs/transfer_set_changes.md)) — 작성자 재확인과 검수 대기
 - [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md))
 - [ ] 실험 2~4: klue/bert-base, 학습량, 확신도와 판단 보류
 - [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5)
@@ -20,7 +20,7 @@
 
 - 내려받은 3i4K(61,255문장)는 원저자 저장소와 Hugging Face 사본이 한 줄도 다르지 않았고, 클래스별 문장 수가 논문과 같았다. 구두점이 들어간 문장은 없다.
 - 공식 Train에서 완전 중복 3,059행과 라벨 충돌 466행을 지운 뒤 Train 43,867, Validation 7,742문장으로 나눴다. 공식 Test 6,121문장 가운데 791문장(12.9%)은 학습 데이터와 근접 중복이라, Test 점수는 이 문장을 뺀 부분집합으로도 보고한다.
-- 종결어미 '-어'는 공식 Train 15,317문장에 쓰이며 명령 38%, 질문 30%, 진술 18%로 갈린다. 글자만으로는 의도가 정해지지 않는 문장이 많다는 뜻이다.
+- 문장 끝 어미 '-어'는 공식 Train 17,293문장에 쓰이며 명령 40%, 질문 30%, 진술 17%로 갈린다. 글자만으로는 의도가 정해지지 않는 문장이 많다는 뜻이다. 구두점이 없어 Kiwi는 문장 끝 어미의 20%를 연결어미(EC)로 분석하므로, 태그와 관계없이 마지막 어미를 썼다.
 - 실험 1에서는 형태소 전체 조건이 Validation macro-F1 0.728로 가장 높아 기준선이 됐다. 명사만 남기면 0.435로 가장 낮았고, 어미·조사만 남겨도 0.610이었다(가설 1 지지).
 
 ## 저장소 구조
@@ -61,7 +61,7 @@ python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 
 | 이름 | 용도 | 라이선스 |
 | --- | --- | --- |
-| [3i4K](https://github.com/warnikchow/3i4k) | 학습·평가 데이터 | CC BY-SA 4.0 (원저자 저장소 기준. Hugging Face 사본 카드는 CC BY 4.0으로 표기) |
+| [3i4K](https://github.com/warnikchow/3i4k) | 학습·평가 데이터 | CC BY-SA 4.0 (원저자 저장소 기준. Hugging Face 사본 카드는 상단 태그 CC BY 4.0, 본문 CC BY-SA 4.0으로 서로 달라 원저자 표기를 따름) |
 | [klue/bert-base](https://huggingface.co/klue/bert-base) | 실험 2~4 사전학습 모델 | CC BY-SA 4.0 |
 | kiwipiepy 0.25.1 | 형태소 분석 | Apache-2.0 |
 | scikit-learn 1.6.1, pandas 2.3.3, numpy | 기준선 모델과 데이터 처리 | BSD-3-Clause |
@@ -75,7 +75,8 @@ python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 | --- | --- | --- | --- |
 | 기획 | Claude (Anthropic) | 주제 후보 검토, 기획서 초안 | 작성자가 원 출처를 직접 확인 |
 | 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자 검토 예정 |
-| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 검수 시트 생성 | 작성자가 문장과 라벨을 검토해 그대로 확정. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링 (진행 중) |
+| 기획서 검증 | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)) |
+| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링 (예정) |
 
 ## 역할 분담
 

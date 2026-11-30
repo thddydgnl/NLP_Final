@@ -101,18 +101,25 @@ def main() -> None:
     # 4) PII patterns (Train and Test).
     out["pii_matches"] = {name: sum(1 for _, t in tr + te if p.search(t)) for name, p in PII.items()}
 
-    # 5) Final endings vs intent (official Train only).
+    # 5) Sentence-final endings vs intent (official Train only).
+    # Without punctuation Kiwi often tags the sentence-final ending as a connective ending (EC),
+    # e.g. '몇 도니' -> 니/EC, so the last ending is taken whatever its tag (EF or EC).
     kiwi = Kiwi()
     ending_by_label: dict[str, Counter] = defaultdict(Counter)
-    no_ef = Counter()
+    no_end = Counter()
+    final_ec = Counter()
+    n_by_label = Counter(l for l, _ in tr)
     texts = [t for _, t in tr]
     for (l, _), toks in zip(tr, kiwi.tokenize(texts)):
-        efs = [tk.form for tk in toks if tk.tag == "EF"]
-        if efs:
-            ending_by_label[efs[-1]][l] += 1
+        ends = [tk for tk in toks if tk.tag in ("EF", "EC")]
+        if ends:
+            ending_by_label[ends[-1].form][l] += 1
+            final_ec[l] += ends[-1].tag == "EC"
         else:
-            no_ef[l] += 1
-    out["no_final_ending_share"] = {LABEL_KO[k]: round(no_ef[k] / max(1, sum(1 for l, _ in tr if l == k)), 3) for k in LABELS}
+            no_end[l] += 1
+    out["no_ending_share"] = {LABEL_KO[k]: round(no_end[k] / max(1, n_by_label[k]), 3) for k in LABELS}
+    out["final_ending_tagged_ec_share"] = {LABEL_KO[k]: round(final_ec[k] / max(1, n_by_label[k]), 3) for k in LABELS}
+    out["final_ending_tagged_ec_share_overall"] = round(sum(final_ec.values()) / len(tr), 3)
     top = sorted(ending_by_label.items(), key=lambda kv: -sum(kv[1].values()))[:15]
     ending_rows, out["top_endings"] = [], []
     for form, cnt in top:
@@ -131,7 +138,7 @@ def main() -> None:
     d = out["duplicates"]
     md = [
         "# 탐색적 분석 (3i4K)", "",
-        "길이와 종결어미 분석은 공식 Train(55,134문장)만 사용했다. Test는 중복·개인정보 점검에만 썼다.", "",
+        "길이와 어미 분석은 공식 Train(55,134문장)만 사용했다. Test는 문장 텍스트를 중복·개인정보 점검에만 썼다.", "",
         "## 정규화로 바뀌는 문장", "",
         "공식 Train에서 정규화로 바뀐 문장: " + ", ".join(f"{k} {v:,}" for k, v in kinds.items()) + ".", "",
         "## 의도별 길이 (공식 Train)", "",
@@ -145,11 +152,14 @@ def main() -> None:
         f"(그중 라벨도 같은 행 {d['test_rows_with_exact_train_match_same_label']:,})", "",
         "## 개인정보 패턴", "",
         "전체 61,255문장에서 정규식에 걸린 문장: " + ", ".join(f"{k} {v}" for k, v in out["pii_matches"].items()) + ".", "",
-        "## 종결어미와 의도 (공식 Train, 상위 15개)", "",
-        "Kiwi가 문장 끝 종결어미(EF)로 분석한 형태별 의도 분포다. 정규화 엔트로피는 0이면 한 의도에만, 1이면 일곱 의도에 고르게 나타난다는 뜻이다.", "",
-        md_table(["종결어미", "문장 수", "최다 의도 비율", "정규화 엔트로피", "상위 3개 의도"], ending_rows), "",
+        "## 문장 끝 어미와 의도 (공식 Train, 상위 15개)", "",
+        "문장의 마지막 어미별 의도 분포다. 구두점이 없는 문장에서는 Kiwi가 문장 끝 어미를 연결어미(EC)로 분석하는 경우가 많아"
+        f"(공식 Train의 {out['final_ending_tagged_ec_share_overall']:.0%}), 태그와 관계없이 마지막 어미(EF·EC)를 썼다. "
+        "정규화 엔트로피는 0이면 한 의도에만, 1이면 일곱 의도에 고르게 나타난다는 뜻이다.", "",
+        md_table(["문장 끝 어미", "문장 수", "최다 의도 비율", "정규화 엔트로피", "상위 3개 의도"], ending_rows), "",
         f"상위 15개 어미가 공식 Train의 {out['top15_endings_cover_share']:.0%}를 덮는다. "
-        "종결어미(EF)가 없는 문장의 비율: " + ", ".join(f"{k} {v:.0%}" for k, v in out["no_final_ending_share"].items()) + ".",
+        "마지막 어미가 EC로 분석된 비율: " + ", ".join(f"{k} {v:.0%}" for k, v in out["final_ending_tagged_ec_share"].items()) + ". "
+        "어미가 하나도 없는 문장의 비율: " + ", ".join(f"{k} {v:.0%}" for k, v in out["no_ending_share"].items()) + ".",
     ]
     (RESULTS / "eda" / "eda.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))

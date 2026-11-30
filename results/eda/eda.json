@@ -152,136 +152,146 @@
     "email": 0,
     "url": 0
   },
-  "no_final_ending_share": {
-    "조각": 0.972,
-    "진술": 0.119,
-    "질문": 0.364,
-    "명령": 0.236,
-    "수사의문": 0.193,
-    "수사명령": 0.13,
-    "억양 의존": 0.078
+  "no_ending_share": {
+    "조각": 0.921,
+    "진술": 0.014,
+    "질문": 0.021,
+    "명령": 0.005,
+    "수사의문": 0.013,
+    "수사명령": 0.035,
+    "억양 의존": 0.014
   },
+  "final_ending_tagged_ec_share": {
+    "조각": 0.051,
+    "진술": 0.111,
+    "질문": 0.344,
+    "명령": 0.235,
+    "수사의문": 0.211,
+    "수사명령": 0.103,
+    "억양 의존": 0.064
+  },
+  "final_ending_tagged_ec_share_overall": 0.2,
   "top_endings": [
     {
       "ending": "어",
-      "n": 15317,
+      "n": 17293,
       "majority": "명령",
-      "majority_share": 0.383,
-      "norm_entropy": 0.736,
-      "top3": "명령 38%, 질문 30%, 진술 18%"
+      "majority_share": 0.398,
+      "norm_entropy": 0.726,
+      "top3": "명령 40%, 질문 30%, 진술 17%"
+    },
+    {
+      "ending": "니",
+      "n": 7621,
+      "majority": "질문",
+      "majority_share": 0.79,
+      "norm_entropy": 0.302,
+      "top3": "질문 79%, 명령 19%, 수사의문 2%"
     },
     {
       "ending": "다",
-      "n": 2282,
+      "n": 2377,
       "majority": "진술",
       "majority_share": 0.96,
-      "norm_entropy": 0.114,
+      "norm_entropy": 0.115,
       "top3": "진술 96%, 명령 2%, 수사의문 1%"
     },
     {
       "ending": "어요",
-      "n": 1960,
+      "n": 1944,
       "majority": "진술",
-      "majority_share": 0.581,
-      "norm_entropy": 0.64,
+      "majority_share": 0.579,
+      "norm_entropy": 0.641,
       "top3": "진술 58%, 억양 의존 21%, 명령 9%"
     },
     {
       "ending": "ᆸ니다",
-      "n": 1915,
+      "n": 1914,
       "majority": "진술",
-      "majority_share": 0.845,
-      "norm_entropy": 0.28,
+      "majority_share": 0.846,
+      "norm_entropy": 0.278,
       "top3": "진술 85%, 명령 11%, 수사명령 3%"
     },
     {
       "ending": "야",
-      "n": 1793,
+      "n": 1768,
       "majority": "진술",
-      "majority_share": 0.433,
-      "norm_entropy": 0.685,
-      "top3": "진술 43%, 질문 34%, 억양 의존 10%"
-    },
-    {
-      "ending": "니",
-      "n": 1469,
-      "majority": "질문",
-      "majority_share": 0.984,
-      "norm_entropy": 0.047,
-      "top3": "질문 98%, 수사의문 1%, 명령 0%"
+      "majority_share": 0.436,
+      "norm_entropy": 0.682,
+      "top3": "진술 44%, 질문 34%, 억양 의존 10%"
     },
     {
       "ending": "지",
-      "n": 1385,
+      "n": 1447,
       "majority": "질문",
-      "majority_share": 0.503,
-      "norm_entropy": 0.676,
-      "top3": "질문 50%, 진술 24%, 수사의문 13%"
+      "majority_share": 0.494,
+      "norm_entropy": 0.686,
+      "top3": "질문 49%, 진술 25%, 수사의문 12%"
     },
     {
       "ending": "습니다",
-      "n": 1262,
+      "n": 1258,
       "majority": "진술",
-      "majority_share": 0.951,
-      "norm_entropy": 0.129,
-      "top3": "진술 95%, 명령 3%, 수사명령 1%"
+      "majority_share": 0.953,
+      "norm_entropy": 0.126,
+      "top3": "진술 95%, 명령 2%, 수사명령 1%"
     },
     {
       "ending": "ᆯ래",
-      "n": 1129,
+      "n": 1130,
       "majority": "명령",
-      "majority_share": 0.622,
-      "norm_entropy": 0.439,
+      "majority_share": 0.621,
+      "norm_entropy": 0.441,
       "top3": "명령 62%, 질문 33%, 억양 의존 3%"
     },
     {
       "ending": "ᆫ다",
-      "n": 800,
+      "n": 821,
       "majority": "진술",
-      "majority_share": 0.904,
-      "norm_entropy": 0.199,
-      "top3": "진술 90%, 명령 7%, 수사명령 2%"
+      "majority_share": 0.907,
+      "norm_entropy": 0.193,
+      "top3": "진술 91%, 명령 7%, 수사명령 2%"
     },
     {
       "ending": "세요",
-      "n": 738,
+      "n": 733,
       "majority": "명령",
       "majority_share": 0.492,
       "norm_entropy": 0.658,
-      "top3": "명령 49%, 수사명령 27%, 진술 12%"
+      "top3": "명령 49%, 수사명령 27%, 진술 13%"
     },
     {
       "ending": "어라",
-      "n": 635,
+      "n": 638,
       "majority": "명령",
-      "majority_share": 0.506,
-      "norm_entropy": 0.506,
-      "top3": "명령 51%, 질문 40%, 수사명령 8%"
+      "majority_share": 0.503,
+      "norm_entropy": 0.509,
+      "top3": "명령 50%, 질문 39%, 수사명령 9%"
     },
     {
       "ending": "ᆯ까",
-      "n": 550,
+      "n": 552,
       "majority": "질문",
-      "majority_share": 0.811,
-      "norm_entropy": 0.363,
-      "top3": "질문 81%, 명령 9%, 수사의문 6%"
+      "majority_share": 0.817,
+      "norm_entropy": 0.35,
+      "top3": "질문 82%, 명령 9%, 수사의문 6%"
     },
     {
       "ending": "자",
-      "n": 451,
+      "n": 525,
       "majority": "명령",
-      "majority_share": 0.863,
-      "norm_entropy": 0.281,
-      "top3": "명령 86%, 수사명령 6%, 질문 5%"
+      "majority_share": 0.844,
+      "norm_entropy": 0.314,
+      "top3": "명령 84%, 수사명령 6%, 질문 5%"
     },
     {
       "ending": "냐",
-      "n": 395,
+      "n": 387,
       "majority": "질문",
-      "majority_share": 0.491,
-      "norm_entropy": 0.551,
-      "top3": "질문 49%, 수사의문 41%, 진술 5%"
+      "majority_share": 0.499,
+      "norm_entropy": 0.549,
+      "top3": "질문 50%, 수사의문 40%, 진술 5%"
     }
   ],
-  "top15_endings_cover_share": 0.582
+  "top15_endings_cover_share": 0.733
 }
