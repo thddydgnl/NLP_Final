@@ -36,6 +36,12 @@ GITHUB_COMMIT = "cfa90c15f808becafca2d8ef8649b8b71f6bbe71"
 HF_REVISION = "1592c3ec6b1e16ba361f8243513b039504c09a42"
 
 _WS = re.compile(r"\s+")
+_JONGSEONG_TO_COMPAT = {0x11A8: "ㄱ", 0x11AB: "ㄴ", 0x11AF: "ㄹ", 0x11B7: "ㅁ", 0x11B8: "ㅂ", 0x11BA: "ㅅ", 0x11BC: "ㅇ"}
+
+
+def display_form(form: str) -> str:
+    """Kiwi writes endings such as -ㅂ니다 with a trailing-consonant jamo; show the readable letter."""
+    return "".join(_JONGSEONG_TO_COMPAT.get(ord(ch), ch) for ch in form)
 
 
 def normalize_text(text: str) -> str:

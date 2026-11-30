@@ -1,0 +1,20 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "kiwipiepy": "0.25.1"
+  },
+  "split_fingerprint": "d1cfefdff50a8fb5",
+  "result_fingerprint": "e4c0708b684ebdeb",
+  "selected": "LR:morph_all",
+  "hypothesis_1": {
+    "nouns_lowest": true,
+    "function_above_nouns": true,
+    "supported": true
+  },
+  "n_train": 43867,
+  "n_val": 7742,
+  "seconds_total": 69.9
+}

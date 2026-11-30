@@ -19,21 +19,14 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import LABEL_KO, LABELS, RAW, RESULTS, md_table, normalize_text, read_3i4k_txt, write_json  # noqa: E402
+from common import (LABEL_KO, LABELS, RAW, RESULTS, display_form, md_table, normalize_text,  # noqa: E402
+                    read_3i4k_txt, write_json)
 
 PII = {
     "phone": re.compile(r"\b0\d{1,2}[- ]?\d{3,4}[- ]?\d{4}\b"),
     "email": re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"),
     "url": re.compile(r"https?://\S+|www\.\S+"),
 }
-
-
-_JONGSEONG_TO_COMPAT = {0x11A8: "ㄱ", 0x11AB: "ㄴ", 0x11AF: "ㄹ", 0x11B7: "ㅁ", 0x11B8: "ㅂ", 0x11BA: "ㅅ", 0x11BC: "ㅇ"}
-
-
-def display_form(form: str) -> str:
-    """Kiwi writes endings such as -ㅂ니다 with a trailing-consonant jamo; show the readable letter."""
-    return "".join(_JONGSEONG_TO_COMPAT.get(ord(ch), ch) for ch in form)
 
 
 def norm_entropy(counts: Counter) -> float:
