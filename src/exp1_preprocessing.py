@@ -3,8 +3,8 @@
 Usage:  python -I src/exp1_preprocessing.py
 
 Five token compositions (docs/preregistration.md, section 3) share one
-pipeline: TF-IDF over token 1-2-grams + logistic regression (C=1.0),
-fitted on Train only and scored on Validation only. Multinomial NB on the
+scikit-learn Pipeline: TF-IDF over token 1-2-grams + logistic regression
+(C=1.0), fitted on Train only and scored on Validation only. Multinomial NB on the
 same inputs and a character 2-4-gram model are reported for reference and
 are never used for selection. The Test split is not touched.
 
@@ -27,6 +27,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, confusion_matrix, f1_score
 from sklearn.naive_bayes import MultinomialNB
+from sklearn.pipeline import Pipeline
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (DATA, LABEL_KO, LABELS, RAW, RESULTS, SEED, SPLITS, display_form, fingerprint,  # noqa: E402
@@ -109,16 +110,16 @@ def main() -> None:
 
     def run(name: str, kind: str, cond_ko: str, vec: TfidfVectorizer, docs_tr, docs_va, empty_va=None) -> None:
         t0 = time.time()
-        X_tr = vec.fit_transform(docs_tr)
-        X_va = vec.transform(docs_va)
         if kind == "LR":
             clf = LogisticRegression(C=1.0, max_iter=2000, random_state=SEED)
         else:
             clf = MultinomialNB(alpha=1.0)
+        # Vectorizer and classifier live in one Pipeline fitted on Train only (no leakage into Validation).
+        pipe = Pipeline([("tfidf", vec), ("clf", clf)])
         with warnings.catch_warnings(record=True) as w:
             warnings.simplefilter("always", ConvergenceWarning)
-            clf.fit(X_tr, y_tr)
-        p = clf.predict(X_va)
+            pipe.fit(docs_tr, y_tr)
+        p = pipe.predict(docs_va)
         preds[name] = p
         models[name] = {
             "condition": cond_ko, "model": kind, "macro_f1": f1_score(y_va, p, average="macro"),
