@@ -1,6 +1,6 @@
 # 전이 평가 세트
 
-원본: `data/transfer/transfer_set.csv`. 초안은 생성형 AI(Claude)가 작성했고, 작성자가 문장과 라벨을 검토해 확정한다. 검수자 1명이 라벨 정의 안내문만 읽고 순서를 섞은 문장에 독립적으로 라벨을 붙인다(`src/make_reviewer_sheet.py`). 검수자에게는 정답이 없는 시트만 주고 저장소 권한은 주지 않는다. 개정 내역은 [transfer_set_changes.md](transfer_set_changes.md)에 있다.
+원본: `data/transfer/transfer_set.csv`. 초안은 생성형 AI(Claude)가 작성했고, 작성자가 문장과 라벨을 검토해 확정한다. 검수자 1명이 라벨 정의 안내문만 읽고 순서를 섞은 문장에 독립적으로 라벨을 붙인다(`src/make_reviewer_sheet.py`). 검수자에게는 정답이 없는 시트만 주고 저장소 권한은 주지 않는다. 개정 내역은 [transfer_set_changes.md](transfer_set_changes.md)에, 검수 결과(일치도와 불일치 문장)는 [review_agreement.md](../results/transfer/review_agreement.md)에 있다.
 
 ## 자동 점검 결과
 

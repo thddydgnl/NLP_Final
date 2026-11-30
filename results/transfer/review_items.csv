@@ -1,0 +1,161 @@
+item_id,pair_id,type,form,author_label,reviewer_label,agree,pair_in_main
+A01-D,A01,hope,direct,요청,요청,True,True
+A01-I,A01,hope,indirect,요청,요청,True,True
+A02-D,A02,hope,direct,요청,요청,True,True
+A02-I,A02,hope,indirect,요청,요청,True,True
+A03-D,A03,hope,direct,요청,요청,True,True
+A03-I,A03,hope,indirect,요청,요청,True,True
+A04-D,A04,hope,direct,요청,요청,True,True
+A04-I,A04,hope,indirect,요청,요청,True,True
+A05-D,A05,hope,direct,요청,요청,True,True
+A05-I,A05,hope,indirect,요청,요청,True,True
+A06-D,A06,hope,direct,요청,요청,True,True
+A06-I,A06,hope,indirect,요청,요청,True,True
+A07-D,A07,hope,direct,요청,요청,True,True
+A07-I,A07,hope,indirect,요청,요청,True,True
+A08-D,A08,hope,direct,요청,요청,True,True
+A08-I,A08,hope,indirect,요청,요청,True,True
+A09-D,A09,hope,direct,요청,요청,True,True
+A09-I,A09,hope,indirect,요청,요청,True,True
+A10-D,A10,hope,direct,요청,요청,True,True
+A10-I,A10,hope,indirect,요청,요청,True,True
+A11-D,A11,hope,direct,요청,요청,True,True
+A11-I,A11,hope,indirect,요청,요청,True,True
+A12-D,A12,hope,direct,요청,요청,True,True
+A12-I,A12,hope,indirect,요청,요청,True,True
+A13-D,A13,hope,direct,요청,요청,True,True
+A13-I,A13,hope,indirect,요청,요청,True,True
+A14-D,A14,hope,direct,요청,요청,True,True
+A14-I,A14,hope,indirect,요청,요청,True,True
+A15-D,A15,hope,direct,요청,요청,True,True
+A15-I,A15,hope,indirect,요청,요청,True,True
+A16-D,A16,hope,direct,요청,요청,True,True
+A16-I,A16,hope,indirect,요청,요청,True,True
+A17-D,A17,hope,direct,요청,요청,True,True
+A17-I,A17,hope,indirect,요청,요청,True,True
+A18-D,A18,hope,direct,요청,요청,True,True
+A18-I,A18,hope,indirect,요청,요청,True,True
+A19-D,A19,hope,direct,요청,요청,True,True
+A19-I,A19,hope,indirect,요청,요청,True,True
+A20-D,A20,hope,direct,요청,요청,True,True
+A20-I,A20,hope,indirect,요청,요청,True,True
+B01-D,B01,ability,direct,요청,요청,True,True
+B01-I,B01,ability,indirect,요청,요청,True,True
+B02-D,B02,ability,direct,요청,요청,True,True
+B02-I,B02,ability,indirect,요청,요청,True,True
+B03-D,B03,ability,direct,요청,요청,True,True
+B03-I,B03,ability,indirect,요청,요청,True,True
+B04-D,B04,ability,direct,요청,요청,True,True
+B04-I,B04,ability,indirect,요청,요청,True,True
+B05-D,B05,ability,direct,요청,요청,True,True
+B05-I,B05,ability,indirect,요청,요청,True,True
+B06-D,B06,ability,direct,요청,요청,True,True
+B06-I,B06,ability,indirect,요청,요청,True,True
+B07-D,B07,ability,direct,요청,요청,True,True
+B07-I,B07,ability,indirect,요청,요청,True,True
+B08-D,B08,ability,direct,요청,요청,True,True
+B08-I,B08,ability,indirect,요청,요청,True,True
+B09-D,B09,ability,direct,요청,요청,True,True
+B09-I,B09,ability,indirect,요청,요청,True,True
+B10-D,B10,ability,direct,요청,요청,True,True
+B10-I,B10,ability,indirect,요청,요청,True,True
+B11-D,B11,ability,direct,요청,요청,True,True
+B11-I,B11,ability,indirect,요청,요청,True,True
+B12-D,B12,ability,direct,요청,요청,True,True
+B12-I,B12,ability,indirect,요청,요청,True,True
+B13-D,B13,ability,direct,요청,요청,True,True
+B13-I,B13,ability,indirect,요청,요청,True,True
+B14-D,B14,ability,direct,요청,요청,True,True
+B14-I,B14,ability,indirect,요청,요청,True,True
+B15-D,B15,ability,direct,요청,요청,True,True
+B15-I,B15,ability,indirect,요청,요청,True,True
+B16-D,B16,ability,direct,요청,요청,True,True
+B16-I,B16,ability,indirect,요청,요청,True,True
+B17-D,B17,ability,direct,요청,요청,True,True
+B17-I,B17,ability,indirect,요청,요청,True,True
+B18-D,B18,ability,direct,요청,요청,True,True
+B18-I,B18,ability,indirect,요청,요청,True,True
+B19-D,B19,ability,direct,요청,요청,True,True
+B19-I,B19,ability,indirect,요청,요청,True,True
+B20-D,B20,ability,direct,요청,요청,True,True
+B20-I,B20,ability,indirect,요청,요청,True,True
+C01-D,C01,hint,direct,요청,요청,True,False
+C01-I,C01,hint,indirect,판단 불가,요청,False,False
+C02-D,C02,hint,direct,요청,요청,True,False
+C02-I,C02,hint,indirect,판단 불가,요청,False,False
+C03-D,C03,hint,direct,요청,요청,True,False
+C03-I,C03,hint,indirect,판단 불가,요청,False,False
+C04-D,C04,hint,direct,요청,요청,True,False
+C04-I,C04,hint,indirect,판단 불가,진술,False,False
+C05-D,C05,hint,direct,요청,요청,True,False
+C05-I,C05,hint,indirect,판단 불가,요청,False,False
+C06-D,C06,hint,direct,요청,요청,True,False
+C06-I,C06,hint,indirect,판단 불가,요청,False,False
+C07-D,C07,hint,direct,요청,요청,True,False
+C07-I,C07,hint,indirect,판단 불가,판단 불가,True,False
+C08-D,C08,hint,direct,요청,요청,True,False
+C08-I,C08,hint,indirect,판단 불가,진술,False,False
+C09-D,C09,hint,direct,요청,요청,True,False
+C09-I,C09,hint,indirect,판단 불가,요청,False,False
+C10-D,C10,hint,direct,요청,요청,True,False
+C10-I,C10,hint,indirect,판단 불가,요청,False,False
+C11-D,C11,hint,direct,요청,요청,True,False
+C11-I,C11,hint,indirect,판단 불가,요청,False,False
+C12-D,C12,hint,direct,요청,요청,True,False
+C12-I,C12,hint,indirect,판단 불가,요청,False,False
+C13-D,C13,hint,direct,요청,요청,True,False
+C13-I,C13,hint,indirect,판단 불가,판단 불가,True,False
+C14-D,C14,hint,direct,요청,요청,True,False
+C14-I,C14,hint,indirect,판단 불가,요청,False,False
+C15-D,C15,hint,direct,요청,요청,True,False
+C15-I,C15,hint,indirect,판단 불가,요청,False,False
+C16-D,C16,hint,direct,요청,요청,True,False
+C16-I,C16,hint,indirect,판단 불가,판단 불가,True,False
+C17-D,C17,hint,direct,요청,요청,True,False
+C17-I,C17,hint,indirect,판단 불가,판단 불가,True,False
+C18-D,C18,hint,direct,요청,요청,True,False
+C18-I,C18,hint,indirect,판단 불가,진술,False,False
+C19-D,C19,hint,direct,요청,요청,True,False
+C19-I,C19,hint,indirect,판단 불가,요청,False,False
+C20-D,C20,hint,direct,요청,요청,True,False
+C20-I,C20,hint,indirect,판단 불가,요청,False,False
+S01,,control_statement,control,진술,진술,True,False
+S02,,control_statement,control,진술,진술,True,False
+S03,,control_statement,control,진술,진술,True,False
+S04,,control_statement,control,진술,진술,True,False
+S05,,control_statement,control,진술,진술,True,False
+S06,,control_statement,control,진술,진술,True,False
+S07,,control_statement,control,진술,진술,True,False
+S08,,control_statement,control,진술,진술,True,False
+S09,,control_statement,control,진술,진술,True,False
+S10,,control_statement,control,진술,진술,True,False
+S11,,control_statement,control,진술,진술,True,False
+S12,,control_statement,control,진술,진술,True,False
+S13,,control_statement,control,진술,진술,True,False
+S14,,control_statement,control,진술,진술,True,False
+S15,,control_statement,control,진술,진술,True,False
+S16,,control_statement,control,진술,진술,True,False
+S17,,control_statement,control,진술,진술,True,False
+S18,,control_statement,control,진술,진술,True,False
+S19,,control_statement,control,진술,진술,True,False
+S20,,control_statement,control,진술,진술,True,False
+Q01,,control_question,control,질문,질문,True,False
+Q02,,control_question,control,질문,질문,True,False
+Q03,,control_question,control,질문,질문,True,False
+Q04,,control_question,control,질문,질문,True,False
+Q05,,control_question,control,질문,질문,True,False
+Q06,,control_question,control,질문,질문,True,False
+Q07,,control_question,control,질문,질문,True,False
+Q08,,control_question,control,질문,질문,True,False
+Q09,,control_question,control,질문,질문,True,False
+Q10,,control_question,control,질문,질문,True,False
+Q11,,control_question,control,질문,질문,True,False
+Q12,,control_question,control,질문,질문,True,False
+Q13,,control_question,control,질문,질문,True,False
+Q14,,control_question,control,질문,질문,True,False
+Q15,,control_question,control,질문,질문,True,False
+Q16,,control_question,control,질문,질문,True,False
+Q17,,control_question,control,질문,질문,True,False
+Q18,,control_question,control,질문,질문,True,False
+Q19,,control_question,control,질문,질문,True,False
+Q20,,control_question,control,질문,질문,True,False

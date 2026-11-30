@@ -1,0 +1,291 @@
+{
+  "n_items": 160,
+  "labels_fingerprint": "929dd12e4a010fba",
+  "scale": [
+    "요청",
+    "질문",
+    "진술",
+    "판단 불가"
+  ],
+  "author_to_scale": {
+    "명령": "요청",
+    "질문": "질문",
+    "진술": "진술",
+    "문맥 의존": "판단 불가"
+  },
+  "confusion_author_rows": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      13,
+      0,
+      3,
+      4
+    ]
+  ],
+  "four_class": {
+    "agreement": 0.9,
+    "kappa": 0.8083832335329342,
+    "kappa_ci95_bootstrap": [
+      0.7129732931991262,
+      0.8877984735253278
+    ]
+  },
+  "request_vs_not": {
+    "agreement": 0.91875,
+    "kappa": 0.8188153310104529,
+    "kappa_ci95_bootstrap": [
+      0.7175866495507061,
+      0.905181171689807
+    ]
+  },
+  "by_type_form": [
+    {
+      "type": "hope",
+      "form": "direct",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 20,
+        "질문": 0,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "hope",
+      "form": "indirect",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 20,
+        "질문": 0,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "ability",
+      "form": "direct",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 20,
+        "질문": 0,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "ability",
+      "form": "indirect",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 20,
+        "질문": 0,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "hint",
+      "form": "direct",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 20,
+        "질문": 0,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "hint",
+      "form": "indirect",
+      "n": 20,
+      "agree": 4,
+      "reviewer_counts": {
+        "요청": 13,
+        "질문": 0,
+        "진술": 3,
+        "판단 불가": 4
+      }
+    },
+    {
+      "type": "control_statement",
+      "form": "control",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 0,
+        "질문": 0,
+        "진술": 20,
+        "판단 불가": 0
+      }
+    },
+    {
+      "type": "control_question",
+      "form": "control",
+      "n": 20,
+      "agree": 20,
+      "reviewer_counts": {
+        "요청": 0,
+        "질문": 20,
+        "진술": 0,
+        "판단 불가": 0
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "type": "hope",
+      "pairs": 20,
+      "excluded": 0,
+      "kept": 20
+    },
+    {
+      "type": "ability",
+      "pairs": 20,
+      "excluded": 0,
+      "kept": 20
+    },
+    {
+      "type": "hint",
+      "pairs": 20,
+      "excluded": 16,
+      "kept": 4
+    }
+  ],
+  "hypothesis_5c_judged": true,
+  "min_pairs_5c": 15,
+  "disagreements": [
+    {
+      "item_id": "C01-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C02-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C03-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C04-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "진술"
+    },
+    {
+      "item_id": "C05-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C06-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C08-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "진술"
+    },
+    {
+      "item_id": "C09-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C10-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C11-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C12-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C14-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C15-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C18-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "진술"
+    },
+    {
+      "item_id": "C19-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    },
+    {
+      "item_id": "C20-I",
+      "author_label": "판단 불가",
+      "reviewer_label": "요청"
+    }
+  ],
+  "hint_indirect_reviewer_counts": {
+    "요청": 13,
+    "질문": 0,
+    "진술": 3,
+    "판단 불가": 4
+  },
+  "control_memo_items": [
+    "S07",
+    "S08",
+    "S10",
+    "S13",
+    "S16",
+    "S20"
+  ],
+  "control_rising_intonation_memo_items": [
+    "S07",
+    "S08",
+    "S10",
+    "S16",
+    "S20"
+  ],
+  "control_possible_request_memo_items": [
+    "S10",
+    "S13"
+  ],
+  "n_memos": 26,
+  "bootstrap": {
+    "n": 10000,
+    "seed": 42,
+    "unit": "sentence"
+  }
+}

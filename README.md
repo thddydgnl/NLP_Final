@@ -10,7 +10,7 @@
 - [x] 데이터 내려받기와 검증 ([results/data/verification.md](results/data/verification.md))
 - [x] 탐색적 분석 ([results/eda/eda.md](results/eda/eda.md), 요청 표현 집계 [results/eda/request_forms.md](results/eda/request_forms.md))
 - [x] 정제·분할 고정과 근접 중복 점검 ([results/data/split_summary.md](results/data/split_summary.md))
-- [x] 전이 평가 세트 2판 ([docs/transfer_set.md](docs/transfer_set.md), [개정 내역](docs/transfer_set_changes.md)) — 작성자 재확인과 검수 대기
+- [x] 전이 평가 세트 2판 ([docs/transfer_set.md](docs/transfer_set.md), [개정 내역](docs/transfer_set_changes.md))과 블라인드 검수 ([검수 결과](results/transfer/review_agreement.md))
 - [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md)), 사후 비교 ([results/exp1/posthoc.md](results/exp1/posthoc.md))
 - [x] 실험 2~4의 Validation 단계: 기준선과 klue/bert-base 비교, 학습량, 확신도와 판단 보류 ([exp2](results/exp2/validation_summary.md), [exp3](results/exp3/summary.md), [exp4](results/exp4/validation_summary.md))
 - [x] 오류 분석 표본 뽑기 ([results/error_analysis/summary.md](results/error_analysis/summary.md)) — 작성자의 '라벨 의심' 판단 대기
@@ -26,6 +26,7 @@
 - 실험 2 (Validation): klue/bert-base는 macro-F1 0.840 ± 0.003(시드 3개)으로 기준선보다 0.111 [0.093, 0.131] 높다. 클래스별 F1 개선 폭은 수사명령(+0.29)과 수사의문(+0.15)이 크지만, 오류 감소율로 보면 조각(0.80)이 가장 크고 세 목표 클래스 평균이 나머지보다 낮다(가설 2의 판정은 Test에서).
 - 실험 3 (Validation 뒤 절반): BERT − 기준선 차이는 1% +0.377, 10% +0.222, 100% +0.108로 Train이 작을수록 크다(가설 3 지지). 단, 1%를 3 에포크로만 학습하면 차이가 +0.171로 줄어, 1% 조건의 이점에는 에포크 수의 영향이 섞여 있다.
 - 실험 4 (Validation): 보정 전 기준선은 과소확신(평균 확신도 − 정확도 −0.066), BERT는 과확신(+0.051)이다. 확률로만 보류하면 두 모델 모두 억양 의존·수사 표현 문장의 보류율이 나머지보다 20%p 이상 높다. 최종 ECE와 기대 비용은 Test에서 낸다.
+- 전이 세트 검수: 작성자와 검수자의 4분류 Cohen's κ는 0.808, 요청 여부 일치율은 91.9%다. 라벨이 다른 16문장은 모두 암시 간접 문장으로, 작성자는 '문맥 의존'으로 두었고 검수자는 요청 13, 진술 3, 판단 불가 4로 봤다. 희망·가능 40쌍과 통제 40문장은 모두 일치해 주 분석에서 빠지는 쌍이 없다.
 
 ## 저장소 구조
 
@@ -34,8 +35,8 @@ docs/            사전 등록, 전이 세트 문서
 src/             데이터 준비, 실험, 분석 코드 (실행 순서는 아래)
 kaggle/          BERT 실험용 Kaggle 커널·데이터셋 설정 (kaggle/README.md)
 data/splits/     분할과 학습량 표본 (문장 ID와 라벨만, 문장 원문 없음)
-data/transfer/   직접 작성한 전이 평가 세트
-results/         단계별 지표와 요약 (data, eda, exp1~4, baseline, error_analysis)
+data/transfer/   직접 작성한 전이 평가 세트와 검수 라벨 (검수자 이름 없음)
+results/         단계별 지표와 요약 (data, eda, exp1~4, baseline, transfer, error_analysis)
 ```
 
 ## 실행 방법
@@ -52,6 +53,7 @@ python -I src/eda_request_forms.py       # 전이 세트 설계에 쓴 요청 �
 python -I src/prepare_splits.py          # 정제, Train/Validation 분할, 근접 중복 점검
 python -I src/check_transfer_set.py      # 전이 평가 세트 규칙 점검, docs/transfer_set.md 생성
 python -I src/make_reviewer_sheet.py     # 검수자용 블라인드 시트 (문장 순서 섞음, 정답 없음)
+python -I src/review_agreement.py        # 검수 일치도 (회수한 시트는 --import로 한 번만 읽고 이름은 옮기지 않음)
 python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 python -I src/exp1_posthoc.py            # 실험 1 사후 비교 (어미·조사 제외, NB alpha)
 python -I src/make_subsamples.py         # 실험 3의 1%·10% 표본 고정
@@ -92,7 +94,7 @@ python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 �
 | 기획 | Claude (Anthropic) | 주제 후보 검토, 기획서 초안 | 작성자가 원 출처를 직접 확인 |
 | 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자 검토 예정 |
 | 기획서 검증 (2회) | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)). 재현 안 되던 집계는 스크립트로 바꿈 |
-| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링 (예정) |
+| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링했다(4분류 κ 0.808, [검수 결과](results/transfer/review_agreement.md)) |
 | 실험 2~4 (Validation 단계) | Claude (Anthropic) | Kaggle 커널과 분석 코드 작성·실행 | 시험 실행으로 분할·표본 지문 일치를 확인한 뒤 본 실행. 분석 규칙은 BERT 결과를 받기 전에 변경 표에 커밋. 작성자 검토 예정 |
 
 ## 역할 분담
