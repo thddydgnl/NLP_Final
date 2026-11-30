@@ -1,0 +1,178 @@
+{
+  "baseline": {
+    "n": 6121,
+    "wrong_exec_if_never_ask": 140,
+    "missed_if_never_ask": 154,
+    "grid": [
+      {
+        "wrong": 5,
+        "miss": 1,
+        "threshold": 0.33,
+        "abstain_rate": 0.0367586995588956,
+        "policy_per_1000": 173.01094592386866,
+        "never_ask_per_1000": 139.51968632576376,
+        "policy_minus_never": 33.491259598104904
+      },
+      {
+        "wrong": 5,
+        "miss": 2,
+        "threshold": 0.33,
+        "abstain_rate": 0.0367586995588956,
+        "policy_per_1000": 197.3533736317595,
+        "never_ask_per_1000": 164.6789740238523,
+        "policy_minus_never": 32.67439960790719
+      },
+      {
+        "wrong": 5,
+        "miss": 3,
+        "threshold": 0.35,
+        "abstain_rate": 0.040026139519686324,
+        "policy_per_1000": 221.53242934161085,
+        "never_ask_per_1000": 189.83826172194085,
+        "policy_minus_never": 31.694167619669997
+      },
+      {
+        "wrong": 10,
+        "miss": 1,
+        "threshold": 0.56,
+        "abstain_rate": 0.12138539454337527,
+        "policy_per_1000": 276.5887926809345,
+        "never_ask_per_1000": 253.880084953439,
+        "policy_minus_never": 22.708707727495494
+      },
+      {
+        "wrong": 10,
+        "miss": 2,
+        "threshold": 0.56,
+        "abstain_rate": 0.12138539454337527,
+        "policy_per_1000": 294.55971246528344,
+        "never_ask_per_1000": 279.0393726515275,
+        "policy_minus_never": 15.520339813755925
+      },
+      {
+        "wrong": 10,
+        "miss": 3,
+        "threshold": 0.63,
+        "abstain_rate": 0.16239176605129882,
+        "policy_per_1000": 314.3277242280673,
+        "never_ask_per_1000": 304.1986603496161,
+        "policy_minus_never": 10.129063878451234
+      },
+      {
+        "wrong": 20,
+        "miss": 1,
+        "threshold": 0.7,
+        "abstain_rate": 0.20062081359255024,
+        "policy_per_1000": 373.3050155203398,
+        "never_ask_per_1000": 482.6008822087894,
+        "policy_minus_never": -109.29586668844962
+      },
+      {
+        "wrong": 20,
+        "miss": 2,
+        "threshold": 0.7,
+        "abstain_rate": 0.20062081359255024,
+        "policy_per_1000": 385.8846593693841,
+        "never_ask_per_1000": 507.760169906878,
+        "policy_minus_never": -121.87551053749388
+      },
+      {
+        "wrong": 20,
+        "miss": 3,
+        "threshold": 0.76,
+        "abstain_rate": 0.24391439307302729,
+        "policy_per_1000": 398.46430321842837,
+        "never_ask_per_1000": 532.9194576049665,
+        "policy_minus_never": -134.45515438653814
+      }
+    ]
+  },
+  "full_s42": {
+    "n": 6121,
+    "wrong_exec_if_never_ask": 156,
+    "missed_if_never_ask": 82,
+    "grid": [
+      {
+        "wrong": 5,
+        "miss": 1,
+        "threshold": 0.35,
+        "abstain_rate": 0.06126449926482601,
+        "policy_per_1000": 201.11092958666885,
+        "never_ask_per_1000": 140.82666231008005,
+        "policy_minus_never": 60.28426727658879
+      },
+      {
+        "wrong": 5,
+        "miss": 2,
+        "threshold": 0.36,
+        "abstain_rate": 0.061427871262865544,
+        "policy_per_1000": 212.87371344551545,
+        "never_ask_per_1000": 154.223166149322,
+        "policy_minus_never": 58.65054729619345
+      },
+      {
+        "wrong": 5,
+        "miss": 3,
+        "threshold": 0.36,
+        "abstain_rate": 0.061427871262865544,
+        "policy_per_1000": 225.28998529652017,
+        "never_ask_per_1000": 167.61966998856394,
+        "policy_minus_never": 57.67031530795623
+      },
+      {
+        "wrong": 10,
+        "miss": 1,
+        "threshold": 0.79,
+        "abstain_rate": 0.14033654631596146,
+        "policy_per_1000": 296.68354843979745,
+        "never_ask_per_1000": 268.2568207809182,
+        "policy_minus_never": 28.42672765887926
+      },
+      {
+        "wrong": 10,
+        "miss": 2,
+        "threshold": 0.79,
+        "abstain_rate": 0.14033654631596146,
+        "policy_per_1000": 302.7283123672603,
+        "never_ask_per_1000": 281.6533246201601,
+        "policy_minus_never": 21.07498774710018
+      },
+      {
+        "wrong": 10,
+        "miss": 3,
+        "threshold": 0.79,
+        "abstain_rate": 0.14033654631596146,
+        "policy_per_1000": 308.77307629472307,
+        "never_ask_per_1000": 295.0498284594021,
+        "policy_minus_never": 13.72324783532099
+      },
+      {
+        "wrong": 20,
+        "miss": 1,
+        "threshold": 0.93,
+        "abstain_rate": 0.2395033491259598,
+        "policy_per_1000": 357.45793171050485,
+        "never_ask_per_1000": 523.1171377225944,
+        "policy_minus_never": -165.65920601208956
+      },
+      {
+        "wrong": 20,
+        "miss": 2,
+        "threshold": 0.93,
+        "abstain_rate": 0.2395033491259598,
+        "policy_per_1000": 361.0521156673746,
+        "never_ask_per_1000": 536.5136415618364,
+        "policy_minus_never": -175.46152589446177
+      },
+      {
+        "wrong": 20,
+        "miss": 3,
+        "threshold": 0.93,
+        "abstain_rate": 0.2395033491259598,
+        "policy_per_1000": 364.64629962424436,
+        "never_ask_per_1000": 549.9101454010784,
+        "policy_minus_never": -185.263845776834
+      }
+    ]
+  }
+}
