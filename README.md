@@ -16,6 +16,7 @@
 - [x] 오류 분석: 표본 뽑기 ([summary.md](results/error_analysis/summary.md))와 작성자의 '라벨 의심' 판단 ([final.md](results/error_analysis/final.md))
 - [x] Test·전이 세트 1회 평가 (실험 2, 4, 5와 가설 판정 열 개): [판정](results/final/judgments.md), [exp2](results/final/exp2_test.md), [exp4](results/final/exp4_test.md), [exp5](results/final/exp5_transfer.md). 코드 커밋 `e07f672`, 플래그 [TEST_EVALUATED.json](results/final/TEST_EVALUATED.json). 이후 실험은 사후 실험이며 Test를 쓰지 않는다.
 - [x] 사후 실험 1: '좀'·보조용언 '주-'를 뺀 변형 문장으로 전이 세트 천장의 원인 확인 ([cue_ablation.md](results/posthoc/cue_ablation.md)), CPU 추론 비용 ([inference_cost.md](results/exp4/inference_cost.md))
+- [x] 시연([src/demo.py](src/demo.py))과 실행 노트북([notebooks/final_demo.ipynb](notebooks/final_demo.ipynb), 결과 요약과 시연)
 - [ ] 보고서와 발표 자료
 
 ## Test·전이 세트 결과 (1회 평가)
@@ -46,6 +47,7 @@
 
 ```
 docs/            사전 등록, 전이 세트 문서
+notebooks/       결과 요약과 시연 노트북 (src/make_notebook.py가 만들고 실행)
 src/             데이터 준비, 실험, 분석 코드 (실행 순서는 아래)
 kaggle/          BERT 실험용 Kaggle 커널·데이터셋 설정 (kaggle/README.md)
 data/splits/     분할과 학습량 표본 (문장 ID와 라벨만, 문장 원문 없음)
@@ -83,6 +85,9 @@ python -I src/error_compare.py           # BERT가 고친 기준선 오류와 �
 python -I src/final_eval.py              # Test·전이 세트 1회 채점과 가설 판정 (이미 평가함: 다시 계산은 --rescore --reason)
 python -I src/posthoc_cue_variants.py    # 사후 실험 1: '좀'·'주-'를 뺀 변형 문장 (Test 미사용)
 python -I src/posthoc_cue_eval.py        # 사후 실험 1 분석과 CPU 추론 비용 (BERT 체크포인트: kaggle/README.md)
+python -I src/posthoc_cost_reference.py  # 비용 민감도의 '보류 없음' 참고치 (저장된 Test 혼동행렬에서)
+python -I src/demo.py "거실 불 좀 꺼줄 수 있어"   # 시연: 동결한 모델과 되묻기 정책으로 문장 판정
+python -I src/make_notebook.py           # 결과 요약과 시연 노트북을 만들고 실행
 ```
 
 모든 결과 파일에는 분할 지문과 결과 지문(SHA-256 앞 16자리)을 남긴다. 분할 지문은 `d1cfefdff50a8fb5`, 학습량 표본 지문은 `f95a072cc9ebe0f3`, 실험 1의 결과 지문은 `e4c0708b684ebdeb`(재실행 일치), BERT 실행의 결과 지문은 `f860fe1f597c866a`다. BERT 체크포인트는 Kaggle 커널 출력(비공개)에 두고, 에포크별 예측과 최고 에포크의 Validation 로짓은 `results/exp2/raw/`에 있다.
