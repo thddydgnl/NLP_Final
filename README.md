@@ -52,7 +52,7 @@ src/             데이터 준비, 실험, 분석 코드 (실행 순서는 아�
 kaggle/          BERT 실험용 Kaggle 커널·데이터셋 설정 (kaggle/README.md)
 data/splits/     분할과 학습량 표본 (문장 ID와 라벨만, 문장 원문 없음)
 data/transfer/   직접 작성한 전이 평가 세트와 검수 라벨 (검수자 이름 없음)
-results/         단계별 지표와 요약 (data, eda, exp1~4, baseline, transfer, error_analysis, final, posthoc)
+results/         단계별 지표와 요약 (data, eda, exp1~4, baseline, transfer, error_analysis, final, posthoc, figures)
 ```
 
 ## 실행 방법
@@ -86,6 +86,7 @@ python -I src/final_eval.py              # Test·전이 세트 1회 채점과 �
 python -I src/posthoc_cue_variants.py    # 사후 실험 1: '좀'·'주-'를 뺀 변형 문장 (Test 미사용)
 python -I src/posthoc_cue_eval.py        # 사후 실험 1 분석과 CPU 추론 비용 (BERT 체크포인트: kaggle/README.md)
 python -I src/posthoc_cost_reference.py  # 비용 민감도의 '보류 없음' 참고치 (저장된 Test 혼동행렬에서)
+python -I src/report_figures.py          # 보고서 그림 1·2 (저장된 결과 파일에서 그림, results/figures/)
 python -I src/demo.py "거실 불 좀 꺼줄 수 있어"   # 시연: 동결한 모델과 되묻기 정책으로 문장 판정
 python -I src/make_notebook.py           # 결과 요약과 시연 노트북을 만들고 실행
 ```
@@ -125,7 +126,7 @@ python -I src/make_notebook.py           # 결과 요약과 시연 노트북을 
 | Test·전이 세트 평가 | Claude (Anthropic) | 추론 커널과 채점 코드 작성·실행 | 판정 규칙, 추론 코드, 채점 코드를 차례로 커밋한 뒤 예측을 내려받음. Validation을 Test 대신 넣은 리허설이 Validation 단계 수치를 그대로 재현했고, 체크포인트로 다시 계산한 Validation 로짓이 저장된 값과 비트 단위로 같았다. 작성자가 코드를 확인했다 |
 | 사후 실험 1, 추론 비용 | Claude (Anthropic) | 변형 문장 생성(Kiwi 형태소 결합), 분석·측정 코드 작성과 실행 | 분석 계획을 모델 실행 전에 변경 표에 커밋했다. 계획 밖 분석은 표시하고 계획한 수치가 바뀌지 않음을 확인했다. 로컬 CPU 예측이 Kaggle 예측과 160문장 모두 같았다. 변형 문장 160개의 문법은 Claude가 확인한 뒤 작성자가 다시 확인했다 |
 | 오류 비교 (고친 문장 대 둘 다 틀림) | Claude (Anthropic) | 분석 코드 작성과 실행 | 자동 유형 규칙은 오류 표본과 같은 코드를 썼다. 라벨 의심은 작성자 판단을 그대로 썼다 |
-| 보고서 | Claude (Anthropic, Haiku 검토자) | 보고서 초안 작성, 문장 다듬기, 교수님 채점 방식을 흉내 낸 검토 | 수치는 결과 파일에서 옮겼고, 검토 지적은 결과 파일과 대조한 뒤 반영했다. 작성자가 검토한다 |
+| 보고서 | Claude (Anthropic, Haiku 검토자) | 보고서 초안 작성, 문장 다듬기, 그림 코드, 교수님 채점 방식을 흉내 낸 검토와 검표 시험 | 수치는 결과 파일에서 옮겼고, 그림은 저장된 결과 파일에서 스크립트로 그렸다. 검토 지적은 결과 파일과 대조한 뒤 반영했다. 작성자가 검토한다 |
 
 ## 역할 분담
 
