@@ -78,6 +78,7 @@ python -I src/exp3_learning_curve.py     # 실험 3 (Validation 절반으로 에
 python -I src/exp4_calibration.py        # 실험 4 Validation 단계 (온도, ECE, 보류, 비용)
 python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 검토 시트는 저장소 밖에 저장)
 python -I src/error_review.py            # 작성자의 라벨 의심 판단으로 최종 유형 집계 (완료 시트는 --import로 한 번만 읽음)
+python -I src/error_compare.py           # BERT가 고친 기준선 오류와 둘 다 틀린 문장 비교, 학습 안정성
 # Test·전이 세트 BERT 로짓은 Kaggle 커널에서 계산: kaggle/README.md ('Test 1회 추론')
 python -I src/final_eval.py              # Test·전이 세트 1회 채점과 가설 판정 (이미 평가함: 다시 계산은 --rescore --reason)
 python -I src/posthoc_cue_variants.py    # 사후 실험 1: '좀'·'주-'를 뺀 변형 문장 (Test 미사용)
@@ -111,13 +112,15 @@ python -I src/posthoc_cue_eval.py        # 사후 실험 1 분석과 CPU 추론 
 | 단계 | 도구 | 사용 범위 | 검증 |
 | --- | --- | --- | --- |
 | 기획 | Claude (Anthropic) | 주제 후보 검토, 기획서 초안 | 작성자가 원 출처를 직접 확인 |
-| 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자 검토 예정 |
+| 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자가 코드 확인 네 가지(처리 순서 읽기, Validation 50문장의 Kiwi 분석 보기, 혼동행렬 하나로 macro-F1 손계산, 새 환경 재실행)를 했다 |
 | 기획서 검증 (2회) | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)). 재현 안 되던 집계는 스크립트로 바꿈 |
 | 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링했다(4분류 κ 0.808, [검수 결과](results/transfer/review_agreement.md)) |
-| 실험 2~4 (Validation 단계) | Claude (Anthropic) | Kaggle 커널과 분석 코드 작성·실행 | 시험 실행으로 분할·표본 지문 일치를 확인한 뒤 본 실행. 분석 규칙은 BERT 결과를 받기 전에 변경 표에 커밋. 작성자 검토 예정 |
-| 오류 분석 | Claude (Anthropic) | 표본 추출, 자동 유형, 검토 시트와 집계 코드 | '라벨 의심'은 작성자가 주석 지침과 대조해 400문장을 판단. 두 모델 표본에 함께 뽑힌 22문장에서 판단이 모두 같음 |
-| Test·전이 세트 평가 | Claude (Anthropic) | 추론 커널과 채점 코드 작성·실행 | 판정 규칙, 추론 코드, 채점 코드를 차례로 커밋한 뒤 예측을 내려받음. Validation을 Test 대신 넣은 리허설이 Validation 단계 수치를 그대로 재현했고, 체크포인트로 다시 계산한 Validation 로짓이 저장된 값과 비트 단위로 같았다. 작성자 검토 예정 |
-| 사후 실험 1, 추론 비용 | Claude (Anthropic) | 변형 문장 생성(Kiwi 형태소 결합), 분석·측정 코드 작성과 실행 | 분석 계획을 모델 실행 전에 변경 표에 커밋했다. 계획 밖 분석은 표시하고 계획한 수치가 바뀌지 않음을 확인했다. 로컬 CPU 예측이 Kaggle 예측과 160문장 모두 같았다. 변형 문장의 문법은 Claude가 확인했고 작성자 확인 예정 |
+| 실험 2~4 (Validation 단계) | Claude (Anthropic) | Kaggle 커널과 분석 코드 작성·실행 | 시험 실행으로 분할·표본 지문 일치를 확인한 뒤 본 실행. 분석 규칙은 BERT 결과를 받기 전에 변경 표에 커밋. 작성자가 코드를 확인했다 |
+| 오류 분석 | Claude (Anthropic) | 표본 추출, 자동 유형, 검토 시트와 집계 코드 | '라벨 의심'은 작성자가 생성형 AI 없이 주석 지침과 대조해 400문장을 판단. 두 모델 표본에 함께 뽑힌 22문장에서 판단이 모두 같음 |
+| Test·전이 세트 평가 | Claude (Anthropic) | 추론 커널과 채점 코드 작성·실행 | 판정 규칙, 추론 코드, 채점 코드를 차례로 커밋한 뒤 예측을 내려받음. Validation을 Test 대신 넣은 리허설이 Validation 단계 수치를 그대로 재현했고, 체크포인트로 다시 계산한 Validation 로짓이 저장된 값과 비트 단위로 같았다. 작성자가 코드를 확인했다 |
+| 사후 실험 1, 추론 비용 | Claude (Anthropic) | 변형 문장 생성(Kiwi 형태소 결합), 분석·측정 코드 작성과 실행 | 분석 계획을 모델 실행 전에 변경 표에 커밋했다. 계획 밖 분석은 표시하고 계획한 수치가 바뀌지 않음을 확인했다. 로컬 CPU 예측이 Kaggle 예측과 160문장 모두 같았다. 변형 문장 160개의 문법은 Claude가 확인한 뒤 작성자가 다시 확인했다 |
+| 오류 비교 (고친 문장 대 둘 다 틀림) | Claude (Anthropic) | 분석 코드 작성과 실행 | 자동 유형 규칙은 오류 표본과 같은 코드를 썼다. 라벨 의심은 작성자 판단을 그대로 썼다 |
+| 보고서 | Claude (Anthropic) | 보고서 초안 작성 | 수치는 결과 파일에서 옮겼고 작성자가 검토한다 |
 
 ## 역할 분담
 
