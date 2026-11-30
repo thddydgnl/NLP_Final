@@ -1,0 +1,12 @@
+# Python 3.13 (Kaggle 커널: Python 3.13.16, scikit-learn 1.6.1과 같은 계열)
+# 전체 고정 목록은 requirements-lock.txt
+pandas==2.3.3
+scikit-learn==1.6.1
+numpy==2.5.5
+kiwipiepy==0.25.1
+kiwipiepy_model==0.25.0
+pyarrow==26.0.1
+matplotlib==3.11.2
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
