@@ -1,0 +1,14 @@
+{
+  "id": "songyonghwi/nlp-final-exp2-bert",
+  "title": "nlp-final-exp2-bert",
+  "code_file": "exp2_bert.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": ["songyonghwi/nlp-final-inputs"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
