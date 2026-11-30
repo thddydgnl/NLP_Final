@@ -10,12 +10,14 @@ epoch with the highest Validation macro-F1 is kept (ties go to the earlier epoch
 max_length is the smallest multiple of 8 that truncates at most 0.1% of Train.
 
 Runs: full Train with seeds 42/43/44 (3 epochs, checkpoints saved), and the fixed
-10% (3 epochs) and 1% (30 epochs) subsamples from data/splits/subsamples.csv.
+10% (3 epochs) and 1% subsamples from data/splits/subsamples.csv. The 1% runs use
+30 epochs (updates matched to 10%) and, as a side comparison, 3 epochs.
 Only the official Train file is read. The official Test file is never downloaded
 here; Test is scored once, later, after every choice is frozen.
 
 Outputs (DIR): max_length.json, run.json, runs/<run>/{history.json, metrics.json,
-val_logits.npz}, ckpt/<run>/ (model + tokenizer, full-Train runs only).
+val_logits.npz (best epoch), val_pred_epochs.npz (argmax of every epoch, for
+selection on one half of Validation)}, ckpt/<run>/ (model + tokenizer, full-Train runs only).
 """
 from __future__ import annotations
 
@@ -134,7 +136,7 @@ def main() -> None:
         runs = [("full_s42", None, 42, 1), ("p01_s42", tr["id"].sample(64, random_state=0).tolist(), 42, 2)]
     else:
         runs = [(f"full_s{s}", None, s, 3) for s in SEEDS]
-        for frac, tag, epochs in ((0.10, "p10", 3), (0.01, "p01", 30)):
+        for frac, tag, epochs in ((0.10, "p10", 3), (0.01, "p01", 30), (0.01, "p01e3", 3)):
             for s in SEEDS:
                 runs.append((f"{tag}_s{s}", subs[(subs.seed == s) & (np.isclose(subs.frac, frac))]["id"].tolist(), s, epochs))
     print(f"mode={args.mode} device={device} train={len(tr)} val={len(va)} runs={[r[0] for r in runs]}", flush=True)
@@ -189,7 +191,7 @@ def main() -> None:
         scaler = torch.amp.GradScaler(device.type, enabled=device.type == "cuda")
         loader = torch.utils.data.DataLoader(data, batch_size=BATCH, shuffle=True, collate_fn=collate,
                                              generator=torch.Generator().manual_seed(seed))
-        history, best = [], {"macro_f1": -1.0}
+        history, best, epoch_preds = [], {"macro_f1": -1.0}, []
         steps = 0
         for epoch in range(1, epochs + 1):
             model.train()
@@ -208,6 +210,7 @@ def main() -> None:
                 steps += 1
             logits = predict(model)
             pred = logits.argmax(1)
+            epoch_preds.append(pred.astype(np.int8))
             f1 = float(f1_score(y_va, pred, average="macro", labels=list(range(7))))
             rec = {"epoch": epoch, "steps": steps, "train_loss": float(np.mean(losses)), "val_macro_f1": f1,
                    "val_accuracy": float(accuracy_score(y_va, pred)), "seconds": round(time.time() - t_ep, 1)}
@@ -230,6 +233,7 @@ def main() -> None:
         (rd / "history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
         (rd / "metrics.json").write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
         np.savez_compressed(rd / "val_logits.npz", ids=va["id"].to_numpy(), labels=y_va, logits=best["logits"].astype(np.float32))
+        np.savez_compressed(rd / "val_pred_epochs.npz", ids=va["id"].to_numpy(), labels=y_va, preds=np.stack(epoch_preds))
         summary[name] = {k: metrics[k] for k in ("seed", "n_train", "epochs", "best_epoch", "val_macro_f1", "val_accuracy", "seconds")}
         print("DONE", name, summary[name], flush=True)
         del model, opt

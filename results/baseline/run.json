@@ -1,0 +1,71 @@
+{
+  "condition": "morph_all",
+  "split_fingerprint": "d1cfefdff50a8fb5",
+  "subsample_fingerprint": "f95a072cc9ebe0f3",
+  "runs": {
+    "full": {
+      "seed": null,
+      "n_train": 43867,
+      "val_macro_f1": 0.7276774317824779,
+      "val_accuracy": 0.8619219839834668,
+      "vocab": 124794,
+      "seconds": 9.2
+    },
+    "p10_s42": {
+      "seed": 42,
+      "n_train": 4386,
+      "val_macro_f1": 0.5597264155344256,
+      "val_accuracy": 0.7933350555412039,
+      "vocab": 24546,
+      "seconds": 0.8
+    },
+    "p10_s43": {
+      "seed": 43,
+      "n_train": 4386,
+      "val_macro_f1": 0.5519374375415251,
+      "val_accuracy": 0.7895892534228881,
+      "vocab": 24807,
+      "seconds": 0.8
+    },
+    "p10_s44": {
+      "seed": 44,
+      "n_train": 4386,
+      "val_macro_f1": 0.5515048091039068,
+      "val_accuracy": 0.794755877034358,
+      "vocab": 24712,
+      "seconds": 0.8
+    },
+    "p01_s42": {
+      "seed": 42,
+      "n_train": 438,
+      "val_macro_f1": 0.34259981106233933,
+      "val_accuracy": 0.6683027641436321,
+      "vocab": 4162,
+      "seconds": 0.1
+    },
+    "p01_s43": {
+      "seed": 43,
+      "n_train": 438,
+      "val_macro_f1": 0.3512682689325458,
+      "val_accuracy": 0.6725652286230948,
+      "vocab": 4335,
+      "seconds": 0.1
+    },
+    "p01_s44": {
+      "seed": 44,
+      "n_train": 438,
+      "val_macro_f1": 0.33811124971871764,
+      "val_accuracy": 0.6730818909842418,
+      "vocab": 4175,
+      "seconds": 0.1
+    }
+  },
+  "matches_exp1_selected": true,
+  "result_fingerprint": "e7e01e7a136dc5ab",
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.5.5"
+  },
+  "seconds_total": 12.9
+}
