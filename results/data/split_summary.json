@@ -1,0 +1,52 @@
+{
+  "official_train_rows": 55134,
+  "dropped": {
+    "conflicting_labels": 466,
+    "exact_duplicate": 3059
+  },
+  "cleaned_official_train_rows": 51609,
+  "sizes": {
+    "train": 43867,
+    "val": 7742,
+    "test": 6121
+  },
+  "label_counts": {
+    "train": {
+      "조각": 3966,
+      "진술": 13577,
+      "질문": 12871,
+      "명령": 9268,
+      "수사의문": 1243,
+      "수사명령": 630,
+      "억양 의존": 2312
+    },
+    "val": {
+      "조각": 700,
+      "진술": 2396,
+      "질문": 2272,
+      "명령": 1636,
+      "수사의문": 219,
+      "수사명령": 111,
+      "억양 의존": 408
+    },
+    "test": {
+      "조각": 600,
+      "진술": 1830,
+      "질문": 1786,
+      "명령": 1296,
+      "수사의문": 174,
+      "수사명령": 108,
+      "억양 의존": 327
+    }
+  },
+  "near_dup_threshold": 0.8,
+  "near_dup": {
+    "val_rate": 0.0327,
+    "val_n": 253,
+    "val_exact": 0,
+    "test_rate": 0.1292,
+    "test_n": 791,
+    "test_exact": 608
+  },
+  "split_fingerprint": "d1cfefdff50a8fb5"
+}
