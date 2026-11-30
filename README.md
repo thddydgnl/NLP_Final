@@ -17,7 +17,7 @@
 - [x] Test·전이 세트 1회 평가 (실험 2, 4, 5와 가설 판정 열 개): [판정](results/final/judgments.md), [exp2](results/final/exp2_test.md), [exp4](results/final/exp4_test.md), [exp5](results/final/exp5_transfer.md). 코드 커밋 `e07f672`, 플래그 [TEST_EVALUATED.json](results/final/TEST_EVALUATED.json). 이후 실험은 사후 실험이며 Test를 쓰지 않는다.
 - [x] 사후 실험 1: '좀'·보조용언 '주-'를 뺀 변형 문장으로 전이 세트 천장의 원인 확인 ([cue_ablation.md](results/posthoc/cue_ablation.md)), CPU 추론 비용 ([inference_cost.md](results/exp4/inference_cost.md))
 - [x] 시연([src/demo.py](src/demo.py))과 실행 노트북([notebooks/final_demo.ipynb](notebooks/final_demo.ipynb), 결과 요약과 시연)
-- [ ] 보고서와 발표 자료
+- [x] 보고서 (PDF로 따로 제출, 발표는 없음)
 
 ## Test·전이 세트 결과 (1회 평가)
 
@@ -125,7 +125,7 @@ python -I src/make_notebook.py           # 결과 요약과 시연 노트북을 
 | Test·전이 세트 평가 | Claude (Anthropic) | 추론 커널과 채점 코드 작성·실행 | 판정 규칙, 추론 코드, 채점 코드를 차례로 커밋한 뒤 예측을 내려받음. Validation을 Test 대신 넣은 리허설이 Validation 단계 수치를 그대로 재현했고, 체크포인트로 다시 계산한 Validation 로짓이 저장된 값과 비트 단위로 같았다. 작성자가 코드를 확인했다 |
 | 사후 실험 1, 추론 비용 | Claude (Anthropic) | 변형 문장 생성(Kiwi 형태소 결합), 분석·측정 코드 작성과 실행 | 분석 계획을 모델 실행 전에 변경 표에 커밋했다. 계획 밖 분석은 표시하고 계획한 수치가 바뀌지 않음을 확인했다. 로컬 CPU 예측이 Kaggle 예측과 160문장 모두 같았다. 변형 문장 160개의 문법은 Claude가 확인한 뒤 작성자가 다시 확인했다 |
 | 오류 비교 (고친 문장 대 둘 다 틀림) | Claude (Anthropic) | 분석 코드 작성과 실행 | 자동 유형 규칙은 오류 표본과 같은 코드를 썼다. 라벨 의심은 작성자 판단을 그대로 썼다 |
-| 보고서 | Claude (Anthropic) | 보고서 초안 작성 | 수치는 결과 파일에서 옮겼고 작성자가 검토한다 |
+| 보고서 | Claude (Anthropic, Haiku 검토자) | 보고서 초안 작성, 문장 다듬기, 교수님 채점 방식을 흉내 낸 검토 | 수치는 결과 파일에서 옮겼고, 검토 지적은 결과 파일과 대조한 뒤 반영했다. 작성자가 검토한다 |
 
 ## 역할 분담
 
