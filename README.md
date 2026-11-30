@@ -10,7 +10,7 @@
 - [x] 데이터 내려받기와 검증 ([results/data/verification.md](results/data/verification.md))
 - [x] 탐색적 분석 ([results/eda/eda.md](results/eda/eda.md))
 - [x] 정제·분할 고정과 근접 중복 점검 ([results/data/split_summary.md](results/data/split_summary.md))
-- [x] 전이 평가 세트 초안 ([docs/transfer_set_review.md](docs/transfer_set_review.md)) — 작성자 확정과 검수 대기
+- [x] 전이 평가 세트 확정 ([docs/transfer_set.md](docs/transfer_set.md)) — 검수자 독립 라벨링 진행 중
 - [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md))
 - [ ] 실험 2~4: klue/bert-base, 학습량, 확신도와 판단 보류
 - [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5)
@@ -44,7 +44,8 @@ python -I src/download_data.py           # 3i4K를 고정 리비전으로 내려
 python -I src/verify_data.py             # 원본·사본·논문 수치 대조
 python -I src/eda.py                     # 탐색적 분석 (공식 Train만 사용)
 python -I src/prepare_splits.py          # 정제, Train/Validation 분할, 근접 중복 점검
-python -I src/check_transfer_set.py      # 전이 평가 세트 규칙 점검
+python -I src/check_transfer_set.py      # 전이 평가 세트 규칙 점검, docs/transfer_set.md 생성
+python -I src/make_reviewer_sheet.py     # 검수자용 블라인드 시트 (문장 순서 섞음, 정답 없음)
 python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 ```
 
@@ -74,7 +75,7 @@ python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 | --- | --- | --- | --- |
 | 기획 | Claude (Anthropic) | 주제 후보 검토, 기획서 초안 | 작성자가 원 출처를 직접 확인 |
 | 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자 검토 예정 |
-| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성 | 작성자가 문장과 라벨을 확정하고, 검수자 1명이 독립적으로 라벨링 (예정) |
+| 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 검수 시트 생성 | 작성자가 문장과 라벨을 검토해 그대로 확정. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링 (진행 중) |
 
 ## 역할 분담
 

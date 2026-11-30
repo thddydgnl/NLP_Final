@@ -1,13 +1,13 @@
-"""Validate the hand-written transfer set and render a review document.
+"""Validate the hand-written transfer set and render its documentation page.
 
-Usage:  python -I src/check_transfer_set.py [data/transfer/transfer_set_draft.csv]
+Usage:  python -I src/check_transfer_set.py [data/transfer/transfer_set.csv]
 
 Checks the design rules in docs/preregistration.md (section 7) and the
 proposal: 60 direct/indirect pairs (hope, ability, hint x 20), 40 controls,
 politeness balanced 10/10 inside every group, same politeness inside a pair,
 eojeol-count difference <= 2 inside a pair, no punctuation, no duplicate
 sentences, no exact overlap with 3i4K, and consistent gold labels.
-Writes docs/transfer_set_review.md and exits with status 1 if a rule fails.
+Writes docs/transfer_set.md and exits with status 1 if a rule fails.
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ PUNCT = re.compile(r"[.?!,~…;:\"'()]")
 
 
 def main() -> None:
-    path = Path(sys.argv[1]) if len(sys.argv) > 1 else TRANSFER / "transfer_set_draft.csv"
+    path = Path(sys.argv[1]) if len(sys.argv) > 1 else TRANSFER / "transfer_set.csv"
     df = pd.read_csv(path, dtype=str).fillna("")
     df["text"] = df["text"].map(normalize_text)
     df["eojeol"] = df["text"].str.split().map(len)
@@ -74,8 +74,9 @@ def main() -> None:
         problems.append("3i4K에 똑같은 문장이 있음: " + ", ".join(overlap))
 
     lines = [
-        "# 전이 평가 세트 검토용 문서", "",
-        f"원본: `{path.relative_to(ROOT)}`. 초안은 Claude가 작성했고, 최종 문장과 라벨은 작성자가 확정한다.", "",
+        "# 전이 평가 세트", "",
+        f"원본: `{path.relative_to(ROOT)}`. 초안은 Claude가 작성했고, 작성자가 문장과 라벨을 검토해 그대로 확정했다. "
+        "검수자 1명이 문장만 보고 독립적으로 라벨을 붙인다(`src/make_reviewer_sheet.py`).", "",
         "## 자동 점검 결과", "",
         ("모든 규칙을 통과했다." if not problems else "\n".join(f"- {p}" for p in problems)), "",
         "점검한 규칙: 직접·간접 60쌍(희망·가능·암시 각 20쌍)과 통제 40문장, 유형마다 해요체 10·반말 10, "
@@ -99,13 +100,7 @@ def main() -> None:
         sub = df[df["type"] == t]
         rows = [[r["item_id"], r["politeness"], r["text"], r["gold_intent"]] for _, r in sub.iterrows()]
         lines += [f"## {TYPE_KO[t]} (20문장)", "", md_table(["번호", "높임", "문장", "정답"], rows), ""]
-    lines += [
-        "## 확인해 주실 것", "",
-        "1. 문장이 실제로 할 법한 말인지. 어색한 문장은 번호와 고칠 문장을 알려 주세요.",
-        "2. 정답 라벨이 맞는지. 특히 희망 표현(A)과 암시(C)가 의도대로 읽히는지.",
-        "3. 바꾸면 쌍의 높임과 어절 수 규칙을 지켜야 합니다. 고친 뒤 이 스크립트를 다시 돌리면 자동 점검됩니다.",
-    ]
-    out = ROOT / "docs" / "transfer_set_review.md"
+    out = ROOT / "docs" / "transfer_set.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{len(df)}문장, 문제 {len(problems)}건 -> {out.relative_to(ROOT)}")
     for p in problems:
