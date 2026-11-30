@@ -1,0 +1,20 @@
+{
+  "full_s42": {
+    "val_max_abs_logit_diff": 0.0,
+    "val_argmax_agreement": 1.0,
+    "val_macro_f1_recomputed": 0.8387256214138618,
+    "val_macro_f1_saved": 0.8387256214138618
+  },
+  "full_s43": {
+    "val_max_abs_logit_diff": 0.0,
+    "val_argmax_agreement": 1.0,
+    "val_macro_f1_recomputed": 0.8382851427871392,
+    "val_macro_f1_saved": 0.8382851427871392
+  },
+  "full_s44": {
+    "val_max_abs_logit_diff": 0.0,
+    "val_argmax_agreement": 1.0,
+    "val_macro_f1_recomputed": 0.8437367550464376,
+    "val_macro_f1_saved": 0.8437367550464376
+  }
+}

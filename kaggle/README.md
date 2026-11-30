@@ -27,6 +27,21 @@ mv results/exp2/exp2_bert results/exp2/raw          # 분석 스크립트가 읽
 
 `kernels output`은 체크포인트(`ckpt/`)를 빼고 결과와 실행 로그만 받는다. 체크포인트는 Kaggle 커널 출력(비공개)에 남겨 두고, Test를 한 번 평가할 때 그 출력을 커널 입력으로 붙여 다시 불러온다.
 
+## Test 1회 추론 (실험 2, 4, 5)
+
+커널 `songyonghwi/nlp-final-test-infer`(`kaggle/test_infer/`, `src/final_infer_bert.py`의 사본)는 학습 커널의 출력(체크포인트)을 입력으로 붙여 시드 42·43·44 모델의 Validation·Test·전이 세트 로짓을 계산한다. 공식 Test 파일은 고정 커밋에서 내려받아 SHA-256을 확인하고 라벨 열은 읽자마자 버린다. 전이 세트는 문장 ID와 문장만 올린다(`transfer_texts.csv`). 채점은 로컬 `src/final_eval.py`만 한다.
+
+```bash
+python -I src/build_kaggle_inputs.py              # transfer_texts.csv와 추론 스크립트 사본
+kaggle datasets version -p kaggle/inputs -m "..."
+kaggle kernels push -p kaggle/test_infer
+kaggle kernels output songyonghwi/nlp-final-test-infer -p results/final
+mv results/final/final_infer results/final/raw
+python -I src/final_eval.py                       # 한 번만 (TEST_EVALUATED 플래그)
+```
+
+`results/final/raw/check.json`에서 다시 계산한 Validation 로짓이 학습 때 저장한 값과 같은지 본다(이번 실행은 세 시드 모두 최대 차이 0.0).
+
 ## 확인할 것
 
 - `run.json`의 `split_fingerprint`가 `d1cfefdff50a8fb5`, `subsample_fingerprint`가 `f95a072cc9ebe0f3`인지(로컬 분할·표본과 같은지).

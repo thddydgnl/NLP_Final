@@ -14,10 +14,19 @@
 - [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md)), 사후 비교 ([results/exp1/posthoc.md](results/exp1/posthoc.md))
 - [x] 실험 2~4의 Validation 단계: 기준선과 klue/bert-base 비교, 학습량, 확신도와 판단 보류 ([exp2](results/exp2/validation_summary.md), [exp3](results/exp3/summary.md), [exp4](results/exp4/validation_summary.md))
 - [x] 오류 분석: 표본 뽑기 ([summary.md](results/error_analysis/summary.md))와 작성자의 '라벨 의심' 판단 ([final.md](results/error_analysis/final.md))
-- [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5): 모든 선택을 동결하고 검수가 끝난 뒤 한 번
+- [x] Test·전이 세트 1회 평가 (실험 2, 4, 5와 가설 판정 열 개): [판정](results/final/judgments.md), [exp2](results/final/exp2_test.md), [exp4](results/final/exp4_test.md), [exp5](results/final/exp5_transfer.md). 코드 커밋 `e07f672`, 플래그 [TEST_EVALUATED.json](results/final/TEST_EVALUATED.json). 이후 실험은 사후 실험이며 Test를 쓰지 않는다.
 - [ ] 보고서와 발표 자료
 
-## 지금까지의 주요 결과 (Test와 전이 세트는 아직 쓰지 않음)
+## Test·전이 세트 결과 (1회 평가)
+
+- 실험 2: Test macro-F1은 klue/bert-base 0.846 ± 0.002(시드 3개, 정확도 0.910), 기준선 0.740, 공백 토큰 LR 0.545다. 시드 42 BERT − 기준선은 +0.106 [+0.087, +0.127]이고, 근접 중복 791문장을 빼면 +0.124 [+0.099, +0.149]로 더 벌어진다. McNemar는 기준선만 맞힘 222, BERT만 맞힘 504다.
+- 가설 2는 확인하지 못했다. 오류 감소율 기준 통계량이 −0.048 [−0.120, +0.023]이다. F1 개선 폭 자체는 수사의문 +0.245, 수사명령 +0.184, 억양 의존 +0.111로 세 목표 클래스가 크지만, 오를 여지 대비 비율은 조각(0.80)이 가장 크다.
+- 실험 4: 보정 전 기준선은 과소확신(평균 확신도 − 정확도 −0.070), BERT는 과확신(+0.058)이다(가설 4a: 기준선 반대 방향, BERT 지지). 온도 보정 뒤 ECE는 0.070 → 0.015, 0.058 → 0.023이다. 확률 보류는 억양 의존·수사 표현에 몰렸다(BERT +21.5%p [+17.8, +25.4], 가설 4b 지지).
+- 명령 여부만 보는 비용으로는 되묻기 정책(BERT 1,000발화당 303)이 '보류 없음'(282)보다 낮아지지 않았다. 억양 의존 예측을 모두 되묻는 규칙이 비용을 올린다.
+- 실험 5: 희망·가능 간접 요청 40쌍은 두 모델 모두 직접 요청과 똑같이 100% 명령으로 분류했다. 하락 폭이 0이라 가설 5a·5b·5c는 '확인하지 못함(차이 0)'이다. 학습 데이터에서 '면 좋겠' 문장의 76%가 진술인데도 희망 간접 문장을 진술로 분류한 경우는 없었다.
+- 암시 간접 문장 20개는 두 모델 모두 명령으로 분류하지 않았다(진술 19~20). 통제 40문장의 오탐률은 0%다. BERT는 '-어(요)'로 끝나는 통제 진술 8문장을 억양 의존으로 분류했다. 검수자도 그중 2문장에 '끝을 올리면 질문으로 읽힌다'는 메모를 달았다.
+
+## Validation 단계와 데이터의 주요 결과
 
 - 내려받은 3i4K(61,255문장)는 원저자 저장소와 Hugging Face 사본이 한 줄도 다르지 않았고, 클래스별 문장 수가 논문과 같았다. 구두점이 들어간 문장은 없다.
 - 공식 Train에서 라벨 충돌 466행과 완전 중복 3,059행을 지운 뒤 Train 43,867, Validation 7,742문장으로 나눴다. 근접 중복은 Validation 253문장(3.3%), 공식 Test 791문장(12.9%)이다.
@@ -65,6 +74,8 @@ python -I src/exp3_learning_curve.py     # 실험 3 (Validation 절반으로 에
 python -I src/exp4_calibration.py        # 실험 4 Validation 단계 (온도, ECE, 보류, 비용)
 python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 검토 시트는 저장소 밖에 저장)
 python -I src/error_review.py            # 작성자의 라벨 의심 판단으로 최종 유형 집계 (완료 시트는 --import로 한 번만 읽음)
+# Test·전이 세트 BERT 로짓은 Kaggle 커널에서 계산: kaggle/README.md ('Test 1회 추론')
+python -I src/final_eval.py              # Test·전이 세트 1회 채점과 가설 판정 (이미 평가함: 다시 계산은 --rescore --reason)
 ```
 
 모든 결과 파일에는 분할 지문과 결과 지문(SHA-256 앞 16자리)을 남긴다. 분할 지문은 `d1cfefdff50a8fb5`, 학습량 표본 지문은 `f95a072cc9ebe0f3`, 실험 1의 결과 지문은 `e4c0708b684ebdeb`(재실행 일치), BERT 실행의 결과 지문은 `f860fe1f597c866a`다. BERT 체크포인트는 Kaggle 커널 출력(비공개)에 두고, 에포크별 예측과 최고 에포크의 Validation 로짓은 `results/exp2/raw/`에 있다.
@@ -98,6 +109,8 @@ python -I src/error_review.py            # 작성자의 라벨 의심 판단으�
 | 기획서 검증 (2회) | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)). 재현 안 되던 집계는 스크립트로 바꿈 |
 | 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링했다(4분류 κ 0.808, [검수 결과](results/transfer/review_agreement.md)) |
 | 실험 2~4 (Validation 단계) | Claude (Anthropic) | Kaggle 커널과 분석 코드 작성·실행 | 시험 실행으로 분할·표본 지문 일치를 확인한 뒤 본 실행. 분석 규칙은 BERT 결과를 받기 전에 변경 표에 커밋. 작성자 검토 예정 |
+| 오류 분석 | Claude (Anthropic) | 표본 추출, 자동 유형, 검토 시트와 집계 코드 | '라벨 의심'은 작성자가 주석 지침과 대조해 400문장을 판단. 두 모델 표본에 함께 뽑힌 22문장에서 판단이 모두 같음 |
+| Test·전이 세트 평가 | Claude (Anthropic) | 추론 커널과 채점 코드 작성·실행 | 판정 규칙, 추론 코드, 채점 코드를 차례로 커밋한 뒤 예측을 내려받음. Validation을 Test 대신 넣은 리허설이 Validation 단계 수치를 그대로 재현했고, 체크포인트로 다시 계산한 Validation 로짓이 저장된 값과 비트 단위로 같았다. 작성자 검토 예정 |
 
 ## 역할 분담
 

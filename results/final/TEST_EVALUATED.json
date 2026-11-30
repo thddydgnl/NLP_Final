@@ -1,0 +1,87 @@
+{
+  "evaluated_at": "2026-11-30T10:37:07+00:00",
+  "commit": "e07f672e687515dac8e8dde8400abb8d43a83837",
+  "result_fingerprint": "b0ad90caa5bb6518",
+  "inputs": {
+    "test_file_sha256": "d74c5b376c7d231bd4d5a94de855e47b6e70c96abeeaaf75cffbdb8506a87ff2",
+    "baseline_model_sha256": "d5f62887fb62eeac03a74aac94df13180a83a1780f3755531da70e052e2f9f47",
+    "baseline_val_repro_max_abs_diff": 0.0,
+    "bert": {
+      "kernel_run": {
+        "runs": [
+          "full_s42",
+          "full_s43",
+          "full_s44"
+        ],
+        "max_length": 40,
+        "eval_batch": 128,
+        "fp16_autocast": true,
+        "split_fingerprint": "d1cfefdff50a8fb5",
+        "test_sha256": "d74c5b376c7d231bd4d5a94de855e47b6e70c96abeeaaf75cffbdb8506a87ff2",
+        "n_test": 6121,
+        "n_transfer": 160,
+        "transfer_text_fingerprint": "6b5a642d346d3808",
+        "output_sha256": {
+          "full_s42": {
+            "val_logits.npz": "13b9e2ff6e47163232d63b63be98908c24fdf2333f967528eaf02a3f00198c28",
+            "test_logits.npz": "768b3aa3e83311de885aecc215a4c0ab07f10c4fbe3336e05d8d4726eca83fc4",
+            "transfer_logits.npz": "4395c849f016e88b65e38323017b48dd2cff5fe0a19aa7fe33d5c78fab7ea3ec"
+          },
+          "full_s43": {
+            "val_logits.npz": "fad70d322678a494c4af0dcc0236af828873b2ff3e28198754feb327a8c1384d",
+            "test_logits.npz": "9d35d73f7296f35bb522e057d7873f90bb259322518fda624a998e4c8f46008d",
+            "transfer_logits.npz": "997b446afb120a7a5c84133c88b29c4dc0b32733f890f0d412ebe4fc35a6ddb1"
+          },
+          "full_s44": {
+            "val_logits.npz": "5929835bede6b19e5112c5f0d28fb94910ab4a0878d7b9495137f90896d5cc77",
+            "test_logits.npz": "9957966b7c0c77da15c0b86c864bf50745702c43f7c6297b86f7d9ced6869a9d",
+            "transfer_logits.npz": "275406e7fc3173b8d54383d52391cb7946074d413e2fc9e5157a4ef9629b4e4a"
+          }
+        },
+        "versions": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "transformers": "5.20.2",
+          "numpy": "2.1.3",
+          "gpu": "Tesla T4"
+        },
+        "seconds_total": 126.7
+      },
+      "validation_reproduction": {
+        "full_s42": {
+          "val_max_abs_logit_diff": 0.0,
+          "val_argmax_agreement": 1.0,
+          "val_macro_f1_recomputed": 0.8387256214138618,
+          "val_macro_f1_saved": 0.8387256214138618
+        },
+        "full_s43": {
+          "val_max_abs_logit_diff": 0.0,
+          "val_argmax_agreement": 1.0,
+          "val_macro_f1_recomputed": 0.8382851427871392,
+          "val_macro_f1_saved": 0.8382851427871392
+        },
+        "full_s44": {
+          "val_max_abs_logit_diff": 0.0,
+          "val_argmax_agreement": 1.0,
+          "val_macro_f1_recomputed": 0.8437367550464376,
+          "val_macro_f1_saved": 0.8437367550464376
+        }
+      },
+      "files_sha256": {
+        "full_s42": {
+          "test_logits.npz": "768b3aa3e83311de885aecc215a4c0ab07f10c4fbe3336e05d8d4726eca83fc4",
+          "transfer_logits.npz": "4395c849f016e88b65e38323017b48dd2cff5fe0a19aa7fe33d5c78fab7ea3ec"
+        },
+        "full_s43": {
+          "test_logits.npz": "9d35d73f7296f35bb522e057d7873f90bb259322518fda624a998e4c8f46008d",
+          "transfer_logits.npz": "997b446afb120a7a5c84133c88b29c4dc0b32733f890f0d412ebe4fc35a6ddb1"
+        },
+        "full_s44": {
+          "test_logits.npz": "9957966b7c0c77da15c0b86c864bf50745702c43f7c6297b86f7d9ced6869a9d",
+          "transfer_logits.npz": "275406e7fc3173b8d54383d52391cb7946074d413e2fc9e5157a4ef9629b4e4a"
+        }
+      }
+    }
+  },
+  "rescored": []
+}

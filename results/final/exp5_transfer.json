@@ -1,0 +1,802 @@
+{
+  "models": {
+    "baseline": {
+      "before": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 1.0
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "hope": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ability": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "after": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 0.95
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 0.95
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 0.95
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.050000000000000044,
+            "ci95": [
+              0.0,
+              0.125
+            ]
+          },
+          "hope": {
+            "point": 0.050000000000000044,
+            "ci95": [
+              0.0,
+              0.15000000000000002
+            ]
+          },
+          "ability": {
+            "point": 0.050000000000000044,
+            "ci95": [
+              0.0,
+              0.15000000000000002
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            -0.15000000000000002,
+            0.15000000000000002
+          ]
+        }
+      },
+      "hope_indirect_pred_dist": {
+        "명령": 20
+      },
+      "hope_indirect_as_statement": 0.0,
+      "by_politeness": {
+        "반말/direct": 1.0,
+        "반말/indirect": 1.0,
+        "해요체/direct": 1.0,
+        "해요체/indirect": 1.0
+      },
+      "by_jaccard_bin": {
+        "0.3-0.5/direct": [
+          1.0,
+          10
+        ],
+        "0.3-0.5/indirect": [
+          1.0,
+          10
+        ],
+        "<0.3/direct": [
+          1.0,
+          19
+        ],
+        "<0.3/indirect": [
+          1.0,
+          24
+        ],
+        ">=0.5/direct": [
+          1.0,
+          11
+        ],
+        ">=0.5/indirect": [
+          1.0,
+          6
+        ]
+      },
+      "hint_direct_detect": 1.0,
+      "hint_indirect": {
+        "pred_dist": {
+          "진술": 20
+        },
+        "command": 0.0,
+        "abstain_after": 0.1,
+        "executed_after": 0.0,
+        "by_reviewer_label": {
+          "요청": {
+            "n": 13,
+            "command": 0.0,
+            "abstain_after": 0.15384615384615385
+          },
+          "진술": {
+            "n": 3,
+            "command": 0.0,
+            "abstain_after": 0.0
+          },
+          "판단 불가": {
+            "n": 4,
+            "command": 0.0,
+            "abstain_after": 0.0
+          }
+        }
+      },
+      "control_false_positive": {
+        "before": 0.0,
+        "after": 0.0,
+        "control_question": 0.0,
+        "control_statement": 0.0
+      },
+      "control_memo_items": {
+        "S07": "진술",
+        "S08": "진술",
+        "S10": "진술",
+        "S13": "진술",
+        "S16": "진술",
+        "S20": "질문"
+      }
+    },
+    "full_s42": {
+      "before": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 1.0
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "hope": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ability": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "after": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 1.0
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "hope": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ability": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hope_indirect_pred_dist": {
+        "명령": 20
+      },
+      "hope_indirect_as_statement": 0.0,
+      "by_politeness": {
+        "반말/direct": 1.0,
+        "반말/indirect": 1.0,
+        "해요체/direct": 1.0,
+        "해요체/indirect": 1.0
+      },
+      "by_jaccard_bin": {
+        "0.3-0.5/direct": [
+          1.0,
+          10
+        ],
+        "0.3-0.5/indirect": [
+          1.0,
+          10
+        ],
+        "<0.3/direct": [
+          1.0,
+          19
+        ],
+        "<0.3/indirect": [
+          1.0,
+          24
+        ],
+        ">=0.5/direct": [
+          1.0,
+          11
+        ],
+        ">=0.5/indirect": [
+          1.0,
+          6
+        ]
+      },
+      "hint_direct_detect": 1.0,
+      "hint_indirect": {
+        "pred_dist": {
+          "진술": 19,
+          "억양 의존": 1
+        },
+        "command": 0.0,
+        "abstain_after": 0.1,
+        "executed_after": 0.0,
+        "by_reviewer_label": {
+          "요청": {
+            "n": 13,
+            "command": 0.0,
+            "abstain_after": 0.15384615384615385
+          },
+          "진술": {
+            "n": 3,
+            "command": 0.0,
+            "abstain_after": 0.0
+          },
+          "판단 불가": {
+            "n": 4,
+            "command": 0.0,
+            "abstain_after": 0.0
+          }
+        }
+      },
+      "control_false_positive": {
+        "before": 0.0,
+        "after": 0.0,
+        "control_question": 0.0,
+        "control_statement": 0.0
+      },
+      "control_memo_items": {
+        "S07": "진술",
+        "S08": "진술",
+        "S10": "진술",
+        "S13": "진술",
+        "S16": "억양 의존",
+        "S20": "억양 의존"
+      }
+    },
+    "full_s43": {
+      "before": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 0.95
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 0.975
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.025000000000000022,
+            "ci95": [
+              0.0,
+              0.07500000000000001
+            ]
+          },
+          "hope": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ability": {
+            "point": 0.050000000000000044,
+            "ci95": [
+              0.0,
+              0.15000000000000002
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": -0.050000000000000044,
+          "ci95": [
+            -0.15000000000000002,
+            0.0
+          ]
+        }
+      },
+      "after": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 0.9
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 0.95
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 0.925
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.07500000000000001,
+            "ci95": [
+              0.0,
+              0.175
+            ]
+          },
+          "hope": {
+            "point": 0.09999999999999998,
+            "ci95": [
+              0.0,
+              0.25
+            ]
+          },
+          "ability": {
+            "point": 0.050000000000000044,
+            "ci95": [
+              0.0,
+              0.15000000000000002
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.04999999999999993,
+          "ci95": [
+            -0.09999999999999998,
+            0.19999999999999996
+          ]
+        }
+      },
+      "hope_indirect_pred_dist": {
+        "명령": 20
+      },
+      "hope_indirect_as_statement": 0.0,
+      "by_politeness": {
+        "반말/direct": 1.0,
+        "반말/indirect": 1.0,
+        "해요체/direct": 1.0,
+        "해요체/indirect": 0.95
+      },
+      "by_jaccard_bin": {
+        "0.3-0.5/direct": [
+          1.0,
+          10
+        ],
+        "0.3-0.5/indirect": [
+          1.0,
+          10
+        ],
+        "<0.3/direct": [
+          1.0,
+          19
+        ],
+        "<0.3/indirect": [
+          0.9583333333333334,
+          24
+        ],
+        ">=0.5/direct": [
+          1.0,
+          11
+        ],
+        ">=0.5/indirect": [
+          1.0,
+          6
+        ]
+      },
+      "hint_direct_detect": 1.0,
+      "hint_indirect": {
+        "pred_dist": {
+          "진술": 19,
+          "억양 의존": 1
+        },
+        "command": 0.0,
+        "abstain_after": 0.1,
+        "executed_after": 0.0,
+        "by_reviewer_label": {
+          "요청": {
+            "n": 13,
+            "command": 0.0,
+            "abstain_after": 0.15384615384615385
+          },
+          "진술": {
+            "n": 3,
+            "command": 0.0,
+            "abstain_after": 0.0
+          },
+          "판단 불가": {
+            "n": 4,
+            "command": 0.0,
+            "abstain_after": 0.0
+          }
+        }
+      },
+      "control_false_positive": {
+        "before": 0.0,
+        "after": 0.0,
+        "control_question": 0.0,
+        "control_statement": 0.0
+      },
+      "control_memo_items": {
+        "S07": "진술",
+        "S08": "진술",
+        "S10": "진술",
+        "S13": "진술",
+        "S16": "억양 의존",
+        "S20": "억양 의존"
+      }
+    },
+    "full_s44": {
+      "before": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 1.0
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "hope": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ability": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "after": {
+        "rates": {
+          "hope": {
+            "direct": 1.0,
+            "indirect": 0.9
+          },
+          "ability": {
+            "direct": 1.0,
+            "indirect": 1.0
+          },
+          "all": {
+            "direct": 1.0,
+            "indirect": 0.95
+          }
+        },
+        "drop": {
+          "all": {
+            "point": 0.04999999999999999,
+            "ci95": [
+              0.0,
+              0.125
+            ]
+          },
+          "hope": {
+            "point": 0.09999999999999998,
+            "ci95": [
+              0.0,
+              0.25
+            ]
+          },
+          "ability": {
+            "point": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hope_minus_ability": {
+          "point": 0.09999999999999998,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        }
+      },
+      "hope_indirect_pred_dist": {
+        "명령": 20
+      },
+      "hope_indirect_as_statement": 0.0,
+      "by_politeness": {
+        "반말/direct": 1.0,
+        "반말/indirect": 1.0,
+        "해요체/direct": 1.0,
+        "해요체/indirect": 1.0
+      },
+      "by_jaccard_bin": {
+        "0.3-0.5/direct": [
+          1.0,
+          10
+        ],
+        "0.3-0.5/indirect": [
+          1.0,
+          10
+        ],
+        "<0.3/direct": [
+          1.0,
+          19
+        ],
+        "<0.3/indirect": [
+          1.0,
+          24
+        ],
+        ">=0.5/direct": [
+          1.0,
+          11
+        ],
+        ">=0.5/indirect": [
+          1.0,
+          6
+        ]
+      },
+      "hint_direct_detect": 1.0,
+      "hint_indirect": {
+        "pred_dist": {
+          "진술": 18,
+          "억양 의존": 2
+        },
+        "command": 0.0,
+        "abstain_after": 0.1,
+        "executed_after": 0.0,
+        "by_reviewer_label": {
+          "요청": {
+            "n": 13,
+            "command": 0.0,
+            "abstain_after": 0.15384615384615385
+          },
+          "진술": {
+            "n": 3,
+            "command": 0.0,
+            "abstain_after": 0.0
+          },
+          "판단 불가": {
+            "n": 4,
+            "command": 0.0,
+            "abstain_after": 0.0
+          }
+        }
+      },
+      "control_false_positive": {
+        "before": 0.0,
+        "after": 0.0,
+        "control_question": 0.0,
+        "control_statement": 0.0
+      },
+      "control_memo_items": {
+        "S07": "진술",
+        "S08": "진술",
+        "S10": "진술",
+        "S13": "진술",
+        "S16": "억양 의존",
+        "S20": "억양 의존"
+      }
+    }
+  },
+  "review": {
+    "pairs": [
+      {
+        "type": "hope",
+        "pairs": 20,
+        "excluded": 0,
+        "kept": 20
+      },
+      {
+        "type": "ability",
+        "pairs": 20,
+        "excluded": 0,
+        "kept": 20
+      },
+      {
+        "type": "hint",
+        "pairs": 20,
+        "excluded": 16,
+        "kept": 4
+      }
+    ],
+    "hypothesis_5c_judged": true
+  },
+  "h5b_before": {
+    "point": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "h5b_after": {
+    "point": 0.050000000000000044,
+    "ci95": [
+      0.0,
+      0.125
+    ]
+  },
+  "inclusive_equals_main": true,
+  "baseline_oov": {
+    "ability/direct": 0.005555,
+    "ability/indirect": 0.003845,
+    "control_question/control": 0.0,
+    "control_statement/control": 0.0,
+    "hint/direct": 0.008334999999999999,
+    "hint/indirect": 0.005555,
+    "hope/direct": 0.007145,
+    "hope/indirect": 0.0045449999999999996
+  },
+  "seed_range": {
+    "before": {
+      "hope": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          1.0,
+          1.0
+        ]
+      },
+      "ability": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          0.95,
+          1.0
+        ]
+      },
+      "all": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          0.975,
+          1.0
+        ]
+      }
+    },
+    "after": {
+      "hope": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          0.9,
+          1.0
+        ]
+      },
+      "ability": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          0.95,
+          1.0
+        ]
+      },
+      "all": {
+        "direct": [
+          1.0,
+          1.0
+        ],
+        "indirect": [
+          0.925,
+          1.0
+        ]
+      }
+    }
+  },
+  "hope_convention_statement_share": 0.7586206896551724
+}
