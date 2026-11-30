@@ -1,0 +1,14 @@
+{
+  "id": "songyonghwi/nlp-final-test-infer",
+  "title": "nlp-final-test-infer",
+  "code_file": "final_infer_bert.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": ["songyonghwi/nlp-final-inputs"],
+  "competition_sources": [],
+  "kernel_sources": ["songyonghwi/nlp-final-exp2-bert"],
+  "model_sources": []
+}
