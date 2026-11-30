@@ -6,31 +6,36 @@
 
 ## 진행 상황
 
-- [x] 사전 등록: 평가 규칙과 가설 ([docs/preregistration.md](docs/preregistration.md))
+- [x] 사전 등록: 평가 규칙과 가설 ([docs/preregistration.md](docs/preregistration.md), 변경은 맨 아래 '기획 대비 변경' 표)
 - [x] 데이터 내려받기와 검증 ([results/data/verification.md](results/data/verification.md))
-- [x] 탐색적 분석 ([results/eda/eda.md](results/eda/eda.md))
+- [x] 탐색적 분석 ([results/eda/eda.md](results/eda/eda.md), 요청 표현 집계 [results/eda/request_forms.md](results/eda/request_forms.md))
 - [x] 정제·분할 고정과 근접 중복 점검 ([results/data/split_summary.md](results/data/split_summary.md))
 - [x] 전이 평가 세트 2판 ([docs/transfer_set.md](docs/transfer_set.md), [개정 내역](docs/transfer_set_changes.md)) — 작성자 재확인과 검수 대기
-- [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md))
-- [ ] 실험 2~4: klue/bert-base, 학습량, 확신도와 판단 보류
-- [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5)
+- [x] 실험 1: 전처리 5조건 비교 ([results/exp1/summary.md](results/exp1/summary.md)), 사후 비교 ([results/exp1/posthoc.md](results/exp1/posthoc.md))
+- [x] 실험 2~4의 Validation 단계: 기준선과 klue/bert-base 비교, 학습량, 확신도와 판단 보류 ([exp2](results/exp2/validation_summary.md), [exp3](results/exp3/summary.md), [exp4](results/exp4/validation_summary.md))
+- [x] 오류 분석 표본 뽑기 ([results/error_analysis/summary.md](results/error_analysis/summary.md)) — 작성자의 '라벨 의심' 판단 대기
+- [ ] Test·전이 세트 최종 평가 (실험 2, 4, 5): 모든 선택을 동결하고 검수가 끝난 뒤 한 번
 - [ ] 보고서와 발표 자료
 
-## 지금까지의 주요 결과
+## 지금까지의 주요 결과 (Test와 전이 세트는 아직 쓰지 않음)
 
 - 내려받은 3i4K(61,255문장)는 원저자 저장소와 Hugging Face 사본이 한 줄도 다르지 않았고, 클래스별 문장 수가 논문과 같았다. 구두점이 들어간 문장은 없다.
-- 공식 Train에서 완전 중복 3,059행과 라벨 충돌 466행을 지운 뒤 Train 43,867, Validation 7,742문장으로 나눴다. 공식 Test 6,121문장 가운데 791문장(12.9%)은 학습 데이터와 근접 중복이라, Test 점수는 이 문장을 뺀 부분집합으로도 보고한다.
-- 문장 끝 어미 '-어'는 공식 Train 17,293문장에 쓰이며 명령 40%, 질문 30%, 진술 17%로 갈린다. 글자만으로는 의도가 정해지지 않는 문장이 많다는 뜻이다. 구두점이 없어 Kiwi는 문장 끝 어미의 20%를 연결어미(EC)로 분석하므로, 태그와 관계없이 마지막 어미를 썼다.
-- 실험 1에서는 형태소 전체 조건이 Validation macro-F1 0.728로 가장 높아 기준선이 됐다. 명사만 남기면 0.435로 가장 낮았고, 어미·조사만 남겨도 0.610이었다(가설 1 지지).
+- 공식 Train에서 라벨 충돌 466행과 완전 중복 3,059행을 지운 뒤 Train 43,867, Validation 7,742문장으로 나눴다. 근접 중복은 Validation 253문장(3.3%), 공식 Test 791문장(12.9%)이다.
+- 문장 끝 어미 '-어'는 공식 Train 17,293문장에 쓰이며 명령 40%, 질문 30%, 진술 17%로 갈린다. 구두점이 없어 Kiwi는 문장 끝 어미의 20%를 연결어미(EC)로 분석하므로, 태그와 관계없이 마지막 어미를 썼다.
+- 실험 1: 형태소 전체 조건이 Validation macro-F1 0.728로 가장 높아 기준선이 됐다. 명사만 0.435로 가장 낮고 어미·조사만 0.610이다(가설 1 지지). 사후 비교에서 어미·조사만 빼면 0.648로 −0.079 [−0.096, −0.061] 낮아진다.
+- 실험 2 (Validation): klue/bert-base는 macro-F1 0.840 ± 0.003(시드 3개)으로 기준선보다 0.111 [0.093, 0.131] 높다. 클래스별 F1 개선 폭은 수사명령(+0.29)과 수사의문(+0.15)이 크지만, 오류 감소율로 보면 조각(0.80)이 가장 크고 세 목표 클래스 평균이 나머지보다 낮다(가설 2의 판정은 Test에서).
+- 실험 3 (Validation 뒤 절반): BERT − 기준선 차이는 1% +0.377, 10% +0.222, 100% +0.108로 Train이 작을수록 크다(가설 3 지지). 단, 1%를 3 에포크로만 학습하면 차이가 +0.171로 줄어, 1% 조건의 이점에는 에포크 수의 영향이 섞여 있다.
+- 실험 4 (Validation): 보정 전 기준선은 과소확신(평균 확신도 − 정확도 −0.066), BERT는 과확신(+0.051)이다. 확률로만 보류하면 두 모델 모두 억양 의존·수사 표현 문장의 보류율이 나머지보다 20%p 이상 높다. 최종 ECE와 기대 비용은 Test에서 낸다.
 
 ## 저장소 구조
 
 ```
-docs/            사전 등록, 전이 세트 검토 문서
-src/             데이터 준비와 실험 코드 (실행 순서는 아래)
-data/splits/     분할 결과 (문장 ID와 라벨만 저장, 문장 원문 없음)
+docs/            사전 등록, 전이 세트 문서
+src/             데이터 준비, 실험, 분석 코드 (실행 순서는 아래)
+kaggle/          BERT 실험용 Kaggle 커널·데이터셋 설정 (kaggle/README.md)
+data/splits/     분할과 학습량 표본 (문장 ID와 라벨만, 문장 원문 없음)
 data/transfer/   직접 작성한 전이 평가 세트
-results/         단계별 지표와 요약 (data, eda, exp1, …)
+results/         단계별 지표와 요약 (data, eda, exp1~4, baseline, error_analysis)
 ```
 
 ## 실행 방법
@@ -43,13 +48,22 @@ pip install -r requirements.txt          # 정확한 버전은 requirements-lock
 python -I src/download_data.py           # 3i4K를 고정 리비전으로 내려받음 (data/raw/, git 제외)
 python -I src/verify_data.py             # 원본·사본·논문 수치 대조
 python -I src/eda.py                     # 탐색적 분석 (공식 Train만 사용)
+python -I src/eda_request_forms.py       # 전이 세트 설계에 쓴 요청 표현 집계
 python -I src/prepare_splits.py          # 정제, Train/Validation 분할, 근접 중복 점검
 python -I src/check_transfer_set.py      # 전이 평가 세트 규칙 점검, docs/transfer_set.md 생성
 python -I src/make_reviewer_sheet.py     # 검수자용 블라인드 시트 (문장 순서 섞음, 정답 없음)
 python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
+python -I src/exp1_posthoc.py            # 실험 1 사후 비교 (어미·조사 제외, NB alpha)
+python -I src/make_subsamples.py         # 실험 3의 1%·10% 표본 고정
+python -I src/baseline_runs.py           # 기준선: 전체 Train과 표본마다 학습, Validation 확률 저장
+# BERT(실험 2·3)는 Kaggle T4에서 실행: kaggle/README.md
+python -I src/exp2_validation.py         # 실험 2 Validation 단계
+python -I src/exp3_learning_curve.py     # 실험 3 (Validation 절반으로 에포크 선택, 나머지 절반으로 평가)
+python -I src/exp4_calibration.py        # 실험 4 Validation 단계 (온도, ECE, 보류, 비용)
+python -I src/error_sample.py            # 오류 분석 표본 (문장이 든 검토 시트는 저장소 밖에 저장)
 ```
 
-모든 결과 파일에는 분할 지문과 결과 지문(SHA-256 앞 16자리)을 남긴다. 실험 1의 결과 지문은 `e4c0708b684ebdeb`이며, 같은 환경에서 다시 실행해 같은 값이 나오는 것을 확인했다.
+모든 결과 파일에는 분할 지문과 결과 지문(SHA-256 앞 16자리)을 남긴다. 분할 지문은 `d1cfefdff50a8fb5`, 학습량 표본 지문은 `f95a072cc9ebe0f3`, 실험 1의 결과 지문은 `e4c0708b684ebdeb`(재실행 일치), BERT 실행의 결과 지문은 `f860fe1f597c866a`다. BERT 체크포인트는 Kaggle 커널 출력(비공개)에 두고, 에포크별 예측과 최고 에포크의 Validation 로짓은 `results/exp2/raw/`에 있다.
 
 ## 데이터 안내
 
@@ -62,9 +76,11 @@ python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 | 이름 | 용도 | 라이선스 |
 | --- | --- | --- |
 | [3i4K](https://github.com/warnikchow/3i4k) | 학습·평가 데이터 | CC BY-SA 4.0 (원저자 저장소 기준. Hugging Face 사본 카드는 상단 태그 CC BY 4.0, 본문 CC BY-SA 4.0으로 서로 달라 원저자 표기를 따름) |
-| [klue/bert-base](https://huggingface.co/klue/bert-base) | 실험 2~4 사전학습 모델 | CC BY-SA 4.0 |
+| `data/splits/`의 라벨 | 3i4K에서 온 분할 라벨 | CC BY-SA 4.0 (3i4K를 따름) |
+| [klue/bert-base](https://huggingface.co/klue/bert-base) (리비전 `77c8b3d`) | 실험 2~4 사전학습 모델 | CC BY-SA 4.0 |
 | kiwipiepy 0.25.1 | 형태소 분석 | Apache-2.0 |
 | scikit-learn 1.6.1, pandas 2.3.3, numpy | 기준선 모델과 데이터 처리 | BSD-3-Clause |
+| PyTorch 2.11, Transformers 5.20 (Kaggle 환경) | BERT 학습 | BSD-3-Clause, Apache-2.0 |
 | 이 저장소의 코드와 전이 평가 세트 | | MIT ([LICENSE](LICENSE)) |
 
 ## 생성형 AI 사용 기록
@@ -75,8 +91,9 @@ python -I src/exp1_preprocessing.py      # 실험 1 (CPU, 약 1~2분)
 | --- | --- | --- | --- |
 | 기획 | Claude (Anthropic) | 주제 후보 검토, 기획서 초안 | 작성자가 원 출처를 직접 확인 |
 | 데이터 준비·실험 1 | Claude (Anthropic) | 코드 작성과 실행, 결과 요약 문서 생성 | 모든 수치는 스크립트가 결과 파일로 남기고, 다시 실행해 결과 지문이 같은지 확인. 작성자 검토 예정 |
-| 기획서 검증 | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)) |
+| 기획서 검증 (2회) | Claude (Opus·Haiku 검토자) | 교수님 채점 방식을 흉내 낸 기획서 검토, 사실 확인 | 지적마다 원 출처와 데이터로 다시 확인한 뒤 반영 ([사전 등록의 변경 표](docs/preregistration.md#기획-대비-변경)). 재현 안 되던 집계는 스크립트로 바꿈 |
 | 전이 평가 세트 | Claude (Anthropic) | 160문장 초안 작성, 기획서 검증 지적에 따른 2판 개정, 검수 시트 생성 | 작성자가 1판을 확인했고 2판을 재확인한다. 검수자 1명이 정답을 보지 않고 독립적으로 라벨링 (예정) |
+| 실험 2~4 (Validation 단계) | Claude (Anthropic) | Kaggle 커널과 분석 코드 작성·실행 | 시험 실행으로 분할·표본 지문 일치를 확인한 뒤 본 실행. 분석 규칙은 BERT 결과를 받기 전에 변경 표에 커밋. 작성자 검토 예정 |
 
 ## 역할 분담
 

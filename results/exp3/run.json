@@ -1,44 +1,73 @@
 {
   "halves_fingerprint": "97b61d0a460246a0",
   "n_half_b": 3871,
-  "epochs_selected_on_half_a": {},
+  "epochs_selected_on_half_a": {
+    "p01_s42": 9,
+    "p01_s43": 13,
+    "p01_s44": 12,
+    "p10_s42": 3,
+    "p10_s43": 3,
+    "p10_s44": 3,
+    "full_s42": 3,
+    "full_s43": 2,
+    "full_s44": 3,
+    "p01e3_s42": 3,
+    "p01e3_s43": 3,
+    "p01e3_s44": 3
+  },
   "curve": [
     {
       "condition": "1%",
       "baseline_mean": 0.3434407289916343,
       "baseline_sd": 0.006543517945739865,
-      "bert_mean": null,
-      "bert_sd": null,
-      "gap": null,
-      "n_bert_runs": 0
+      "bert_mean": 0.7202928765187532,
+      "bert_sd": 0.012359478603931386,
+      "gap": 0.3768521475271189,
+      "n_bert_runs": 3
     },
     {
       "condition": "10%",
       "baseline_mean": 0.546899454727691,
       "baseline_sd": 0.0063171047550689835,
-      "bert_mean": null,
-      "bert_sd": null,
-      "gap": null,
-      "n_bert_runs": 0
+      "bert_mean": 0.7686389077807908,
+      "bert_sd": 0.022067184316197985,
+      "gap": 0.22173945305309983,
+      "n_bert_runs": 3
     },
     {
       "condition": "100%",
       "baseline_mean": 0.7225608626621508,
       "baseline_sd": 0.0,
-      "bert_mean": null,
-      "bert_sd": null,
-      "gap": null,
-      "n_bert_runs": 0
+      "bert_mean": 0.8304054591293931,
+      "bert_sd": 0.007460388290394186,
+      "gap": 0.10784459646724232,
+      "n_bert_runs": 3
     },
     {
       "condition": "1% (3 에포크)",
       "baseline_mean": 0.3434407289916343,
       "baseline_sd": 0.006543517945739865,
-      "bert_mean": null,
-      "bert_sd": null,
-      "gap": null,
-      "n_bert_runs": 0
+      "bert_mean": 0.5140912785777195,
+      "bert_sd": 0.008891601386951097,
+      "gap": 0.17065054958608522,
+      "n_bert_runs": 3
     }
   ],
-  "hypothesis_3": null
+  "hypothesis_3": {
+    "gap_1_minus_10": {
+      "point": 0.15511269447401904,
+      "ci95": [
+        0.13098140502435426,
+        0.17762210234083933
+      ]
+    },
+    "gap_10_minus_100": {
+      "point": 0.11389485658585752,
+      "ci95": [
+        0.07633948852420602,
+        0.14695723421815154
+      ]
+    },
+    "verdict": "지지"
+  }
 }
