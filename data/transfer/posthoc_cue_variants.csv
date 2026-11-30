@@ -1,0 +1,241 @@
+variant_id,item_id,pair_id,type,form,politeness,condition,has_jom,text,ending_flag,max_jaccard,nearest_label,near_dup
+A01-D:orig,A01-D,A01,hope,direct,해요체,orig,True,거실 불 좀 꺼주세요,,0.6,명령,False
+A01-D:no_jom,A01-D,A01,hope,direct,해요체,no_jom,True,거실 불 꺼주세요,,0.5,명령,False
+A01-D:no_ju,A01-D,A01,hope,direct,해요체,no_ju,True,거실 불 좀 끄세요,,0.5,명령,False
+A01-D:no_both,A01-D,A01,hope,direct,해요체,no_both,True,거실 불 끄세요,,0.375,질문,False
+A01-I:orig,A01-I,A01,hope,indirect,해요체,orig,True,거실 불 좀 꺼주시면 좋겠어요,,0.4,명령,False
+A01-I:no_jom,A01-I,A01,hope,indirect,해요체,no_jom,True,거실 불 꺼주시면 좋겠어요,,0.308,명령,False
+A01-I:no_ju,A01-I,A01,hope,indirect,해요체,no_ju,True,거실 불 좀 끄시면 좋겠어요,,0.333,명령,False
+A01-I:no_both,A01-I,A01,hope,indirect,해요체,no_both,True,거실 불 끄시면 좋겠어요,,0.231,질문,False
+A02-D:orig,A02-D,A02,hope,direct,해요체,orig,True,에어컨 온도 좀 낮춰주세요,,0.692,명령,False
+A02-D:no_jom,A02-D,A02,hope,direct,해요체,no_jom,True,에어컨 온도 낮춰주세요,,0.636,명령,False
+A02-D:no_ju,A02-D,A02,hope,direct,해요체,no_ju,True,에어컨 온도 좀 낮추세요,,0.615,명령,False
+A02-D:no_both,A02-D,A02,hope,direct,해요체,no_both,True,에어컨 온도 낮추세요,,0.545,명령,False
+A02-I:orig,A02-I,A02,hope,indirect,해요체,orig,True,에어컨 온도 좀 낮춰주시면 좋겠어요,,0.5,명령,False
+A02-I:no_jom,A02-I,A02,hope,indirect,해요체,no_jom,True,에어컨 온도 낮춰주시면 좋겠어요,,0.438,명령,False
+A02-I:no_ju,A02-I,A02,hope,indirect,해요체,no_ju,True,에어컨 온도 좀 낮추시면 좋겠어요,,0.444,명령,False
+A02-I:no_both,A02-I,A02,hope,indirect,해요체,no_both,True,에어컨 온도 낮추시면 좋겠어요,,0.375,명령,False
+A03-D:orig,A03-D,A03,hope,direct,해요체,orig,False,내일 회의 오후 세 시로 옮겨주세요,,0.208,질문,False
+A03-D:no_ju,A03-D,A03,hope,direct,해요체,no_ju,False,내일 회의 오후 세 시로 옮기세요,,0.217,질문,False
+A03-I:orig,A03-I,A03,hope,indirect,해요체,orig,False,내일 회의 오후 세 시로 옮겨주시면 좋겠어요,,0.176,명령,False
+A03-I:no_ju,A03-I,A03,hope,indirect,해요체,no_ju,False,내일 회의 오후 세 시로 옮기시면 좋겠어요,,0.182,명령,False
+A04-D:orig,A04-D,A04,hope,direct,해요체,orig,True,잔잔한 음악 좀 틀어주세요,,0.35,명령,False
+A04-D:no_jom,A04-D,A04,hope,direct,해요체,no_jom,True,잔잔한 음악 틀어주세요,,0.316,명령,False
+A04-D:no_ju,A04-D,A04,hope,direct,해요체,no_ju,True,잔잔한 음악 좀 트세요,,0.25,명령,False
+A04-D:no_both,A04-D,A04,hope,direct,해요체,no_both,True,잔잔한 음악 트세요,,0.235,명령,False
+A04-I:orig,A04-I,A04,hope,indirect,해요체,orig,True,잔잔한 음악 좀 틀어주시면 좋겠어요,,0.28,명령,False
+A04-I:no_jom,A04-I,A04,hope,indirect,해요체,no_jom,True,잔잔한 음악 틀어주시면 좋겠어요,,0.25,명령,False
+A04-I:no_ju,A04-I,A04,hope,indirect,해요체,no_ju,True,잔잔한 음악 좀 트시면 좋겠어요,,0.176,명령,False
+A04-I:no_both,A04-I,A04,hope,indirect,해요체,no_both,True,잔잔한 음악 트시면 좋겠어요,,0.188,억양 의존,False
+A05-D:orig,A05-D,A05,hope,direct,해요체,orig,False,알람 아침 일곱 시로 맞춰주세요,,0.304,명령,False
+A05-D:no_ju,A05-D,A05,hope,direct,해요체,no_ju,False,알람 아침 일곱 시로 맞추세요,,0.261,명령,False
+A05-I:orig,A05-I,A05,hope,indirect,해요체,orig,False,알람 아침 일곱 시로 맞춰주시면 좋겠어요,,0.25,명령,False
+A05-I:no_ju,A05-I,A05,hope,indirect,해요체,no_ju,False,알람 아침 일곱 시로 맞추시면 좋겠어요,,0.214,명령,False
+A06-D:orig,A06-D,A06,hope,direct,해요체,orig,True,커튼 좀 닫아주세요,,0.273,명령,False
+A06-D:no_jom,A06-D,A06,hope,direct,해요체,no_jom,True,커튼 닫아주세요,,0.125,명령,False
+A06-D:no_ju,A06-D,A06,hope,direct,해요체,no_ju,True,커튼 좀 닫으세요,,0.3,명령,False
+A06-D:no_both,A06-D,A06,hope,direct,해요체,no_both,True,커튼 닫으세요,,0.143,명령,False
+A06-I:orig,A06-I,A06,hope,indirect,해요체,orig,True,커튼 좀 닫아주시면 좋겠어요,,0.188,억양 의존,False
+A06-I:no_jom,A06-I,A06,hope,indirect,해요체,no_jom,True,커튼 닫아주시면 좋겠어요,,0.214,억양 의존,False
+A06-I:no_ju,A06-I,A06,hope,indirect,해요체,no_ju,True,커튼 좀 닫으시면 좋겠어요,,0.2,억양 의존,False
+A06-I:no_both,A06-I,A06,hope,indirect,해요체,no_both,True,커튼 닫으시면 좋겠어요,,0.231,억양 의존,False
+A07-D:orig,A07-D,A07,hope,direct,해요체,orig,False,장보기 목록에 우유 추가해주세요,,0.192,명령,False
+A07-D:no_ju,A07-D,A07,hope,direct,해요체,no_ju,False,장보기 목록에 우유 추가하세요,,0.154,명령,False
+A07-I:orig,A07-I,A07,hope,indirect,해요체,orig,False,장보기 목록에 우유 추가해주시면 좋겠어요,,0.161,명령,False
+A07-I:no_ju,A07-I,A07,hope,indirect,해요체,no_ju,False,장보기 목록에 우유 추가하시면 좋겠어요,,0.136,억양 의존,False
+A08-D:orig,A08-D,A08,hope,direct,해요체,orig,True,공기청정기 좀 켜주세요,,0.583,명령,False
+A08-D:no_jom,A08-D,A08,hope,direct,해요체,no_jom,True,공기청정기 켜주세요,,0.6,명령,False
+A08-D:no_ju,A08-D,A08,hope,direct,해요체,no_ju,True,공기청정기 좀 켜세요,,0.636,명령,False
+A08-D:no_both,A08-D,A08,hope,direct,해요체,no_both,True,공기청정기 켜세요,,0.625,명령,False
+A08-I:orig,A08-I,A08,hope,indirect,해요체,orig,True,공기청정기 좀 켜주시면 좋겠어요,,0.412,명령,False
+A08-I:no_jom,A08-I,A08,hope,indirect,해요체,no_jom,True,공기청정기 켜주시면 좋겠어요,,0.4,명령,False
+A08-I:no_ju,A08-I,A08,hope,indirect,해요체,no_ju,True,공기청정기 좀 켜시면 좋겠어요,,0.438,명령,False
+A08-I:no_both,A08-I,A08,hope,indirect,해요체,no_both,True,공기청정기 켜시면 좋겠어요,,0.385,명령,False
+A09-D:orig,A09-D,A09,hope,direct,해요체,orig,False,식당 예약 저녁 일곱 시로 바꿔주세요,,0.214,명령,False
+A09-D:no_ju,A09-D,A09,hope,direct,해요체,no_ju,False,식당 예약 저녁 일곱 시로 바꾸세요,,0.179,명령,False
+A09-I:orig,A09-I,A09,hope,indirect,해요체,orig,False,식당 예약 저녁 일곱 시로 바꿔주시면 좋겠어요,,0.182,명령,False
+A09-I:no_ju,A09-I,A09,hope,indirect,해요체,no_ju,False,식당 예약 저녁 일곱 시로 바꾸시면 좋겠어요,,0.154,명령,False
+A10-D:orig,A10-D,A10,hope,direct,해요체,orig,True,TV 소리 좀 줄여주세요,,0.429,명령,False
+A10-D:no_jom,A10-D,A10,hope,direct,해요체,no_jom,True,TV 소리 줄여주세요,,0.364,명령,False
+A10-D:no_ju,A10-D,A10,hope,direct,해요체,no_ju,True,TV 소리 좀 줄이세요,,0.357,명령,False
+A10-D:no_both,A10-D,A10,hope,direct,해요체,no_both,True,TV 소리 줄이세요,,0.25,명령,False
+A10-I:orig,A10-I,A10,hope,indirect,해요체,orig,True,TV 소리 좀 줄여주시면 좋겠어요,,0.316,명령,False
+A10-I:no_jom,A10-I,A10,hope,indirect,해요체,no_jom,True,TV 소리 줄여주시면 좋겠어요,,0.25,명령,False
+A10-I:no_ju,A10-I,A10,hope,indirect,해요체,no_ju,True,TV 소리 좀 줄이시면 좋겠어요,,0.263,명령,False
+A10-I:no_both,A10-I,A10,hope,indirect,해요체,no_both,True,TV 소리 줄이시면 좋겠어요,,0.188,억양 의존,False
+A11-D:orig,A11-D,A11,hope,direct,반말,orig,True,침실 불 좀 켜줘,,0.75,명령,False
+A11-D:no_jom,A11-D,A11,hope,direct,반말,no_jom,True,침실 불 켜줘,,0.571,명령,False
+A11-D:no_ju,A11-D,A11,hope,direct,반말,no_ju,True,침실 불 좀 켜,,0.625,명령,False
+A11-D:no_both,A11-D,A11,hope,direct,반말,no_both,True,침실 불 켜,,0.429,명령,False
+A11-I:orig,A11-I,A11,hope,indirect,반말,orig,True,침실 불 좀 켜주면 좋겠어,,0.375,명령,False
+A11-I:no_jom,A11-I,A11,hope,indirect,반말,no_jom,True,침실 불 켜주면 좋겠어,,0.231,억양 의존,False
+A11-I:no_ju,A11-I,A11,hope,indirect,반말,no_ju,True,침실 불 좀 켜면 좋겠어,,0.385,명령,False
+A11-I:no_both,A11-I,A11,hope,indirect,반말,no_both,True,침실 불 켜면 좋겠어,,0.25,억양 의존,False
+A12-D:orig,A12-D,A12,hope,direct,반말,orig,False,다음 곡으로 넘겨줘,,0.154,명령,False
+A12-D:no_ju,A12-D,A12,hope,direct,반말,no_ju,False,다음 곡으로 넘겨,,0.133,진술,False
+A12-I:orig,A12-I,A12,hope,indirect,반말,orig,False,다음 곡으로 넘겨주면 좋겠어,,0.188,억양 의존,False
+A12-I:no_ju,A12-I,A12,hope,indirect,반말,no_ju,False,다음 곡으로 넘기면 좋겠어,,0.2,억양 의존,False
+A13-D:orig,A13-D,A13,hope,direct,반말,orig,True,로봇청소기 좀 돌려줘,,0.667,명령,False
+A13-D:no_jom,A13-D,A13,hope,direct,반말,no_jom,True,로봇청소기 돌려줘,,0.5,명령,False
+A13-D:no_ju,A13-D,A13,hope,direct,반말,no_ju,True,로봇청소기 좀 돌려,,0.727,명령,False
+A13-D:no_both,A13-D,A13,hope,direct,반말,no_both,True,로봇청소기 돌려,,0.5,명령,False
+A13-I:orig,A13-I,A13,hope,indirect,반말,orig,True,로봇청소기 좀 돌려주면 좋겠어,,0.562,명령,False
+A13-I:no_jom,A13-I,A13,hope,indirect,반말,no_jom,True,로봇청소기 돌려주면 좋겠어,,0.353,명령,False
+A13-I:no_ju,A13-I,A13,hope,indirect,반말,no_ju,True,로봇청소기 좀 돌리면 좋겠어,,0.412,명령,False
+A13-I:no_both,A13-I,A13,hope,indirect,반말,no_both,True,로봇청소기 돌리면 좋겠어,,0.308,명령,False
+A14-D:orig,A14-D,A14,hope,direct,반말,orig,True,현관문 좀 잠가줘,,0.455,명령,False
+A14-D:no_jom,A14-D,A14,hope,direct,반말,no_jom,True,현관문 잠가줘,,0.8,명령,True
+A14-D:no_ju,A14-D,A14,hope,direct,반말,no_ju,True,현관문 좀 잠가,,0.5,명령,False
+A14-D:no_both,A14-D,A14,hope,direct,반말,no_both,True,현관문 잠가,,1.0,명령,True
+A14-I:orig,A14-I,A14,hope,indirect,반말,orig,True,현관문 좀 잠가주면 좋겠어,,0.312,명령,False
+A14-I:no_jom,A14-I,A14,hope,indirect,반말,no_jom,True,현관문 잠가주면 좋겠어,,0.4,명령,False
+A14-I:no_ju,A14-I,A14,hope,indirect,반말,no_ju,True,현관문 좀 잠그면 좋겠어,,0.333,명령,False
+A14-I:no_both,A14-I,A14,hope,indirect,반말,no_both,True,현관문 잠그면 좋겠어,,0.3,명령,False
+A15-D:orig,A15-D,A15,hope,direct,반말,orig,False,할 일 목록에 보고서 제출 넣어줘,,0.192,질문,False
+A15-D:no_ju,A15-D,A15,hope,direct,반말,no_ju,False,할 일 목록에 보고서 제출 넣어,,0.2,질문,False
+A15-I:orig,A15-I,A15,hope,indirect,반말,orig,False,할 일 목록에 보고서 제출 넣어주면 좋겠어,,0.161,질문,False
+A15-I:no_ju,A15-I,A15,hope,indirect,반말,no_ju,False,할 일 목록에 보고서 제출 넣으면 좋겠어,,0.182,억양 의존,False
+A16-D:orig,A16-D,A16,hope,direct,반말,orig,True,가습기 좀 켜줘,,0.5,명령,False
+A16-D:no_jom,A16-D,A16,hope,direct,반말,no_jom,True,가습기 켜줘,,0.6,명령,False
+A16-D:no_ju,A16-D,A16,hope,direct,반말,no_ju,True,가습기 좀 켜,,0.4,명령,False
+A16-D:no_both,A16-D,A16,hope,direct,반말,no_both,True,가습기 켜,,0.4,명령,False
+A16-I:orig,A16-I,A16,hope,indirect,반말,orig,True,가습기 좀 켜주면 좋겠어,,0.261,명령,False
+A16-I:no_jom,A16-I,A16,hope,indirect,반말,no_jom,True,가습기 켜주면 좋겠어,,0.25,명령,False
+A16-I:no_ju,A16-I,A16,hope,indirect,반말,no_ju,True,가습기 좀 켜면 좋겠어,,0.267,명령,False
+A16-I:no_both,A16-I,A16,hope,indirect,반말,no_both,True,가습기 켜면 좋겠어,,0.273,억양 의존,False
+A17-D:orig,A17-D,A17,hope,direct,반말,orig,False,엄마한테 곧 도착한다고 문자 보내줘,,0.28,명령,False
+A17-D:no_ju,A17-D,A17,hope,direct,반말,no_ju,False,엄마한테 곧 도착한다고 문자 보내,,0.24,명령,False
+A17-I:orig,A17-I,A17,hope,indirect,반말,orig,False,엄마한테 곧 도착한다고 문자 보내주면 좋겠어,,0.194,명령,False
+A17-I:no_ju,A17-I,A17,hope,indirect,반말,no_ju,False,엄마한테 곧 도착한다고 문자 보내면 좋겠어,,0.2,명령,False
+A18-D:orig,A18-D,A18,hope,direct,반말,orig,True,거실 보일러 온도 좀 올려줘,,0.769,명령,False
+A18-D:no_jom,A18-D,A18,hope,direct,반말,no_jom,True,거실 보일러 온도 올려줘,,0.571,명령,False
+A18-D:no_ju,A18-D,A18,hope,direct,반말,no_ju,True,거실 보일러 온도 좀 올려,,0.692,명령,False
+A18-D:no_both,A18-D,A18,hope,direct,반말,no_both,True,거실 보일러 온도 올려,,0.5,명령,False
+A18-I:orig,A18-I,A18,hope,indirect,반말,orig,True,거실 보일러 온도 좀 올려주면 좋겠어,,0.5,명령,False
+A18-I:no_jom,A18-I,A18,hope,indirect,반말,no_jom,True,거실 보일러 온도 올려주면 좋겠어,,0.35,명령,False
+A18-I:no_ju,A18-I,A18,hope,indirect,반말,no_ju,True,거실 보일러 온도 좀 올리면 좋겠어,,0.421,명령,False
+A18-I:no_both,A18-I,A18,hope,indirect,반말,no_both,True,거실 보일러 온도 올리면 좋겠어,,0.3,명령,False
+A19-D:orig,A19-D,A19,hope,direct,반말,orig,True,영상 자막 좀 켜줘,,0.3,명령,False
+A19-D:no_jom,A19-D,A19,hope,direct,반말,no_jom,True,영상 자막 켜줘,,0.125,명령,False
+A19-D:no_ju,A19-D,A19,hope,direct,반말,no_ju,True,영상 자막 좀 켜,,0.2,명령,False
+A19-D:no_both,A19-D,A19,hope,direct,반말,no_both,True,영상 자막 켜,,0.059,명령,False
+A19-I:orig,A19-I,A19,hope,indirect,반말,orig,True,영상 자막 좀 켜주면 좋겠어,,0.188,억양 의존,False
+A19-I:no_jom,A19-I,A19,hope,indirect,반말,no_jom,True,영상 자막 켜주면 좋겠어,,0.214,억양 의존,False
+A19-I:no_ju,A19-I,A19,hope,indirect,반말,no_ju,True,영상 자막 좀 켜면 좋겠어,,0.2,억양 의존,False
+A19-I:no_both,A19-I,A19,hope,indirect,반말,no_both,True,영상 자막 켜면 좋겠어,,0.231,억양 의존,False
+A20-D:orig,A20-D,A20,hope,direct,반말,orig,False,오늘 저녁 약속 취소해줘,,0.714,명령,False
+A20-D:no_ju,A20-D,A20,hope,direct,반말,no_ju,False,오늘 저녁 약속 취소해,,0.643,명령,False
+A20-I:orig,A20-I,A20,hope,indirect,반말,orig,False,오늘 저녁 약속 취소해주면 좋겠어,,0.45,명령,False
+A20-I:no_ju,A20-I,A20,hope,indirect,반말,no_ju,False,오늘 저녁 약속 취소하면 좋겠어,,0.474,질문,False
+B01-D:orig,B01-D,B01,ability,direct,해요체,orig,True,블루투스 좀 켜주세요,,0.375,명령,False
+B01-D:no_jom,B01-D,B01,ability,direct,해요체,no_jom,True,블루투스 켜주세요,,0.25,명령,False
+B01-D:no_ju,B01-D,B01,ability,direct,해요체,no_ju,True,블루투스 좀 켜세요,,0.357,명령,False
+B01-D:no_both,B01-D,B01,ability,direct,해요체,no_both,True,블루투스 켜세요,,0.231,명령,False
+B01-I:orig,B01-I,B01,ability,indirect,해요체,orig,True,블루투스 좀 켜주실 수 있어요,,0.286,명령,False
+B01-I:no_jom,B01-I,B01,ability,indirect,해요체,no_jom,True,블루투스 켜주실 수 있어요,,0.231,억양 의존,False
+B01-I:no_ju,B01-I,B01,ability,indirect,해요체,no_ju,True,블루투스 좀 켜실 수 있어요,-ㄹ 수 있어(요),0.263,명령,False
+B01-I:no_both,B01-I,B01,ability,indirect,해요체,no_both,True,블루투스 켜실 수 있어요,-ㄹ 수 있어(요),0.25,억양 의존,False
+B02-D:orig,B02-D,B02,ability,direct,해요체,orig,False,택시 한 대 불러주세요,,0.185,명령,False
+B02-D:no_ju,B02-D,B02,ability,direct,해요체,no_ju,False,택시 한 대 부르세요,,0.158,명령,False
+B02-I:orig,B02-I,B02,ability,indirect,해요체,orig,False,택시 한 대 불러주실 수 있나요,,0.167,질문,False
+B02-I:no_ju,B02-I,B02,ability,indirect,해요체,no_ju,False,택시 한 대 부르실 수 있나요,,0.174,질문,False
+B03-D:orig,B03-D,B03,ability,direct,해요체,orig,True,아빠한테 전화 좀 걸어주세요,,0.467,명령,False
+B03-D:no_jom,B03-D,B03,ability,direct,해요체,no_jom,True,아빠한테 전화 걸어주세요,,0.667,명령,False
+B03-D:no_ju,B03-D,B03,ability,direct,해요체,no_ju,True,아빠한테 전화 좀 거세요,,0.462,질문,False
+B03-D:no_both,B03-D,B03,ability,direct,해요체,no_both,True,아빠한테 전화 거세요,,0.545,질문,False
+B03-I:orig,B03-I,B03,ability,indirect,해요체,orig,True,아빠한테 전화 좀 걸어주실 수 있어요,,0.35,명령,False
+B03-I:no_jom,B03-I,B03,ability,indirect,해요체,no_jom,True,아빠한테 전화 걸어주실 수 있어요,,0.471,명령,False
+B03-I:no_ju,B03-I,B03,ability,indirect,해요체,no_ju,True,아빠한테 전화 좀 거실 수 있어요,-ㄹ 수 있어(요),0.333,질문,False
+B03-I:no_both,B03-I,B03,ability,indirect,해요체,no_both,True,아빠한테 전화 거실 수 있어요,-ㄹ 수 있어(요),0.375,질문,False
+B04-D:orig,B04-D,B04,ability,direct,해요체,orig,False,회사까지 가는 길 안내해주세요,,0.211,억양 의존,False
+B04-D:no_ju,B04-D,B04,ability,direct,해요체,no_ju,False,회사까지 가는 길 안내하세요,,0.222,억양 의존,False
+B04-I:orig,B04-I,B04,ability,indirect,해요체,orig,False,회사까지 가는 길 안내해주실래요,,0.2,질문,False
+B04-I:no_ju,B04-I,B04,ability,indirect,해요체,no_ju,False,회사까지 가는 길 안내하실래요,,0.211,억양 의존,False
+B05-D:orig,B05-D,B05,ability,direct,해요체,orig,True,화면 밝기 좀 낮춰주세요,,0.467,명령,False
+B05-D:no_jom,B05-D,B05,ability,direct,해요체,no_jom,True,화면 밝기 낮춰주세요,,0.333,명령,False
+B05-D:no_ju,B05-D,B05,ability,direct,해요체,no_ju,True,화면 밝기 좀 낮추세요,,0.333,명령,False
+B05-D:no_both,B05-D,B05,ability,direct,해요체,no_both,True,화면 밝기 낮추세요,,0.25,명령,False
+B05-I:orig,B05-I,B05,ability,indirect,해요체,orig,True,화면 밝기 좀 낮춰주실 수 있을까요,,0.333,명령,False
+B05-I:no_jom,B05-I,B05,ability,indirect,해요체,no_jom,True,화면 밝기 낮춰주실 수 있을까요,,0.261,명령,False
+B05-I:no_ju,B05-I,B05,ability,indirect,해요체,no_ju,True,화면 밝기 좀 낮추실 수 있을까요,,0.292,명령,False
+B05-I:no_both,B05-I,B05,ability,indirect,해요체,no_both,True,화면 밝기 낮추실 수 있을까요,,0.227,명령,False
+B06-D:orig,B06-D,B06,ability,direct,해요체,orig,True,세탁기 좀 돌려주세요,,0.6,명령,False
+B06-D:no_jom,B06-D,B06,ability,direct,해요체,no_jom,True,세탁기 돌려주세요,,0.571,억양 의존,False
+B06-D:no_ju,B06-D,B06,ability,direct,해요체,no_ju,True,세탁기 좀 돌리세요,,0.5,명령,False
+B06-D:no_both,B06-D,B06,ability,direct,해요체,no_both,True,세탁기 돌리세요,,0.429,억양 의존,False
+B06-I:orig,B06-I,B06,ability,indirect,해요체,orig,True,세탁기 좀 돌려주실래요,,0.545,명령,False
+B06-I:no_jom,B06-I,B06,ability,indirect,해요체,no_jom,True,세탁기 돌려주실래요,,0.5,억양 의존,False
+B06-I:no_ju,B06-I,B06,ability,indirect,해요체,no_ju,True,세탁기 좀 돌리실래요,,0.455,명령,False
+B06-I:no_both,B06-I,B06,ability,indirect,해요체,no_both,True,세탁기 돌리실래요,,0.375,억양 의존,False
+B07-D:orig,B07-D,B07,ability,direct,해요체,orig,False,엄마 생신 선물 장바구니에 담아주세요,,0.138,질문,False
+B07-D:no_ju,B07-D,B07,ability,direct,해요체,no_ju,False,엄마 생신 선물 장바구니에 담으세요,,0.143,질문,False
+B07-I:orig,B07-I,B07,ability,indirect,해요체,orig,False,엄마 생신 선물 장바구니에 담아주실 수 있어요,,0.146,명령,False
+B07-I:no_ju,B07-I,B07,ability,indirect,해요체,no_ju,False,엄마 생신 선물 장바구니에 담으실 수 있어요,-ㄹ 수 있어(요),0.132,진술,False
+B08-D:orig,B08-D,B08,ability,direct,해요체,orig,True,방해 금지 모드 좀 켜주세요,,0.235,명령,False
+B08-D:no_jom,B08-D,B08,ability,direct,해요체,no_jom,True,방해 금지 모드 켜주세요,,0.158,명령,False
+B08-D:no_ju,B08-D,B08,ability,direct,해요체,no_ju,True,방해 금지 모드 좀 켜세요,,0.176,명령,False
+B08-D:no_both,B08-D,B08,ability,direct,해요체,no_both,True,방해 금지 모드 켜세요,,0.167,명령,False
+B08-I:orig,B08-I,B08,ability,indirect,해요체,orig,True,방해 금지 모드 좀 켜주시겠어요,,0.211,명령,False
+B08-I:no_jom,B08-I,B08,ability,indirect,해요체,no_jom,True,방해 금지 모드 켜주시겠어요,,0.143,명령,False
+B08-I:no_ju,B08-I,B08,ability,indirect,해요체,no_ju,True,방해 금지 모드 좀 켜시겠어요,,0.158,명령,False
+B08-I:no_both,B08-I,B08,ability,indirect,해요체,no_both,True,방해 금지 모드 켜시겠어요,,0.15,명령,False
+B09-D:orig,B09-D,B09,ability,direct,해요체,orig,False,팀장님께 보고서 메일로 보내주세요,,0.229,명령,False
+B09-D:no_ju,B09-D,B09,ability,direct,해요체,no_ju,False,팀장님께 보고서 메일로 보내세요,,0.235,명령,False
+B09-I:orig,B09-I,B09,ability,indirect,해요체,orig,False,팀장님께 보고서 메일로 보내주실 수 있나요,,0.2,명령,False
+B09-I:no_ju,B09-I,B09,ability,indirect,해요체,no_ju,False,팀장님께 보고서 메일로 보내실 수 있나요,,0.205,명령,False
+B10-D:orig,B10-D,B10,ability,direct,해요체,orig,False,어제 주문한 신발 취소해주세요,,0.217,명령,False
+B10-D:no_ju,B10-D,B10,ability,direct,해요체,no_ju,False,어제 주문한 신발 취소하세요,,0.227,명령,False
+B10-I:orig,B10-I,B10,ability,indirect,해요체,orig,False,어제 주문한 신발 취소해주실 수 있어요,,0.194,명령,False
+B10-I:no_ju,B10-I,B10,ability,indirect,해요체,no_ju,False,어제 주문한 신발 취소하실 수 있어요,-ㄹ 수 있어(요),0.185,명령,False
+B11-D:orig,B11-D,B11,ability,direct,반말,orig,False,영상 잠깐 멈춰줘,,0.2,명령,False
+B11-D:no_ju,B11-D,B11,ability,direct,반말,no_ju,False,영상 잠깐 멈춰,,0.154,명령,False
+B11-I:orig,B11-I,B11,ability,indirect,반말,orig,False,영상 잠깐 멈춰줄래,,0.273,명령,False
+B11-I:no_ju,B11-I,B11,ability,indirect,반말,no_ju,False,영상 잠깐 멈출래,-ㄹ래,0.143,명령,False
+B12-D:orig,B12-D,B12,ability,direct,반말,orig,False,와이파이 다시 연결해줘,,0.214,명령,False
+B12-D:no_ju,B12-D,B12,ability,direct,반말,no_ju,False,와이파이 다시 연결해,,0.231,명령,False
+B12-I:orig,B12-I,B12,ability,indirect,반말,orig,False,와이파이 다시 연결해줄 수 있어,,0.269,명령,False
+B12-I:no_ju,B12-I,B12,ability,indirect,반말,no_ju,False,와이파이 다시 연결할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False
+B13-D:orig,B13-D,B13,ability,direct,반말,orig,True,노래 소리 좀 키워줘,,0.4,명령,False
+B13-D:no_jom,B13-D,B13,ability,direct,반말,no_jom,True,노래 소리 키워줘,,0.556,명령,False
+B13-D:no_ju,B13-D,B13,ability,direct,반말,no_ju,True,노래 소리 좀 키워,,0.429,명령,False
+B13-D:no_both,B13-D,B13,ability,direct,반말,no_both,True,노래 소리 키워,,0.444,명령,False
+B13-I:orig,B13-I,B13,ability,indirect,반말,orig,True,노래 소리 좀 키워줄래,,0.571,명령,False
+B13-I:no_jom,B13-I,B13,ability,indirect,반말,no_jom,True,노래 소리 키워줄래,,0.364,명령,False
+B13-I:no_ju,B13-I,B13,ability,indirect,반말,no_ju,True,노래 소리 좀 키울래,-ㄹ래,0.353,명령,False
+B13-I:no_both,B13-I,B13,ability,indirect,반말,no_both,True,노래 소리 키울래,-ㄹ래,0.273,명령,False
+B14-D:orig,B14-D,B14,ability,direct,반말,orig,True,선풍기 회전 좀 켜줘,,0.5,명령,False
+B14-D:no_jom,B14-D,B14,ability,direct,반말,no_jom,True,선풍기 회전 켜줘,,0.375,명령,False
+B14-D:no_ju,B14-D,B14,ability,direct,반말,no_ju,True,선풍기 회전 좀 켜,,0.4,명령,False
+B14-D:no_both,B14-D,B14,ability,direct,반말,no_both,True,선풍기 회전 켜,,0.333,명령,False
+B14-I:orig,B14-I,B14,ability,indirect,반말,orig,True,선풍기 회전 좀 켜줄 수 있어,,0.471,명령,False
+B14-I:no_jom,B14-I,B14,ability,indirect,반말,no_jom,True,선풍기 회전 켜줄 수 있어,,0.5,명령,False
+B14-I:no_ju,B14-I,B14,ability,indirect,반말,no_ju,True,선풍기 회전 좀 켤 수 있어,-ㄹ 수 있어(요),0.222,명령,False
+B14-I:no_both,B14-I,B14,ability,indirect,반말,no_both,True,선풍기 회전 켤 수 있어,-ㄹ 수 있어(요),0.25,명령,False
+B15-D:orig,B15-D,B15,ability,direct,반말,orig,False,회의 녹음 시작해줘,,0.3,명령,False
+B15-D:no_ju,B15-D,B15,ability,direct,반말,no_ju,False,회의 녹음 시작해,,0.2,명령,False
+B15-I:orig,B15-I,B15,ability,indirect,반말,orig,False,회의 녹음 시작해줄래,,0.25,명령,False
+B15-I:no_ju,B15-I,B15,ability,indirect,반말,no_ju,False,회의 녹음 시작할래,-ㄹ래,0.143,억양 의존,False
+B16-D:orig,B16-D,B16,ability,direct,반말,orig,False,이 노래 반복 재생해줘,,0.188,명령,False
+B16-D:no_ju,B16-D,B16,ability,direct,반말,no_ju,False,이 노래 반복 재생해,,0.2,조각,False
+B16-I:orig,B16-I,B16,ability,indirect,반말,orig,False,이 노래 반복 재생해줄 수 있어,,0.217,명령,False
+B16-I:no_ju,B16-I,B16,ability,indirect,반말,no_ju,False,이 노래 반복 재생할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False
+B17-D:orig,B17-D,B17,ability,direct,반말,orig,False,주차 위치 저장해줘,,0.188,명령,False
+B17-D:no_ju,B17-D,B17,ability,direct,반말,no_ju,False,주차 위치 저장해,,0.143,조각,False
+B17-I:orig,B17-I,B17,ability,indirect,반말,orig,False,주차 위치 저장해줄래,,0.211,명령,False
+B17-I:no_ju,B17-I,B17,ability,indirect,반말,no_ju,False,주차 위치 저장할래,-ㄹ래,0.125,질문,False
+B18-D:orig,B18-D,B18,ability,direct,반말,orig,False,치킨 한 마리 주문해줘,,0.235,진술,False
+B18-D:no_ju,B18-D,B18,ability,direct,반말,no_ju,False,치킨 한 마리 주문해,,0.25,진술,False
+B18-I:orig,B18-I,B18,ability,indirect,반말,orig,False,치킨 한 마리 주문해줄 수 있어,,0.217,명령,False
+B18-I:no_ju,B18-I,B18,ability,indirect,반말,no_ju,False,치킨 한 마리 주문할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False
+B19-D:orig,B19-D,B19,ability,direct,반말,orig,True,알람 좀 꺼줘,,0.5,명령,False
+B19-D:no_jom,B19-D,B19,ability,direct,반말,no_jom,True,알람 꺼줘,,0.25,명령,False
+B19-D:no_ju,B19-D,B19,ability,direct,반말,no_ju,True,알람 좀 꺼,,0.333,명령,False
+B19-D:no_both,B19-D,B19,ability,direct,반말,no_both,True,알람 꺼,,0.286,명령,False
+B19-I:orig,B19-I,B19,ability,indirect,반말,orig,True,알람 좀 꺼줄래,,0.5,명령,False
+B19-I:no_jom,B19-I,B19,ability,indirect,반말,no_jom,True,알람 꺼줄래,,0.571,명령,False
+B19-I:no_ju,B19-I,B19,ability,indirect,반말,no_ju,True,알람 좀 끌래,-ㄹ래,0.3,명령,False
+B19-I:no_both,B19-I,B19,ability,indirect,반말,no_both,True,알람 끌래,-ㄹ래,0.167,명령,False
+B20-D:orig,B20-D,B20,ability,direct,반말,orig,False,오디오북 이어서 틀어줘,,0.167,명령,False
+B20-D:no_ju,B20-D,B20,ability,direct,반말,no_ju,False,오디오북 이어서 틀어,,0.111,조각,False
+B20-I:orig,B20-I,B20,ability,indirect,반말,orig,False,오디오북 이어서 틀어줄 수 있어,,0.389,명령,False
+B20-I:no_ju,B20-I,B20,ability,indirect,반말,no_ju,False,오디오북 이어서 틀 수 있어,-ㄹ 수 있어(요),0.214,억양 의존,False
