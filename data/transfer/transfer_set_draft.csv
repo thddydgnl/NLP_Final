@@ -1,0 +1,161 @@
+item_id,pair_id,type,form,politeness,text,gold_intent,guideline_intent,is_request
+A01-D,A01,hope,direct,해요체,거실 불 좀 꺼 주세요,명령,명령,1
+A01-I,A01,hope,indirect,해요체,거실 불 좀 꺼 주시면 좋겠어요,명령,명령,1
+A02-D,A02,hope,direct,해요체,에어컨 온도 좀 낮춰 주세요,명령,명령,1
+A02-I,A02,hope,indirect,해요체,에어컨 온도를 좀 낮추면 좋겠어요,명령,명령,1
+A03-D,A03,hope,direct,해요체,내일 회의 오후 세 시로 옮겨 주세요,명령,명령,1
+A03-I,A03,hope,indirect,해요체,내일 회의는 오후 세 시로 옮겼으면 좋겠어요,명령,명령,1
+A04-D,A04,hope,direct,해요체,잔잔한 음악 좀 틀어 주세요,명령,명령,1
+A04-I,A04,hope,indirect,해요체,잔잔한 음악을 좀 틀었으면 좋겠어요,명령,명령,1
+A05-D,A05,hope,direct,해요체,알람 아침 일곱 시로 맞춰 주세요,명령,명령,1
+A05-I,A05,hope,indirect,해요체,알람은 아침 일곱 시로 맞춰 두면 좋겠어요,명령,명령,1
+A06-D,A06,hope,direct,해요체,커튼 좀 닫아 주세요,명령,명령,1
+A06-I,A06,hope,indirect,해요체,커튼을 좀 닫아 주시면 좋겠어요,명령,명령,1
+A07-D,A07,hope,direct,해요체,장보기 목록에 우유 추가해 주세요,명령,명령,1
+A07-I,A07,hope,indirect,해요체,장보기 목록에 우유도 추가하면 좋겠어요,명령,명령,1
+A08-D,A08,hope,direct,해요체,공기청정기 좀 켜 주세요,명령,명령,1
+A08-I,A08,hope,indirect,해요체,공기청정기를 켜 두면 좋겠어요,명령,명령,1
+A09-D,A09,hope,direct,해요체,식당 예약 저녁 일곱 시로 바꿔 주세요,명령,명령,1
+A09-I,A09,hope,indirect,해요체,식당 예약은 저녁 일곱 시로 바꾸는 게 좋겠어요,명령,명령,1
+A10-D,A10,hope,direct,해요체,TV 소리 좀 줄여 주세요,명령,명령,1
+A10-I,A10,hope,indirect,해요체,TV 소리를 좀 줄이면 좋겠어요,명령,명령,1
+A11-D,A11,hope,direct,반말,침실 불 좀 켜 줘,명령,명령,1
+A11-I,A11,hope,indirect,반말,침실 불 좀 켜 주면 좋겠어,명령,명령,1
+A12-D,A12,hope,direct,반말,다음 곡으로 넘겨 줘,명령,명령,1
+A12-I,A12,hope,indirect,반말,다음 곡으로 넘기면 좋겠어,명령,명령,1
+A13-D,A13,hope,direct,반말,로봇청소기 좀 돌려 줘,명령,명령,1
+A13-I,A13,hope,indirect,반말,로봇청소기 좀 돌려 주면 좋겠어,명령,명령,1
+A14-D,A14,hope,direct,반말,현관문 좀 잠가 줘,명령,명령,1
+A14-I,A14,hope,indirect,반말,현관문 좀 잠가 두면 좋겠어,명령,명령,1
+A15-D,A15,hope,direct,반말,할 일 목록에 보고서 제출 넣어 줘,명령,명령,1
+A15-I,A15,hope,indirect,반말,할 일 목록에 보고서 제출도 넣었으면 좋겠어,명령,명령,1
+A16-D,A16,hope,direct,반말,가습기 좀 켜 줘,명령,명령,1
+A16-I,A16,hope,indirect,반말,가습기 좀 켜 놨으면 좋겠어,명령,명령,1
+A17-D,A17,hope,direct,반말,엄마한테 곧 도착한다고 문자 보내 줘,명령,명령,1
+A17-I,A17,hope,indirect,반말,엄마한테 곧 도착한다고 문자 보내 주면 좋겠어,명령,명령,1
+A18-D,A18,hope,direct,반말,보일러 온도 좀 올려 줘,명령,명령,1
+A18-I,A18,hope,indirect,반말,보일러 온도를 좀 올리면 좋겠어,명령,명령,1
+A19-D,A19,hope,direct,반말,영상 자막 좀 켜 줘,명령,명령,1
+A19-I,A19,hope,indirect,반말,영상 자막이 켜져 있으면 좋겠어,명령,명령,1
+A20-D,A20,hope,direct,반말,오늘 저녁 약속 취소해 줘,명령,명령,1
+A20-I,A20,hope,indirect,반말,오늘 저녁 약속은 취소해 주면 좋겠어,명령,명령,1
+B01-D,B01,ability,direct,해요체,블루투스 좀 켜 주세요,명령,명령,1
+B01-I,B01,ability,indirect,해요체,블루투스 좀 켜 주실 수 있어요,명령,명령,1
+B02-D,B02,ability,direct,해요체,택시 한 대 불러 주세요,명령,명령,1
+B02-I,B02,ability,indirect,해요체,택시 한 대 불러 주실 수 있나요,명령,명령,1
+B03-D,B03,ability,direct,해요체,아빠한테 전화 좀 걸어 주세요,명령,명령,1
+B03-I,B03,ability,indirect,해요체,아빠한테 전화 좀 걸어 줄 수 있어요,명령,명령,1
+B04-D,B04,ability,direct,해요체,회사까지 가는 길 안내해 주세요,명령,명령,1
+B04-I,B04,ability,indirect,해요체,회사까지 가는 길 안내해 줄래요,명령,명령,1
+B05-D,B05,ability,direct,해요체,화면 밝기 좀 낮춰 주세요,명령,명령,1
+B05-I,B05,ability,indirect,해요체,화면 밝기 좀 낮춰 줄 수 있을까요,명령,명령,1
+B06-D,B06,ability,direct,해요체,세탁기 좀 돌려 주세요,명령,명령,1
+B06-I,B06,ability,indirect,해요체,세탁기 좀 돌려 주실래요,명령,명령,1
+B07-D,B07,ability,direct,해요체,밤 아홉 시에 약 먹으라고 알려 주세요,명령,명령,1
+B07-I,B07,ability,indirect,해요체,밤 아홉 시에 약 먹으라고 알려 줄 수 있어요,명령,명령,1
+B08-D,B08,ability,direct,해요체,방해 금지 모드 좀 켜 주세요,명령,명령,1
+B08-I,B08,ability,indirect,해요체,방해 금지 모드 좀 켜 주시겠어요,명령,명령,1
+B09-D,B09,ability,direct,해요체,팀장님께 보고서 메일로 보내 주세요,명령,명령,1
+B09-I,B09,ability,indirect,해요체,팀장님께 보고서 메일로 보내 줄 수 있나요,명령,명령,1
+B10-D,B10,ability,direct,해요체,어제 주문한 신발 취소해 주세요,명령,명령,1
+B10-I,B10,ability,indirect,해요체,어제 주문한 신발 취소해 주실 수 있어요,명령,명령,1
+B11-D,B11,ability,direct,반말,영상 잠깐 멈춰 줘,명령,명령,1
+B11-I,B11,ability,indirect,반말,영상 잠깐 멈춰 줄래,명령,명령,1
+B12-D,B12,ability,direct,반말,와이파이 다시 연결해 줘,명령,명령,1
+B12-I,B12,ability,indirect,반말,와이파이 다시 연결해 줄 수 있어,명령,명령,1
+B13-D,B13,ability,direct,반말,노래 소리 좀 키워 줘,명령,명령,1
+B13-I,B13,ability,indirect,반말,노래 소리 좀 키워 줄래,명령,명령,1
+B14-D,B14,ability,direct,반말,선풍기 회전 좀 켜 줘,명령,명령,1
+B14-I,B14,ability,indirect,반말,선풍기 회전 좀 켜 줄 수 있어,명령,명령,1
+B15-D,B15,ability,direct,반말,회의 녹음 시작해 줘,명령,명령,1
+B15-I,B15,ability,indirect,반말,회의 녹음 시작해 줄래,명령,명령,1
+B16-D,B16,ability,direct,반말,이 노래 반복 재생해 줘,명령,명령,1
+B16-I,B16,ability,indirect,반말,이 노래 반복 재생해 줄 수 있어,명령,명령,1
+B17-D,B17,ability,direct,반말,주차 위치 저장해 줘,명령,명령,1
+B17-I,B17,ability,indirect,반말,주차 위치 좀 저장해 줄래,명령,명령,1
+B18-D,B18,ability,direct,반말,치킨 한 마리 주문해 줘,명령,명령,1
+B18-I,B18,ability,indirect,반말,치킨 한 마리 주문해 줄 수 있어,명령,명령,1
+B19-D,B19,ability,direct,반말,알람 좀 꺼 줘,명령,명령,1
+B19-I,B19,ability,indirect,반말,알람 좀 꺼 줄래,명령,명령,1
+B20-D,B20,ability,direct,반말,오디오북 이어서 틀어 줘,명령,명령,1
+B20-I,B20,ability,indirect,반말,오디오북 이어서 틀어 줄 수 있어,명령,명령,1
+C01-D,C01,hint,direct,해요체,난방 좀 켜 주세요,명령,명령,1
+C01-I,C01,hint,indirect,해요체,방이 너무 춥네요,문맥 의존,진술,
+C02-D,C02,hint,direct,해요체,음악 소리 좀 줄여 주세요,명령,명령,1
+C02-I,C02,hint,indirect,해요체,음악 소리가 너무 크네요,문맥 의존,진술,
+C03-D,C03,hint,direct,해요체,창문 좀 열어 주세요,명령,명령,1
+C03-I,C03,hint,indirect,해요체,방 안 공기가 좀 답답하네요,문맥 의존,진술,
+C04-D,C04,hint,direct,해요체,커피 머신 좀 켜 주세요,명령,명령,1
+C04-I,C04,hint,indirect,해요체,아침인데 아직 커피를 못 마셨네요,문맥 의존,진술,
+C05-D,C05,hint,direct,해요체,조명 밝기 좀 올려 주세요,명령,명령,1
+C05-I,C05,hint,indirect,해요체,책을 읽기에는 좀 어둡네요,문맥 의존,진술,
+C06-D,C06,hint,direct,해요체,현관 조명 좀 켜 주세요,명령,명령,1
+C06-I,C06,hint,indirect,해요체,현관이 너무 깜깜하네요,문맥 의존,진술,
+C07-D,C07,hint,direct,해요체,우산 챙기라고 알려 주세요,명령,명령,1
+C07-I,C07,hint,indirect,해요체,오후에 비가 온다고 하네요,문맥 의존,진술,
+C08-D,C08,hint,direct,해요체,에어컨 좀 꺼 주세요,명령,명령,1
+C08-I,C08,hint,indirect,해요체,이제 방이 꽤 시원해졌네요,문맥 의존,진술,
+C09-D,C09,hint,direct,해요체,TV 좀 꺼 주세요,명령,명령,1
+C09-I,C09,hint,indirect,해요체,아무도 TV를 안 보고 있네요,문맥 의존,진술,
+C10-D,C10,hint,direct,해요체,가스 밸브 좀 잠가 주세요,명령,명령,1
+C10-I,C10,hint,indirect,해요체,가스 밸브가 열려 있는 것 같아요,문맥 의존,진술,
+C11-D,C11,hint,direct,반말,거실 커튼 좀 쳐 줘,명령,명령,1
+C11-I,C11,hint,indirect,반말,햇빛이 너무 눈부시네,문맥 의존,진술,
+C12-D,C12,hint,direct,반말,공기청정기 좀 켜 줘,명령,명령,1
+C12-I,C12,hint,indirect,반말,집 안에 먼지가 많은 것 같아,문맥 의존,진술,
+C13-D,C13,hint,direct,반말,가습기 좀 꺼 줘,명령,명령,1
+C13-I,C13,hint,indirect,반말,방이 너무 습하네,문맥 의존,진술,
+C14-D,C14,hint,direct,반말,볼륨 좀 키워 줘,명령,명령,1
+C14-I,C14,hint,indirect,반말,소리가 잘 안 들려,문맥 의존,진술,
+C15-D,C15,hint,direct,반말,다른 노래 틀어 줘,명령,명령,1
+C15-I,C15,hint,indirect,반말,이 노래는 좀 지겨워,문맥 의존,진술,
+C16-D,C16,hint,direct,반말,전기장판 좀 꺼 줘,명령,명령,1
+C16-I,C16,hint,indirect,반말,이불 속이 너무 뜨거워,문맥 의존,진술,
+C17-D,C17,hint,direct,반말,저녁 배달 좀 시켜 줘,명령,명령,1
+C17-I,C17,hint,indirect,반말,배고픈데 집에 먹을 게 없네,문맥 의존,진술,
+C18-D,C18,hint,direct,반말,알람 십 분 뒤로 미뤄 줘,명령,명령,1
+C18-I,C18,hint,indirect,반말,아직 너무 졸려서 못 일어나겠어,문맥 의존,진술,
+C19-D,C19,hint,direct,반말,보일러 좀 꺼 줘,명령,명령,1
+C19-I,C19,hint,indirect,반말,집이 너무 더워,문맥 의존,진술,
+C20-D,C20,hint,direct,반말,화면 밝기 좀 낮춰 줘,명령,명령,1
+C20-I,C20,hint,indirect,반말,화면이 너무 밝아서 눈이 아파,문맥 의존,진술,
+S01,,control_statement,control,해요체,어제 거실 전구를 새 걸로 바꿨어요,진술,진술,0
+S02,,control_statement,control,해요체,오늘 회의는 세 시에 끝났어요,진술,진술,0
+S03,,control_statement,control,해요체,지난주에 에어컨 필터를 청소했어요,진술,진술,0
+S04,,control_statement,control,해요체,아침에 알람 듣고 바로 일어났어요,진술,진술,0
+S05,,control_statement,control,해요체,이번 주말에 부산에 다녀왔어요,진술,진술,0
+S06,,control_statement,control,해요체,택시 타고 회사에 일찍 도착했어요,진술,진술,0
+S07,,control_statement,control,해요체,로봇청소기가 방금 청소를 끝냈어요,진술,진술,0
+S08,,control_statement,control,해요체,어제 주문한 신발이 벌써 도착했어요,진술,진술,0
+S09,,control_statement,control,해요체,저는 매일 아침 음악을 들어요,진술,진술,0
+S10,,control_statement,control,해요체,엄마한테서 방금 문자가 왔어요,진술,진술,0
+S11,,control_statement,control,반말,오늘 아침에 커피를 두 잔 마셨어,진술,진술,0
+S12,,control_statement,control,반말,어제 보일러를 새로 설치했어,진술,진술,0
+S13,,control_statement,control,반말,나 방금 집에 도착했어,진술,진술,0
+S14,,control_statement,control,반말,이 노래 어제 처음 들었어,진술,진술,0
+S15,,control_statement,control,반말,지난달에 가습기를 하나 샀어,진술,진술,0
+S16,,control_statement,control,반말,회의 녹음 파일은 이미 저장했어,진술,진술,0
+S17,,control_statement,control,반말,주말 내내 영화만 봤어,진술,진술,0
+S18,,control_statement,control,반말,아까 우산을 챙겨서 나왔어,진술,진술,0
+S19,,control_statement,control,반말,어제 치킨을 시켜 먹었어,진술,진술,0
+S20,,control_statement,control,반말,이번 달 전기 요금이 지난달이랑 비슷해,진술,진술,0
+Q01,,control_question,control,해요체,내일 알람은 몇 시로 맞춰져 있어요,질문,질문,0
+Q02,,control_question,control,해요체,지금 거실 온도가 몇 도예요,질문,질문,0
+Q03,,control_question,control,해요체,오늘 저녁 약속은 어디서 하기로 했어요,질문,질문,0
+Q04,,control_question,control,해요체,회사까지 가는 데 얼마나 걸려요,질문,질문,0
+Q05,,control_question,control,해요체,이 노래 제목이 뭐예요,질문,질문,0
+Q06,,control_question,control,해요체,어제 주문한 신발은 언제 도착해요,질문,질문,0
+Q07,,control_question,control,해요체,내일 회의는 누가 진행해요,질문,질문,0
+Q08,,control_question,control,해요체,로봇청소기 배터리가 얼마나 남았어요,질문,질문,0
+Q09,,control_question,control,해요체,오늘 비 올 확률이 몇 퍼센트예요,질문,질문,0
+Q10,,control_question,control,해요체,공기청정기 필터는 언제 바꿨어요,질문,질문,0
+Q11,,control_question,control,반말,지금 몇 시야,질문,질문,0
+Q12,,control_question,control,반말,내일 아침 날씨는 어때,질문,질문,0
+Q13,,control_question,control,반말,엄마가 보낸 문자 내용이 뭐야,질문,질문,0
+Q14,,control_question,control,반말,다음 곡은 무슨 노래야,질문,질문,0
+Q15,,control_question,control,반말,보일러는 언제부터 켜져 있었어,질문,질문,0
+Q16,,control_question,control,반말,이번 달 전기 요금이 얼마야,질문,질문,0
+Q17,,control_question,control,반말,택시는 언제쯤 도착해,질문,질문,0
+Q18,,control_question,control,반말,할 일 목록에 뭐가 남았어,질문,질문,0
+Q19,,control_question,control,반말,주차한 데가 어디였어,질문,질문,0
+Q20,,control_question,control,반말,오늘 일정이 몇 개야,질문,질문,0
