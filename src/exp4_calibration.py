@@ -9,7 +9,9 @@ evaluation. Post-temperature values on Validation are in-sample (reference only)
 
 Policy: ask back (abstain) when the prediction is intonation-dependent or the top
 probability is below a threshold chosen on Validation (0.00-0.99, step 0.01, lowest
-expected cost; ties go to the lower threshold, i.e. fewer questions back).
+expected cost; ties go to the lower threshold, i.e. fewer questions back). The
+intonation-dependent rule is used for cost only; hypothesis 4b and the fixed 10%/20%
+abstention analysis hold back sentences by top probability alone.
 Cost, command-or-not only: wrong execution 10, missed command 2, ask back 1, else 0.
 Sensitivity: wrong execution 5/10/20 x missed command 1/2/3.
 Outputs: results/exp4/validation.json, results/exp4/validation_summary.md
@@ -52,20 +54,32 @@ def best_threshold(prob: np.ndarray, y: np.ndarray, **kw) -> dict:
     return res[i]
 
 
-def fixed_rate(prob: np.ndarray, y: np.ndarray, rate: float) -> dict:
-    """Abstain on predicted IU plus the least confident sentences until `rate` of Validation is held back."""
-    pred, conf = prob.argmax(1), prob.max(1)
-    n_target = int(round(rate * len(y)))
-    abstain = pred == IU
-    order = np.argsort(conf, kind="stable")
-    for i in order:
-        if abstain.sum() >= n_target:
-            break
-        abstain[i] = True
-    by_class = {LABEL_KO[k]: float(abstain[y == k].mean()) for k in range(7)}
+def h4b_stat(abstain: np.ndarray, y: np.ndarray) -> float:
     target = np.isin(y, [4, 5, 6])
+    return float(abstain[target].mean() - abstain[~target].mean())
+
+
+def h4b_ci(abstain: np.ndarray, y: np.ndarray) -> list[float]:
+    rng = np.random.default_rng(SEED)
+    s = np.empty(N_BOOT)
+    for b in range(N_BOOT):
+        idx = rng.integers(0, len(y), len(y))
+        s[b] = h4b_stat(abstain[idx], y[idx])
+    return [float(np.percentile(s, 2.5)), float(np.percentile(s, 97.5))]
+
+
+def fixed_rate(prob: np.ndarray, y: np.ndarray, rate: float) -> dict:
+    """Hold back the `rate` least confident sentences by top probability alone.
+
+    The rule that sends predicted intonation-dependent sentences to a question back is
+    left out here, so hypothesis 4b tests the probabilities themselves.
+    """
+    pred, conf = prob.argmax(1), prob.max(1)
+    abstain = np.zeros(len(y), bool)
+    abstain[np.argsort(conf, kind="stable")[:int(round(rate * len(y)))]] = True
+    by_class = {LABEL_KO[k]: float(abstain[y == k].mean()) for k in range(7)}
     return {"rate": rate, "abstain_rate": float(abstain.mean()), "by_gold_class": by_class,
-            "target_minus_overall": float(abstain[target].mean() - abstain.mean()),
+            "h4b_target_minus_rest": h4b_stat(abstain, y), "h4b_ci95": h4b_ci(abstain, y),
             "accuracy_answered": float((pred[~abstain] == y[~abstain]).mean())}
 
 
@@ -119,7 +133,10 @@ def main() -> None:
     for k, m in models.items():
         for fr in m["fixed_rate_after"]:
             fr_rows.append([k, f"{fr['rate']:.0%}"] + [f"{fr['by_gold_class'][c]:.1%}" for c in LABEL_KO]
-                           + [f"{fr['target_minus_overall']:+.1%}", f"{fr['accuracy_answered']:.3f}"])
+                           + [f"{fr['h4b_target_minus_rest']:+.1%} [{fr['h4b_ci95'][0]:+.1%}, {fr['h4b_ci95'][1]:+.1%}]",
+                              f"{fr['accuracy_answered']:.3f}"])
+    oc_rows = [[k, f"{m['overconfidence_gap']['point']:+.3f} [{m['overconfidence_gap']['ci95'][0]:+.3f}, "
+                   f"{m['overconfidence_gap']['ci95'][1]:+.3f}]"] for k, m in models.items()]
     md = [
         "# 실험 4 (Validation 단계): 확신도, 보류, 기대 비용", "",
         "모든 값은 Validation에서 잰 것이다. 온도와 임계값은 Validation에서 정했으므로 보정 뒤 값은 맞춘 데이터에서 잰 참고치이고, "
@@ -127,8 +144,13 @@ def main() -> None:
         md_table(["모델", "온도", "ECE 보정 전", "ECE 보정 뒤(참고)", "평균 확신도 / 정확도(보정 전)", "임계값(보정 뒤)",
                   "보류율", "1,000발화당 비용(보정 뒤)", "1,000발화당 비용(보정 전)"], rows), "",
         "비용은 명령 여부에만 매겼다(잘못된 실행 10, 놓친 명령 2, 되묻기 1). 1,000발화당 비용에 5초를 곱하면 추가 소요 시간이다.", "",
-        "## 보류율을 고정했을 때 정답 클래스별 보류율 (보정 뒤)", "",
-        md_table(["모델", "보류율"] + LABEL_KO + ["억양 의존·수사 − 전체", "답한 문장의 정확도"], fr_rows), "",
+        "## 과확신 (가설 4a, 모델마다 따로)", "",
+        "보정 전 평균 확신도 − 정확도, 괄호는 Validation 문장 부트스트랩 95% 구간이다. 양수면 과확신, 음수면 과소확신이다.", "",
+        md_table(["모델", "평균 확신도 − 정확도"], oc_rows), "",
+        "## 보류율을 고정했을 때 정답 클래스별 보류율 (보정 뒤, 확률만으로 보류)", "",
+        "억양 의존 예측을 되묻기로 보내는 규칙은 빼고, 최대 확률이 낮은 순서로만 보류했다(가설 4b). "
+        "마지막에서 둘째 열은 '정답이 억양 의존·수사 표현인 문장의 보류율 − 나머지 문장의 보류율'과 부트스트랩 95% 구간이다.", "",
+        md_table(["모델", "보류율"] + LABEL_KO + ["억양 의존·수사 − 나머지", "답한 문장의 정확도"], fr_rows), "",
     ]
     (OUT / "validation_summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
