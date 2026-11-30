@@ -21,3 +21,6 @@ access_token
 
 # OS
 .DS_Store
+
+# 형태소 분석 캐시 (다시 만들 수 있음)
+data/cache/

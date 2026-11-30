@@ -1,0 +1,26 @@
+{
+  "github_commit": "cfa90c15f808becafca2d8ef8649b8b71f6bbe71",
+  "hf_revision": "1592c3ec6b1e16ba361f8243513b039504c09a42",
+  "files": {
+    "github/fci_train_val.txt": {
+      "url": "https://raw.githubusercontent.com/warnikchow/3i4k/cfa90c15f808becafca2d8ef8649b8b71f6bbe71/data/train_val_test/fci_train_val.txt",
+      "bytes": 2661060,
+      "sha256": "646f450b84992c6df806ea72aa35374db7ec30d7739920b86dfa878e73b69079"
+    },
+    "github/fci_test.txt": {
+      "url": "https://raw.githubusercontent.com/warnikchow/3i4k/cfa90c15f808becafca2d8ef8649b8b71f6bbe71/data/train_val_test/fci_test.txt",
+      "bytes": 295054,
+      "sha256": "d74c5b376c7d231bd4d5a94de855e47b6e70c96abeeaaf75cffbdb8506a87ff2"
+    },
+    "hf/train.parquet": {
+      "url": "https://huggingface.co/datasets/wicho/kor_3i4k/resolve/1592c3ec6b1e16ba361f8243513b039504c09a42/data/train-00000-of-00001.parquet",
+      "bytes": 1773929,
+      "sha256": "2c63c2775ae44f668be76a36799974ee3bd0c83e5af343e3bd6c57ce3dc0c4e3"
+    },
+    "hf/test.parquet": {
+      "url": "https://huggingface.co/datasets/wicho/kor_3i4k/resolve/1592c3ec6b1e16ba361f8243513b039504c09a42/data/test-00000-of-00001.parquet",
+      "bytes": 200394,
+      "sha256": "90fdc098e3053288ead52b64a703dcb5f401dd1f32d6eee6fbd36f7df072461b"
+    }
+  }
+}

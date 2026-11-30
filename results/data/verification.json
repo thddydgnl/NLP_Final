@@ -1,0 +1,45 @@
+{
+  "hf_columns": [
+    "label",
+    "text"
+  ],
+  "train": {
+    "github_rows": 55134,
+    "hf_rows": 55134,
+    "rows_identical_in_order": 55134,
+    "multiset_equal": true,
+    "expected_rows": 55134,
+    "label_counts": {
+      "조각": 5409,
+      "진술": 16470,
+      "질문": 16083,
+      "명령": 11672,
+      "수사의문": 1571,
+      "수사명령": 979,
+      "억양 의존": 2950
+    },
+    "rows_with_punctuation": 0,
+    "rows_changed_by_normalization": 2761,
+    "empty_rows": 0
+  },
+  "test": {
+    "github_rows": 6121,
+    "hf_rows": 6121,
+    "rows_identical_in_order": 6121,
+    "multiset_equal": true,
+    "expected_rows": 6121,
+    "label_counts": {
+      "조각": 600,
+      "진술": 1830,
+      "질문": 1786,
+      "명령": 1296,
+      "수사의문": 174,
+      "수사명령": 108,
+      "억양 의존": 327
+    },
+    "rows_with_punctuation": 0,
+    "rows_changed_by_normalization": 294,
+    "empty_rows": 0
+  },
+  "all_counts_match_published": true
+}
