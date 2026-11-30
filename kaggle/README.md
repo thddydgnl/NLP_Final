@@ -42,6 +42,14 @@ python -I src/final_eval.py                       # 한 번만 (TEST_EVALUATED �
 
 `results/final/raw/check.json`에서 다시 계산한 Validation 로짓이 학습 때 저장한 값과 같은지 본다(이번 실행은 세 시드 모두 최대 차이 0.0).
 
+## 로컬 CPU 추론용 체크포인트 (사후 실험, 추론 비용)
+
+```bash
+kaggle kernels output songyonghwi/nlp-final-exp2-bert -p models/bert --file-pattern '.*ckpt/full_s4[234]/.*'
+```
+
+`models/`는 저장소에 올리지 않는다(약 1.3GB). 로컬 fp32 예측은 Kaggle fp16 예측과 전이 세트 160문장에서 모두 같았다(`results/posthoc/cue_ablation.json`의 `kaggle_check`).
+
 ## 확인할 것
 
 - `run.json`의 `split_fingerprint`가 `d1cfefdff50a8fb5`, `subsample_fingerprint`가 `f95a072cc9ebe0f3`인지(로컬 분할·표본과 같은지).

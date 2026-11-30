@@ -11,3 +11,7 @@ nbformat==5.11.1
 nbclient==0.11.0
 ipykernel==7.4.0
 openpyxl==3.1.5
+
+# 로컬 CPU 추론(사후 실험 1, 추론 비용)용. Kaggle 커널과 같은 버전
+torch==2.11.0
+transformers==5.20.2

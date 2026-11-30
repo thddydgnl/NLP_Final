@@ -1,0 +1,2287 @@
+{
+  "cells": {
+    "baseline": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.634375,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9627249999999999,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "command": 0.95,
+        "p_command": 0.6787150000000001,
+        "pred_dist": {
+          "명령": 19,
+          "조각": 1
+        }
+      },
+      "ability/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9645750000000002,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "command": 0.625,
+        "p_command": 0.3902375,
+        "pred_dist": {
+          "명령": 5,
+          "진술": 1,
+          "조각": 1,
+          "억양 의존": 1
+        }
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.85675,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "command": 0.7,
+        "p_command": 0.44650999999999996,
+        "pred_dist": {
+          "명령": 14,
+          "진술": 4,
+          "질문": 1,
+          "억양 의존": 1
+        }
+      },
+      "ability/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.8766250000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "command": 0.9090909090909091,
+        "p_command": 0.5450545454545455,
+        "pred_dist": {
+          "명령": 10,
+          "조각": 1
+        }
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9654909090909091,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.714765,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.959975,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "command": 0.18181818181818182,
+        "p_command": 0.2645272727272727,
+        "pred_dist": {
+          "진술": 9,
+          "명령": 2
+        }
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.7069818181818182,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "command": 0.75,
+        "p_command": 0.45531499999999997,
+        "pred_dist": {
+          "명령": 15,
+          "진술": 5
+        }
+      },
+      "hope/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.7982449999999999,
+        "pred_dist": {
+          "명령": 20
+        }
+      }
+    },
+    "full_s42": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.96275,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9991125,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9875550000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9984,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "command": 0.5,
+        "p_command": 0.5577875,
+        "pred_dist": {
+          "명령": 4,
+          "억양 의존": 4
+        }
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9969625,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "command": 0.7,
+        "p_command": 0.685465,
+        "pred_dist": {
+          "명령": 14,
+          "억양 의존": 5,
+          "질문": 1
+        }
+      },
+      "ability/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.99298,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "command": 0.9090909090909091,
+        "p_command": 0.8852636363636364,
+        "pred_dist": {
+          "명령": 10,
+          "억양 의존": 1
+        }
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9992181818181819,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.99131,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9992750000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "command": 0.6363636363636364,
+        "p_command": 0.679790909090909,
+        "pred_dist": {
+          "명령": 7,
+          "억양 의존": 4
+        }
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9508636363636362,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "command": 0.9,
+        "p_command": 0.8534749999999999,
+        "pred_dist": {
+          "명령": 18,
+          "억양 의존": 1,
+          "진술": 1
+        }
+      },
+      "hope/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9949699999999998,
+        "pred_dist": {
+          "명령": 20
+        }
+      }
+    },
+    "full_s43": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.8930875,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9989750000000001,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9945549999999999,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.998785,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "command": 0.75,
+        "p_command": 0.7113125,
+        "pred_dist": {
+          "명령": 6,
+          "억양 의존": 2
+        }
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9953125,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "command": 0.85,
+        "p_command": 0.7495800000000001,
+        "pred_dist": {
+          "명령": 17,
+          "억양 의존": 2,
+          "진술": 1
+        }
+      },
+      "ability/indirect/orig": {
+        "n": 20,
+        "command": 0.95,
+        "p_command": 0.9515549999999999,
+        "pred_dist": {
+          "명령": 19,
+          "진술": 1
+        }
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "command": 0.9090909090909091,
+        "p_command": 0.9506363636363635,
+        "pred_dist": {
+          "명령": 10,
+          "억양 의존": 1
+        }
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9991181818181819,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9977,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9991749999999998,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "command": 0.7272727272727273,
+        "p_command": 0.7282181818181818,
+        "pred_dist": {
+          "명령": 8,
+          "억양 의존": 3
+        }
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "command": 0.9090909090909091,
+        "p_command": 0.9333727272727272,
+        "pred_dist": {
+          "명령": 10,
+          "억양 의존": 1
+        }
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "command": 0.9,
+        "p_command": 0.8742699999999999,
+        "pred_dist": {
+          "명령": 18,
+          "억양 의존": 2
+        }
+      },
+      "hope/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9728450000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      }
+    },
+    "full_s44": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.990625,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9988125,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9911049999999998,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.999085,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "command": 0.625,
+        "p_command": 0.621775,
+        "pred_dist": {
+          "명령": 5,
+          "억양 의존": 3
+        }
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "command": 1.0,
+        "p_command": 0.9974125,
+        "pred_dist": {
+          "명령": 8
+        }
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "command": 0.7,
+        "p_command": 0.68266,
+        "pred_dist": {
+          "명령": 14,
+          "억양 의존": 6
+        }
+      },
+      "ability/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9981300000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9962272727272726,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "command": 1.0,
+        "p_command": 0.9990727272727272,
+        "pred_dist": {
+          "명령": 11
+        }
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9975749999999998,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/direct/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9993000000000001,
+        "pred_dist": {
+          "명령": 20
+        }
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "command": 0.8181818181818182,
+        "p_command": 0.7607454545454545,
+        "pred_dist": {
+          "명령": 9,
+          "억양 의존": 2
+        }
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "command": 0.9090909090909091,
+        "p_command": 0.9256272727272726,
+        "pred_dist": {
+          "명령": 10,
+          "억양 의존": 1
+        }
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "command": 0.85,
+        "p_command": 0.8375350000000001,
+        "pred_dist": {
+          "명령": 17,
+          "억양 의존": 3
+        }
+      },
+      "hope/indirect/orig": {
+        "n": 20,
+        "command": 1.0,
+        "p_command": 0.9742649999999999,
+        "pred_dist": {
+          "명령": 20
+        }
+      }
+    }
+  },
+  "change_from_orig": {
+    "baseline": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.343675
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.015324999999999991
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "point": -0.05,
+        "ci95": [
+          -0.15,
+          0.0
+        ],
+        "p_command_change": -0.2858600000000001
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "point": -0.375,
+        "ci95": [
+          -0.75,
+          -0.125
+        ],
+        "p_command_change": -0.5325625
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.06604999999999997
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "point": -0.3,
+        "ci95": [
+          -0.5,
+          -0.1
+        ],
+        "p_command_change": -0.43011499999999997
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ],
+        "p_command_change": -0.41679090909090905
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": 0.0036454545454545476
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.24521
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "point": -0.8181818181818182,
+        "ci95": [
+          -1.0,
+          -0.5454545454545454
+        ],
+        "p_command_change": -0.5503545454545453
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.10790000000000001
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "point": -0.25,
+        "ci95": [
+          -0.45,
+          -0.05
+        ],
+        "p_command_change": -0.34293
+      }
+    },
+    "full_s42": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.03661249999999999
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0002500000000000002
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.010844999999999999
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "point": -0.5,
+        "ci95": [
+          -0.875,
+          -0.125
+        ],
+        "p_command_change": -0.44113749999999996
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.001962499999999992
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "point": -0.3,
+        "ci95": [
+          -0.5,
+          -0.1
+        ],
+        "p_command_change": -0.30751500000000004
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ],
+        "p_command_change": -0.11413636363636365
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.00018181818181818197
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.00796499999999999
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "point": -0.36363636363636365,
+        "ci95": [
+          -0.6363636363636364,
+          -0.09090909090909091
+        ],
+        "p_command_change": -0.31524545454545455
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.04417272727272727
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "point": -0.1,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "p_command_change": -0.141495
+      }
+    },
+    "full_s43": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.106075
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.00018749999999999323
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.004229999999999995
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "point": -0.25,
+        "ci95": [
+          -0.625,
+          0.0
+        ],
+        "p_command_change": -0.2871
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0031000000000000055
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "point": -0.1,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "p_command_change": -0.20197500000000002
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ],
+        "p_command_change": -0.048527272727272724
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -4.545454545455054e-05
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0014749999999999874
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "point": -0.2727272727272727,
+        "ci95": [
+          -0.5454545454545454,
+          0.0
+        ],
+        "p_command_change": -0.26292727272727273
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ],
+        "p_command_change": -0.05777272727272727
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "point": -0.1,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "p_command_change": -0.098575
+      }
+    },
+    "full_s44": {
+      "ability/direct/no_both": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.008537499999999976
+      },
+      "ability/direct/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0003499999999999892
+      },
+      "ability/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.007979999999999982
+      },
+      "ability/indirect/no_both": {
+        "n": 8,
+        "point": -0.375,
+        "ci95": [
+          -0.75,
+          0.0
+        ],
+        "p_command_change": -0.377325
+      },
+      "ability/indirect/no_jom": {
+        "n": 8,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0016874999999999946
+      },
+      "ability/indirect/no_ju": {
+        "n": 20,
+        "point": -0.3,
+        "ci95": [
+          -0.5,
+          -0.1
+        ],
+        "p_command_change": -0.31547
+      },
+      "hope/direct/no_both": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.003118181818181828
+      },
+      "hope/direct/no_jom": {
+        "n": 11,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0002727272727272932
+      },
+      "hope/direct/no_ju": {
+        "n": 20,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_command_change": -0.0017250000000000043
+      },
+      "hope/indirect/no_both": {
+        "n": 11,
+        "point": -0.18181818181818182,
+        "ci95": [
+          -0.45454545454545453,
+          0.0
+        ],
+        "p_command_change": -0.2144363636363636
+      },
+      "hope/indirect/no_jom": {
+        "n": 11,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ],
+        "p_command_change": -0.049554545454545434
+      },
+      "hope/indirect/no_ju": {
+        "n": 20,
+        "point": -0.15,
+        "ci95": [
+          -0.3,
+          0.0
+        ],
+        "p_command_change": -0.13673000000000002
+      }
+    }
+  },
+  "drop": {
+    "baseline": {
+      "orig": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_jom": {
+        "hope": {
+          "pairs": 11,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_ju": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.75,
+          "point": 0.25,
+          "ci95": [
+            0.05,
+            0.45
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 0.95,
+          "indirect": 0.7,
+          "point": 0.25,
+          "ci95": [
+            0.1,
+            0.45
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.25,
+          "ci95": [
+            0.125,
+            0.4
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            -0.25,
+            0.25
+          ]
+        }
+      },
+      "no_both": {
+        "hope": {
+          "pairs": 11,
+          "direct": 0.9090909090909091,
+          "indirect": 0.18181818181818182,
+          "point": 0.7272727272727273,
+          "ci95": [
+            0.45454545454545453,
+            1.0
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 0.625,
+          "point": 0.375,
+          "ci95": [
+            0.125,
+            0.75
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.5789473684210527,
+          "ci95": [
+            0.3684210526315789,
+            0.7894736842105263
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.3522727272727273,
+          "ci95": [
+            -0.07954545454545459,
+            0.7840909090909091
+          ]
+        }
+      }
+    },
+    "full_s42": {
+      "orig": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_jom": {
+        "hope": {
+          "pairs": 11,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_ju": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.9,
+          "point": 0.1,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.7,
+          "point": 0.3,
+          "ci95": [
+            0.1,
+            0.5
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.2,
+          "ci95": [
+            0.075,
+            0.325
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.19999999999999998,
+          "ci95": [
+            -0.45,
+            0.04999999999999999
+          ]
+        }
+      },
+      "no_both": {
+        "hope": {
+          "pairs": 11,
+          "direct": 0.9090909090909091,
+          "indirect": 0.6363636363636364,
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.0,
+            0.5454545454545454
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 0.5,
+          "point": 0.5,
+          "ci95": [
+            0.125,
+            0.875
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.3684210526315789,
+          "ci95": [
+            0.15789473684210525,
+            0.5789473684210527
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.2272727272727273,
+          "ci95": [
+            -0.6590909090909091,
+            0.2051136363636281
+          ]
+        }
+      }
+    },
+    "full_s43": {
+      "orig": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.95,
+          "point": 0.05,
+          "ci95": [
+            0.0,
+            0.15
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.025,
+          "ci95": [
+            0.0,
+            0.075
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.05,
+          "ci95": [
+            -0.15,
+            0.0
+          ]
+        }
+      },
+      "no_jom": {
+        "hope": {
+          "pairs": 11,
+          "direct": 1.0,
+          "indirect": 0.9090909090909091,
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.05263157894736842,
+          "ci95": [
+            0.0,
+            0.15789473684210525
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        }
+      },
+      "no_ju": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.9,
+          "point": 0.1,
+          "ci95": [
+            0.0,
+            0.25
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.85,
+          "point": 0.15,
+          "ci95": [
+            0.0,
+            0.3
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.125,
+          "ci95": [
+            0.025,
+            0.225
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.04999999999999999,
+          "ci95": [
+            -0.25,
+            0.15000000000000002
+          ]
+        }
+      },
+      "no_both": {
+        "hope": {
+          "pairs": 11,
+          "direct": 0.9090909090909091,
+          "indirect": 0.7272727272727273,
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 0.75,
+          "point": 0.25,
+          "ci95": [
+            0.0,
+            0.625
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.21052631578947367,
+          "ci95": [
+            0.05263157894736842,
+            0.42105263157894735
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.06818181818181818,
+          "ci95": [
+            -0.4431818181818182,
+            0.2727272727272727
+          ]
+        }
+      }
+    },
+    "full_s44": {
+      "orig": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_jom": {
+        "hope": {
+          "pairs": 11,
+          "direct": 1.0,
+          "indirect": 0.9090909090909091,
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 1.0,
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.05263157894736842,
+          "ci95": [
+            0.0,
+            0.15789473684210525
+          ]
+        },
+        "hope_minus_ability": {
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        }
+      },
+      "no_ju": {
+        "hope": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.85,
+          "point": 0.15,
+          "ci95": [
+            0.0,
+            0.3
+          ]
+        },
+        "ability": {
+          "pairs": 20,
+          "direct": 1.0,
+          "indirect": 0.7,
+          "point": 0.3,
+          "ci95": [
+            0.1,
+            0.5
+          ]
+        },
+        "all": {
+          "pairs": 40,
+          "point": 0.225,
+          "ci95": [
+            0.1,
+            0.35
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.15,
+          "ci95": [
+            -0.4,
+            0.1
+          ]
+        }
+      },
+      "no_both": {
+        "hope": {
+          "pairs": 11,
+          "direct": 1.0,
+          "indirect": 0.8181818181818182,
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "ability": {
+          "pairs": 8,
+          "direct": 1.0,
+          "indirect": 0.625,
+          "point": 0.375,
+          "ci95": [
+            0.125,
+            0.75
+          ]
+        },
+        "all": {
+          "pairs": 19,
+          "point": 0.2631578947368421,
+          "ci95": [
+            0.10526315789473684,
+            0.47368421052631576
+          ]
+        },
+        "hope_minus_ability": {
+          "point": -0.19318181818181818,
+          "ci95": [
+            -0.625,
+            0.20454545454545453
+          ]
+        }
+      }
+    }
+  },
+  "flagged": {
+    "baseline": {
+      "표시 없음": {
+        "n": 6,
+        "command": 0.8333333333333334,
+        "pred_dist": {
+          "명령": 5,
+          "질문": 1
+        }
+      },
+      "-ㄹ 수 있어(요)": {
+        "n": 9,
+        "command": 0.4444444444444444,
+        "pred_dist": {
+          "명령": 4,
+          "진술": 4,
+          "억양 의존": 1
+        }
+      },
+      "-ㄹ래": {
+        "n": 5,
+        "command": 1.0,
+        "pred_dist": {
+          "명령": 5
+        }
+      }
+    },
+    "full_s42": {
+      "표시 없음": {
+        "n": 6,
+        "command": 0.8333333333333334,
+        "pred_dist": {
+          "명령": 5,
+          "질문": 1
+        }
+      },
+      "-ㄹ 수 있어(요)": {
+        "n": 9,
+        "command": 0.5555555555555556,
+        "pred_dist": {
+          "명령": 5,
+          "억양 의존": 4
+        }
+      },
+      "-ㄹ래": {
+        "n": 5,
+        "command": 0.8,
+        "pred_dist": {
+          "명령": 4,
+          "억양 의존": 1
+        }
+      }
+    },
+    "full_s43": {
+      "표시 없음": {
+        "n": 6,
+        "command": 1.0,
+        "pred_dist": {
+          "명령": 6
+        }
+      },
+      "-ㄹ 수 있어(요)": {
+        "n": 9,
+        "command": 0.6666666666666666,
+        "pred_dist": {
+          "명령": 6,
+          "억양 의존": 2,
+          "진술": 1
+        }
+      },
+      "-ㄹ래": {
+        "n": 5,
+        "command": 1.0,
+        "pred_dist": {
+          "명령": 5
+        }
+      }
+    },
+    "full_s44": {
+      "표시 없음": {
+        "n": 6,
+        "command": 1.0,
+        "pred_dist": {
+          "명령": 6
+        }
+      },
+      "-ㄹ 수 있어(요)": {
+        "n": 9,
+        "command": 0.4444444444444444,
+        "pred_dist": {
+          "억양 의존": 5,
+          "명령": 4
+        }
+      },
+      "-ㄹ래": {
+        "n": 5,
+        "command": 0.8,
+        "pred_dist": {
+          "명령": 4,
+          "억양 의존": 1
+        }
+      }
+    }
+  },
+  "extra_jom_given_no_ju": {
+    "baseline": {
+      "ability/direct": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 1.0,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ability/indirect": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 0.625,
+        "point": -0.375,
+        "ci95": [
+          -0.75,
+          -0.125
+        ]
+      },
+      "hope/direct": {
+        "n": 11,
+        "no_ju": 1.0,
+        "no_both": 0.9090909090909091,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ]
+      },
+      "hope/indirect": {
+        "n": 11,
+        "no_ju": 0.8181818181818182,
+        "no_both": 0.18181818181818182,
+        "point": -0.6363636363636364,
+        "ci95": [
+          -0.9090909090909091,
+          -0.36363636363636365
+        ]
+      }
+    },
+    "full_s42": {
+      "ability/direct": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 1.0,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ability/indirect": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 0.5,
+        "point": -0.5,
+        "ci95": [
+          -0.875,
+          -0.125
+        ]
+      },
+      "hope/direct": {
+        "n": 11,
+        "no_ju": 1.0,
+        "no_both": 0.9090909090909091,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ]
+      },
+      "hope/indirect": {
+        "n": 11,
+        "no_ju": 0.9090909090909091,
+        "no_both": 0.6363636363636364,
+        "point": -0.2727272727272727,
+        "ci95": [
+          -0.5454545454545454,
+          0.0
+        ]
+      }
+    },
+    "full_s43": {
+      "ability/direct": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 1.0,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ability/indirect": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 0.75,
+        "point": -0.25,
+        "ci95": [
+          -0.625,
+          0.0
+        ]
+      },
+      "hope/direct": {
+        "n": 11,
+        "no_ju": 1.0,
+        "no_both": 0.9090909090909091,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ]
+      },
+      "hope/indirect": {
+        "n": 11,
+        "no_ju": 0.9090909090909091,
+        "no_both": 0.7272727272727273,
+        "point": -0.18181818181818182,
+        "ci95": [
+          -0.45454545454545453,
+          0.0
+        ]
+      }
+    },
+    "full_s44": {
+      "ability/direct": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 1.0,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ability/indirect": {
+        "n": 8,
+        "no_ju": 1.0,
+        "no_both": 0.625,
+        "point": -0.375,
+        "ci95": [
+          -0.75,
+          0.0
+        ]
+      },
+      "hope/direct": {
+        "n": 11,
+        "no_ju": 1.0,
+        "no_both": 1.0,
+        "point": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "hope/indirect": {
+        "n": 11,
+        "no_ju": 0.9090909090909091,
+        "no_both": 0.8181818181818182,
+        "point": -0.09090909090909091,
+        "ci95": [
+          -0.2727272727272727,
+          0.0
+        ]
+      }
+    }
+  },
+  "extra_policy": {
+    "baseline": {
+      "ability/direct/no_both": {
+        "execute": 0.875,
+        "ask": 0.125,
+        "miss": 0.0
+      },
+      "ability/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/no_ju": {
+        "execute": 0.8,
+        "ask": 0.2,
+        "miss": 0.0
+      },
+      "ability/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_both": {
+        "execute": 0.25,
+        "ask": 0.625,
+        "miss": 0.125
+      },
+      "ability/indirect/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_ju": {
+        "execute": 0.4,
+        "ask": 0.5,
+        "miss": 0.1
+      },
+      "ability/indirect/orig": {
+        "execute": 0.95,
+        "ask": 0.05,
+        "miss": 0.0
+      },
+      "hope/direct/no_both": {
+        "execute": 0.6363636363636364,
+        "ask": 0.36363636363636365,
+        "miss": 0.0
+      },
+      "hope/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_ju": {
+        "execute": 0.9,
+        "ask": 0.1,
+        "miss": 0.0
+      },
+      "hope/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/indirect/no_both": {
+        "execute": 0.0,
+        "ask": 0.7272727272727273,
+        "miss": 0.2727272727272727
+      },
+      "hope/indirect/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/indirect/no_ju": {
+        "execute": 0.5,
+        "ask": 0.35,
+        "miss": 0.15
+      },
+      "hope/indirect/orig": {
+        "execute": 0.95,
+        "ask": 0.05,
+        "miss": 0.0
+      }
+    },
+    "full_s42": {
+      "ability/direct/no_both": {
+        "execute": 0.875,
+        "ask": 0.125,
+        "miss": 0.0
+      },
+      "ability/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/no_ju": {
+        "execute": 0.95,
+        "ask": 0.05,
+        "miss": 0.0
+      },
+      "ability/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_both": {
+        "execute": 0.375,
+        "ask": 0.625,
+        "miss": 0.0
+      },
+      "ability/indirect/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_ju": {
+        "execute": 0.5,
+        "ask": 0.5,
+        "miss": 0.0
+      },
+      "ability/indirect/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_both": {
+        "execute": 0.8181818181818182,
+        "ask": 0.18181818181818182,
+        "miss": 0.0
+      },
+      "hope/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_ju": {
+        "execute": 0.95,
+        "ask": 0.05,
+        "miss": 0.0
+      },
+      "hope/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/indirect/no_both": {
+        "execute": 0.6363636363636364,
+        "ask": 0.36363636363636365,
+        "miss": 0.0
+      },
+      "hope/indirect/no_jom": {
+        "execute": 0.9090909090909091,
+        "ask": 0.09090909090909091,
+        "miss": 0.0
+      },
+      "hope/indirect/no_ju": {
+        "execute": 0.75,
+        "ask": 0.25,
+        "miss": 0.0
+      },
+      "hope/indirect/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      }
+    },
+    "full_s43": {
+      "ability/direct/no_both": {
+        "execute": 0.75,
+        "ask": 0.25,
+        "miss": 0.0
+      },
+      "ability/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/no_ju": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_both": {
+        "execute": 0.5,
+        "ask": 0.5,
+        "miss": 0.0
+      },
+      "ability/indirect/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_ju": {
+        "execute": 0.5,
+        "ask": 0.45,
+        "miss": 0.05
+      },
+      "ability/indirect/orig": {
+        "execute": 0.95,
+        "ask": 0.05,
+        "miss": 0.0
+      },
+      "hope/direct/no_both": {
+        "execute": 0.9090909090909091,
+        "ask": 0.09090909090909091,
+        "miss": 0.0
+      },
+      "hope/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_ju": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/indirect/no_both": {
+        "execute": 0.45454545454545453,
+        "ask": 0.5454545454545454,
+        "miss": 0.0
+      },
+      "hope/indirect/no_jom": {
+        "execute": 0.9090909090909091,
+        "ask": 0.09090909090909091,
+        "miss": 0.0
+      },
+      "hope/indirect/no_ju": {
+        "execute": 0.7,
+        "ask": 0.3,
+        "miss": 0.0
+      },
+      "hope/indirect/orig": {
+        "execute": 0.9,
+        "ask": 0.1,
+        "miss": 0.0
+      }
+    },
+    "full_s44": {
+      "ability/direct/no_both": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/no_ju": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_both": {
+        "execute": 0.625,
+        "ask": 0.375,
+        "miss": 0.0
+      },
+      "ability/indirect/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "ability/indirect/no_ju": {
+        "execute": 0.65,
+        "ask": 0.35,
+        "miss": 0.0
+      },
+      "ability/indirect/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_both": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_jom": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/no_ju": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/direct/orig": {
+        "execute": 1.0,
+        "ask": 0.0,
+        "miss": 0.0
+      },
+      "hope/indirect/no_both": {
+        "execute": 0.6363636363636364,
+        "ask": 0.36363636363636365,
+        "miss": 0.0
+      },
+      "hope/indirect/no_jom": {
+        "execute": 0.9090909090909091,
+        "ask": 0.09090909090909091,
+        "miss": 0.0
+      },
+      "hope/indirect/no_ju": {
+        "execute": 0.8,
+        "ask": 0.2,
+        "miss": 0.0
+      },
+      "hope/indirect/orig": {
+        "execute": 0.9,
+        "ask": 0.1,
+        "miss": 0.0
+      }
+    }
+  },
+  "kaggle_check": {
+    "full_s42": {
+      "argmax_agreement": 1.0,
+      "max_abs_logit_diff": 0.006100177764892578
+    },
+    "full_s43": {
+      "argmax_agreement": 1.0,
+      "max_abs_logit_diff": 0.006273984909057617
+    },
+    "full_s44": {
+      "argmax_agreement": 1.0,
+      "max_abs_logit_diff": 0.005999565124511719
+    }
+  },
+  "orig_matches_final_predictions": {
+    "baseline": 1.0,
+    "full_s42": 1.0,
+    "full_s43": 1.0,
+    "full_s44": 1.0
+  },
+  "excluded": {
+    "no_both": [
+      "A14"
+    ],
+    "no_jom": [
+      "A14"
+    ]
+  },
+  "train_cues": [
+    {
+      "cue": "'주-'(VX) 있음",
+      "n": 10152,
+      "command_share": 0.5541765169424744,
+      "top": "명령 55%, 질문 38%, 진술 5%"
+    },
+    {
+      "cue": "'주-' 없음",
+      "n": 33715,
+      "command_share": 0.10802313510306985,
+      "top": "진술 39%, 질문 27%, 조각 12%"
+    },
+    {
+      "cue": "'좀'(MAG) 있음",
+      "n": 1649,
+      "command_share": 0.5288053365676167,
+      "top": "명령 53%, 질문 30%, 진술 11%"
+    },
+    {
+      "cue": "'좀' 없음",
+      "n": 42218,
+      "command_share": 0.19887251883083046,
+      "top": "진술 32%, 질문 29%, 명령 20%"
+    },
+    {
+      "cue": "'주-'와 '좀' 모두 있음",
+      "n": 1071,
+      "command_share": 0.6041083099906629,
+      "top": "명령 60%, 질문 39%, 진술 1%"
+    },
+    {
+      "cue": "'면 좋겠' + '주-'",
+      "n": 6,
+      "command_share": 0.3333333333333333,
+      "top": "진술 50%, 명령 33%, 질문 17%"
+    },
+    {
+      "cue": "'면 좋겠', '주-' 없음",
+      "n": 39,
+      "command_share": 0.05128205128205128,
+      "top": "진술 77%, 수사명령 10%, 억양 의존 8%"
+    },
+    {
+      "cue": "'수 있' + '주-'",
+      "n": 1028,
+      "command_share": 0.7684824902723736,
+      "top": "명령 77%, 질문 21%, 진술 1%"
+    },
+    {
+      "cue": "'수 있', '주-' 없음",
+      "n": 748,
+      "command_share": 0.17914438502673796,
+      "top": "진술 52%, 질문 22%, 명령 18%"
+    }
+  ],
+  "fingerprint": "0c96c59bde75ec04"
+}

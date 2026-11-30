@@ -1,0 +1,241 @@
+variant_id,item_id,pair_id,type,form,politeness,condition,has_jom,text,ending_flag,max_jaccard,nearest_label,near_dup,excluded,baseline_pred,baseline_pcmd,baseline_cmd,baseline_policy,full_s42_pred,full_s42_pcmd,full_s42_cmd,full_s42_policy,full_s43_pred,full_s43_pcmd,full_s43_cmd,full_s43_policy,full_s44_pred,full_s44_pcmd,full_s44_cmd,full_s44_policy
+A01-D:orig,A01-D,A01,hope,direct,해요체,orig,True,거실 불 좀 꺼주세요,,0.6,명령,False,False,명령,0.9965,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute,명령,0.9995,True,execute
+A01-D:no_jom,A01-D,A01,hope,direct,해요체,no_jom,True,거실 불 꺼주세요,,0.5,명령,False,False,명령,0.9945,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute,명령,0.9995,True,execute
+A01-D:no_ju,A01-D,A01,hope,direct,해요체,no_ju,True,거실 불 좀 끄세요,,0.5,명령,False,False,명령,0.946,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute,명령,0.9994,True,execute
+A01-D:no_both,A01-D,A01,hope,direct,해요체,no_both,True,거실 불 끄세요,,0.375,질문,False,False,명령,0.8805,True,execute,명령,0.9987,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A01-I:orig,A01-I,A01,hope,indirect,해요체,orig,True,거실 불 좀 꺼주시면 좋겠어요,,0.4,명령,False,False,명령,0.937,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A01-I:no_jom,A01-I,A01,hope,indirect,해요체,no_jom,True,거실 불 꺼주시면 좋겠어요,,0.308,명령,False,False,명령,0.8785,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute,명령,0.9992,True,execute
+A01-I:no_ju,A01-I,A01,hope,indirect,해요체,no_ju,True,거실 불 좀 끄시면 좋겠어요,,0.333,명령,False,False,명령,0.6401,True,execute,명령,0.9988,True,execute,명령,0.9989,True,execute,명령,0.9989,True,execute
+A01-I:no_both,A01-I,A01,hope,indirect,해요체,no_both,True,거실 불 끄시면 좋겠어요,,0.231,질문,False,False,명령,0.441,True,ask,명령,0.9965,True,execute,명령,0.9976,True,execute,명령,0.9982,True,execute
+A02-D:orig,A02-D,A02,hope,direct,해요체,orig,True,에어컨 온도 좀 낮춰주세요,,0.692,명령,False,False,명령,0.9876,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute,명령,0.9995,True,execute
+A02-D:no_jom,A02-D,A02,hope,direct,해요체,no_jom,True,에어컨 온도 낮춰주세요,,0.636,명령,False,False,명령,0.9865,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+A02-D:no_ju,A02-D,A02,hope,direct,해요체,no_ju,True,에어컨 온도 좀 낮추세요,,0.615,명령,False,False,명령,0.8761,True,execute,명령,0.9995,True,execute,명령,0.9992,True,execute,명령,0.9994,True,execute
+A02-D:no_both,A02-D,A02,hope,direct,해요체,no_both,True,에어컨 온도 낮추세요,,0.545,명령,False,False,명령,0.8302,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A02-I:orig,A02-I,A02,hope,indirect,해요체,orig,True,에어컨 온도 좀 낮춰주시면 좋겠어요,,0.5,명령,False,False,명령,0.8814,True,execute,명령,0.9994,True,execute,명령,0.9989,True,execute,명령,0.9986,True,execute
+A02-I:no_jom,A02-I,A02,hope,indirect,해요체,no_jom,True,에어컨 온도 낮춰주시면 좋겠어요,,0.438,명령,False,False,명령,0.8257,True,execute,명령,0.9993,True,execute,명령,0.9985,True,execute,명령,0.9983,True,execute
+A02-I:no_ju,A02-I,A02,hope,indirect,해요체,no_ju,True,에어컨 온도 좀 낮추시면 좋겠어요,,0.444,명령,False,False,명령,0.5791,True,execute,명령,0.9992,True,execute,명령,0.9984,True,execute,명령,0.9928,True,execute
+A02-I:no_both,A02-I,A02,hope,indirect,해요체,no_both,True,에어컨 온도 낮추시면 좋겠어요,,0.375,명령,False,False,명령,0.4416,True,ask,명령,0.9985,True,execute,명령,0.9973,True,execute,명령,0.9812,True,execute
+A03-D:orig,A03-D,A03,hope,direct,해요체,orig,False,내일 회의 오후 세 시로 옮겨주세요,,0.208,질문,False,False,명령,0.9539,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+A03-D:no_ju,A03-D,A03,hope,direct,해요체,no_ju,False,내일 회의 오후 세 시로 옮기세요,,0.217,질문,False,False,명령,0.7695,True,execute,명령,0.9989,True,execute,명령,0.9988,True,execute,명령,0.9988,True,execute
+A03-I:orig,A03-I,A03,hope,indirect,해요체,orig,False,내일 회의 오후 세 시로 옮겨주시면 좋겠어요,,0.176,명령,False,False,명령,0.7887,True,execute,명령,0.9994,True,execute,명령,0.9989,True,execute,명령,0.9989,True,execute
+A03-I:no_ju,A03-I,A03,hope,indirect,해요체,no_ju,False,내일 회의 오후 세 시로 옮기시면 좋겠어요,,0.182,명령,False,False,명령,0.4961,True,execute,명령,0.9991,True,execute,명령,0.9978,True,execute,명령,0.9909,True,execute
+A04-D:orig,A04-D,A04,hope,direct,해요체,orig,True,잔잔한 음악 좀 틀어주세요,,0.35,명령,False,False,명령,0.9523,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A04-D:no_jom,A04-D,A04,hope,direct,해요체,no_jom,True,잔잔한 음악 틀어주세요,,0.316,명령,False,False,명령,0.9316,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute,명령,0.9991,True,execute
+A04-D:no_ju,A04-D,A04,hope,direct,해요체,no_ju,True,잔잔한 음악 좀 트세요,,0.25,명령,False,False,명령,0.4603,True,execute,명령,0.9992,True,execute,명령,0.9992,True,execute,명령,0.9987,True,execute
+A04-D:no_both,A04-D,A04,hope,direct,해요체,no_both,True,잔잔한 음악 트세요,,0.235,명령,False,False,명령,0.3207,True,ask,명령,0.9954,True,execute,명령,0.9974,True,execute,명령,0.9973,True,execute
+A04-I:orig,A04-I,A04,hope,indirect,해요체,orig,True,잔잔한 음악 좀 틀어주시면 좋겠어요,,0.28,명령,False,False,명령,0.71,True,execute,명령,0.9991,True,execute,명령,0.9984,True,execute,명령,0.9972,True,execute
+A04-I:no_jom,A04-I,A04,hope,indirect,해요체,no_jom,True,잔잔한 음악 틀어주시면 좋겠어요,,0.25,명령,False,False,명령,0.5779,True,execute,명령,0.9983,True,execute,명령,0.9974,True,execute,명령,0.9965,True,execute
+A04-I:no_ju,A04-I,A04,hope,indirect,해요체,no_ju,True,잔잔한 음악 좀 트시면 좋겠어요,,0.176,명령,False,False,진술,0.1673,False,miss,명령,0.989,True,execute,명령,0.9958,True,execute,명령,0.9729,True,execute
+A04-I:no_both,A04-I,A04,hope,indirect,해요체,no_both,True,잔잔한 음악 트시면 좋겠어요,,0.188,억양 의존,False,False,진술,0.0907,False,miss,명령,0.9459,True,execute,명령,0.9211,True,ask,명령,0.7962,True,ask
+A05-D:orig,A05-D,A05,hope,direct,해요체,orig,False,알람 아침 일곱 시로 맞춰주세요,,0.304,명령,False,False,명령,0.9908,True,execute,명령,0.9995,True,execute,명령,0.9995,True,execute,명령,0.9994,True,execute
+A05-D:no_ju,A05-D,A05,hope,direct,해요체,no_ju,False,알람 아침 일곱 시로 맞추세요,,0.261,명령,False,False,명령,0.9323,True,execute,명령,0.999,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute
+A05-I:orig,A05-I,A05,hope,indirect,해요체,orig,False,알람 아침 일곱 시로 맞춰주시면 좋겠어요,,0.25,명령,False,False,명령,0.886,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute,명령,0.9982,True,execute
+A05-I:no_ju,A05-I,A05,hope,indirect,해요체,no_ju,False,알람 아침 일곱 시로 맞추시면 좋겠어요,,0.214,명령,False,False,명령,0.6333,True,execute,명령,0.9988,True,execute,명령,0.9983,True,execute,명령,0.9914,True,execute
+A06-D:orig,A06-D,A06,hope,direct,해요체,orig,True,커튼 좀 닫아주세요,,0.273,명령,False,False,명령,0.9522,True,execute,명령,0.9995,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute
+A06-D:no_jom,A06-D,A06,hope,direct,해요체,no_jom,True,커튼 닫아주세요,,0.125,명령,False,False,명령,0.967,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute
+A06-D:no_ju,A06-D,A06,hope,direct,해요체,no_ju,True,커튼 좀 닫으세요,,0.3,명령,False,False,명령,0.3821,True,ask,명령,0.9993,True,execute,명령,0.9993,True,execute,명령,0.999,True,execute
+A06-D:no_both,A06-D,A06,hope,direct,해요체,no_both,True,커튼 닫으세요,,0.143,명령,False,False,조각,0.2519,False,ask,명령,0.9976,True,execute,명령,0.9991,True,execute,명령,0.9985,True,execute
+A06-I:orig,A06-I,A06,hope,indirect,해요체,orig,True,커튼 좀 닫아주시면 좋겠어요,,0.188,억양 의존,False,False,명령,0.6598,True,execute,명령,0.999,True,execute,명령,0.9989,True,execute,명령,0.9983,True,execute
+A06-I:no_jom,A06-I,A06,hope,indirect,해요체,no_jom,True,커튼 닫아주시면 좋겠어요,,0.214,억양 의존,False,False,명령,0.5275,True,execute,명령,0.9985,True,execute,명령,0.9975,True,execute,명령,0.9981,True,execute
+A06-I:no_ju,A06-I,A06,hope,indirect,해요체,no_ju,True,커튼 좀 닫으시면 좋겠어요,,0.2,억양 의존,False,False,진술,0.2629,False,ask,명령,0.9967,True,execute,명령,0.9887,True,execute,명령,0.9946,True,execute
+A06-I:no_both,A06-I,A06,hope,indirect,해요체,no_both,True,커튼 닫으시면 좋겠어요,,0.231,억양 의존,False,False,진술,0.1442,False,miss,명령,0.9707,True,execute,명령,0.7961,True,ask,명령,0.9914,True,execute
+A07-D:orig,A07-D,A07,hope,direct,해요체,orig,False,장보기 목록에 우유 추가해주세요,,0.192,명령,False,False,명령,0.9958,True,execute,명령,0.9994,True,execute,명령,0.9988,True,execute,명령,0.9993,True,execute
+A07-D:no_ju,A07-D,A07,hope,direct,해요체,no_ju,False,장보기 목록에 우유 추가하세요,,0.154,명령,False,False,명령,0.9598,True,execute,명령,0.999,True,execute,명령,0.9981,True,execute,명령,0.9991,True,execute
+A07-I:orig,A07-I,A07,hope,indirect,해요체,orig,False,장보기 목록에 우유 추가해주시면 좋겠어요,,0.161,명령,False,False,명령,0.9089,True,execute,명령,0.9993,True,execute,명령,0.9829,True,execute,명령,0.9977,True,execute
+A07-I:no_ju,A07-I,A07,hope,indirect,해요체,no_ju,False,장보기 목록에 우유 추가하시면 좋겠어요,,0.136,억양 의존,False,False,명령,0.6114,True,execute,명령,0.9961,True,execute,명령,0.8403,True,ask,명령,0.9121,True,execute
+A08-D:orig,A08-D,A08,hope,direct,해요체,orig,True,공기청정기 좀 켜주세요,,0.583,명령,False,False,명령,0.9851,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+A08-D:no_jom,A08-D,A08,hope,direct,해요체,no_jom,True,공기청정기 켜주세요,,0.6,명령,False,False,명령,0.9796,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute
+A08-D:no_ju,A08-D,A08,hope,direct,해요체,no_ju,True,공기청정기 좀 켜세요,,0.636,명령,False,False,명령,0.8333,True,execute,명령,0.9994,True,execute,명령,0.9991,True,execute,명령,0.9991,True,execute
+A08-D:no_both,A08-D,A08,hope,direct,해요체,no_both,True,공기청정기 켜세요,,0.625,명령,False,False,명령,0.7095,True,execute,명령,0.9987,True,execute,명령,0.9989,True,execute,명령,0.9989,True,execute
+A08-I:orig,A08-I,A08,hope,indirect,해요체,orig,True,공기청정기 좀 켜주시면 좋겠어요,,0.412,명령,False,False,명령,0.862,True,execute,명령,0.9993,True,execute,명령,0.9978,True,execute,명령,0.9974,True,execute
+A08-I:no_jom,A08-I,A08,hope,indirect,해요체,no_jom,True,공기청정기 켜주시면 좋겠어요,,0.4,명령,False,False,명령,0.7735,True,execute,명령,0.9988,True,execute,명령,0.996,True,execute,명령,0.9966,True,execute
+A08-I:no_ju,A08-I,A08,hope,indirect,해요체,no_ju,True,공기청정기 좀 켜시면 좋겠어요,,0.438,명령,False,False,명령,0.4672,True,execute,명령,0.9972,True,execute,명령,0.9839,True,execute,명령,0.9047,True,execute
+A08-I:no_both,A08-I,A08,hope,indirect,해요체,no_both,True,공기청정기 켜시면 좋겠어요,,0.385,명령,False,False,진술,0.3013,False,ask,명령,0.9934,True,execute,명령,0.8637,True,ask,명령,0.6174,True,ask
+A09-D:orig,A09-D,A09,hope,direct,해요체,orig,False,식당 예약 저녁 일곱 시로 바꿔주세요,,0.214,명령,False,False,명령,0.9956,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute
+A09-D:no_ju,A09-D,A09,hope,direct,해요체,no_ju,False,식당 예약 저녁 일곱 시로 바꾸세요,,0.179,명령,False,False,명령,0.9627,True,execute,명령,0.9989,True,execute,명령,0.9991,True,execute,명령,0.9991,True,execute
+A09-I:orig,A09-I,A09,hope,indirect,해요체,orig,False,식당 예약 저녁 일곱 시로 바꿔주시면 좋겠어요,,0.182,명령,False,False,명령,0.9488,True,execute,명령,0.9994,True,execute,명령,0.999,True,execute,명령,0.9992,True,execute
+A09-I:no_ju,A09-I,A09,hope,indirect,해요체,no_ju,False,식당 예약 저녁 일곱 시로 바꾸시면 좋겠어요,,0.154,명령,False,False,명령,0.7864,True,execute,명령,0.9987,True,execute,명령,0.9973,True,execute,명령,0.9947,True,execute
+A10-D:orig,A10-D,A10,hope,direct,해요체,orig,True,TV 소리 좀 줄여주세요,,0.429,명령,False,False,명령,0.9789,True,execute,명령,0.9995,True,execute,명령,0.9992,True,execute,명령,0.9992,True,execute
+A10-D:no_jom,A10-D,A10,hope,direct,해요체,no_jom,True,TV 소리 줄여주세요,,0.364,명령,False,False,명령,0.9602,True,execute,명령,0.9995,True,execute,명령,0.9991,True,execute,명령,0.9991,True,execute
+A10-D:no_ju,A10-D,A10,hope,direct,해요체,no_ju,True,TV 소리 좀 줄이세요,,0.357,명령,False,False,명령,0.7497,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute
+A10-D:no_both,A10-D,A10,hope,direct,해요체,no_both,True,TV 소리 줄이세요,,0.25,명령,False,False,명령,0.5229,True,execute,명령,0.9991,True,execute,명령,0.999,True,execute,명령,0.9987,True,execute
+A10-I:orig,A10-I,A10,hope,indirect,해요체,orig,True,TV 소리 좀 줄여주시면 좋겠어요,,0.316,명령,False,False,명령,0.7576,True,execute,명령,0.9992,True,execute,명령,0.9984,True,execute,명령,0.9977,True,execute
+A10-I:no_jom,A10-I,A10,hope,indirect,해요체,no_jom,True,TV 소리 줄여주시면 좋겠어요,,0.25,명령,False,False,명령,0.581,True,execute,명령,0.9992,True,execute,명령,0.9979,True,execute,명령,0.9977,True,execute
+A10-I:no_ju,A10-I,A10,hope,indirect,해요체,no_ju,True,TV 소리 좀 줄이시면 좋겠어요,,0.263,명령,False,False,명령,0.3908,True,ask,명령,0.9979,True,execute,명령,0.9935,True,execute,명령,0.9799,True,execute
+A10-I:no_both,A10-I,A10,hope,indirect,해요체,no_both,True,TV 소리 줄이시면 좋겠어요,,0.188,억양 의존,False,False,진술,0.1972,False,miss,명령,0.9968,True,execute,명령,0.9904,True,execute,명령,0.9502,True,execute
+A11-D:orig,A11-D,A11,hope,direct,반말,orig,True,침실 불 좀 켜줘,,0.75,명령,False,False,명령,0.9862,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute,명령,0.9995,True,execute
+A11-D:no_jom,A11-D,A11,hope,direct,반말,no_jom,True,침실 불 켜줘,,0.571,명령,False,False,명령,0.9766,True,execute,명령,0.9989,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+A11-D:no_ju,A11-D,A11,hope,direct,반말,no_ju,True,침실 불 좀 켜,,0.625,명령,False,False,명령,0.7473,True,execute,명령,0.9973,True,execute,명령,0.999,True,execute,명령,0.9993,True,execute
+A11-D:no_both,A11-D,A11,hope,direct,반말,no_both,True,침실 불 켜,,0.429,명령,False,False,명령,0.5432,True,execute,명령,0.9227,True,execute,명령,0.9984,True,execute,명령,0.9987,True,execute
+A11-I:orig,A11-I,A11,hope,indirect,반말,orig,True,침실 불 좀 켜주면 좋겠어,,0.375,명령,False,False,명령,0.8781,True,execute,명령,0.9986,True,execute,명령,0.999,True,execute,명령,0.999,True,execute
+A11-I:no_jom,A11-I,A11,hope,indirect,반말,no_jom,True,침실 불 켜주면 좋겠어,,0.231,억양 의존,False,False,명령,0.7841,True,execute,명령,0.9965,True,execute,명령,0.9984,True,execute,명령,0.9982,True,execute
+A11-I:no_ju,A11-I,A11,hope,indirect,반말,no_ju,True,침실 불 좀 켜면 좋겠어,,0.385,명령,False,False,명령,0.5047,True,execute,명령,0.9826,True,execute,명령,0.9972,True,execute,명령,0.9931,True,execute
+A11-I:no_both,A11-I,A11,hope,indirect,반말,no_both,True,침실 불 켜면 좋겠어,,0.25,억양 의존,False,False,진술,0.2984,False,ask,억양 의존,0.3753,False,ask,명령,0.9728,True,execute,명령,0.8866,True,execute
+A12-D:orig,A12-D,A12,hope,direct,반말,orig,False,다음 곡으로 넘겨줘,,0.154,명령,False,False,명령,0.8688,True,execute,명령,0.9984,True,execute,명령,0.9987,True,execute,명령,0.9985,True,execute
+A12-D:no_ju,A12-D,A12,hope,direct,반말,no_ju,False,다음 곡으로 넘겨,,0.133,진술,False,False,명령,0.3769,True,ask,명령,0.8742,True,ask,명령,0.9898,True,execute,명령,0.9882,True,execute
+A12-I:orig,A12-I,A12,hope,indirect,반말,orig,False,다음 곡으로 넘겨주면 좋겠어,,0.188,억양 의존,False,False,명령,0.4981,True,ask,명령,0.9621,True,execute,명령,0.5929,True,ask,명령,0.7719,True,ask
+A12-I:no_ju,A12-I,A12,hope,indirect,반말,no_ju,False,다음 곡으로 넘기면 좋겠어,,0.2,억양 의존,False,False,진술,0.1831,False,miss,억양 의존,0.0277,False,ask,억양 의존,0.0204,False,ask,억양 의존,0.0064,False,ask
+A13-D:orig,A13-D,A13,hope,direct,반말,orig,True,로봇청소기 좀 돌려줘,,0.667,명령,False,False,명령,0.8348,True,execute,명령,0.9994,True,execute,명령,0.9988,True,execute,명령,0.9987,True,execute
+A13-D:no_jom,A13-D,A13,hope,direct,반말,no_jom,True,로봇청소기 돌려줘,,0.5,명령,False,False,명령,0.9372,True,execute,명령,0.9992,True,execute,명령,0.9979,True,execute,명령,0.9968,True,execute
+A13-D:no_ju,A13-D,A13,hope,direct,반말,no_ju,True,로봇청소기 좀 돌려,,0.727,명령,False,False,명령,0.6394,True,execute,명령,0.9913,True,execute,명령,0.9935,True,execute,명령,0.9974,True,execute
+A13-D:no_both,A13-D,A13,hope,direct,반말,no_both,True,로봇청소기 돌려,,0.5,명령,False,False,명령,0.4224,True,ask,억양 의존,0.0808,False,ask,억양 의존,0.487,False,ask,명령,0.9751,True,execute
+A13-I:orig,A13-I,A13,hope,indirect,반말,orig,True,로봇청소기 좀 돌려주면 좋겠어,,0.562,명령,False,False,명령,0.7966,True,execute,명령,0.9564,True,execute,명령,0.9189,True,ask,명령,0.7439,True,ask
+A13-I:no_jom,A13-I,A13,hope,indirect,반말,no_jom,True,로봇청소기 돌려주면 좋겠어,,0.353,명령,False,False,명령,0.6576,True,execute,명령,0.4851,True,ask,억양 의존,0.3005,False,ask,억양 의존,0.2044,False,ask
+A13-I:no_ju,A13-I,A13,hope,indirect,반말,no_ju,True,로봇청소기 좀 돌리면 좋겠어,,0.412,명령,False,False,명령,0.4662,True,execute,진술,0.0498,False,ask,억양 의존,0.2402,False,ask,억양 의존,0.0201,False,ask
+A13-I:no_both,A13-I,A13,hope,indirect,반말,no_both,True,로봇청소기 돌리면 좋겠어,,0.308,명령,False,False,진술,0.2644,False,ask,억양 의존,0.009,False,ask,억양 의존,0.0058,False,ask,억양 의존,0.0052,False,ask
+A14-D:orig,A14-D,A14,hope,direct,반말,orig,True,현관문 좀 잠가줘,,0.455,명령,False,False,명령,0.9645,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute
+A14-D:no_jom,A14-D,A14,hope,direct,반말,no_jom,True,현관문 잠가줘,,0.8,명령,True,True,명령,0.9378,True,execute,명령,0.999,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A14-D:no_ju,A14-D,A14,hope,direct,반말,no_ju,True,현관문 좀 잠가,,0.5,명령,False,False,명령,0.6869,True,execute,명령,0.999,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+A14-D:no_both,A14-D,A14,hope,direct,반말,no_both,True,현관문 잠가,,1.0,명령,True,True,명령,0.4376,True,ask,명령,0.9917,True,execute,명령,0.9966,True,execute,명령,0.9979,True,execute
+A14-I:orig,A14-I,A14,hope,indirect,반말,orig,True,현관문 좀 잠가주면 좋겠어,,0.312,명령,False,False,명령,0.7757,True,execute,명령,0.999,True,execute,명령,0.9989,True,execute,명령,0.999,True,execute
+A14-I:no_jom,A14-I,A14,hope,indirect,반말,no_jom,True,현관문 잠가주면 좋겠어,,0.4,명령,False,True,명령,0.5916,True,execute,명령,0.9954,True,execute,명령,0.9986,True,execute,명령,0.9986,True,execute
+A14-I:no_ju,A14-I,A14,hope,indirect,반말,no_ju,True,현관문 좀 잠그면 좋겠어,,0.333,명령,False,False,명령,0.4368,True,ask,명령,0.9702,True,execute,명령,0.9941,True,execute,명령,0.9804,True,execute
+A14-I:no_both,A14-I,A14,hope,indirect,반말,no_both,True,현관문 잠그면 좋겠어,,0.3,명령,False,True,진술,0.2042,False,miss,억양 의존,0.4028,False,ask,명령,0.8731,True,ask,명령,0.8343,True,execute
+A15-D:orig,A15-D,A15,hope,direct,반말,orig,False,할 일 목록에 보고서 제출 넣어줘,,0.192,질문,False,False,명령,0.9104,True,execute,명령,0.999,True,execute,명령,0.9991,True,execute,명령,0.9994,True,execute
+A15-D:no_ju,A15-D,A15,hope,direct,반말,no_ju,False,할 일 목록에 보고서 제출 넣어,,0.2,질문,False,False,명령,0.5117,True,execute,명령,0.9975,True,execute,명령,0.9977,True,execute,명령,0.9965,True,execute
+A15-I:orig,A15-I,A15,hope,indirect,반말,orig,False,할 일 목록에 보고서 제출 넣어주면 좋겠어,,0.161,질문,False,False,명령,0.5894,True,execute,명령,0.9982,True,execute,명령,0.9873,True,execute,명령,0.998,True,execute
+A15-I:no_ju,A15-I,A15,hope,indirect,반말,no_ju,False,할 일 목록에 보고서 제출 넣으면 좋겠어,,0.182,억양 의존,False,False,진술,0.3075,False,ask,명령,0.6486,True,ask,명령,0.863,True,ask,명령,0.78,True,ask
+A16-D:orig,A16-D,A16,hope,direct,반말,orig,True,가습기 좀 켜줘,,0.5,명령,False,False,명령,0.9907,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+A16-D:no_jom,A16-D,A16,hope,direct,반말,no_jom,True,가습기 켜줘,,0.6,명령,False,False,명령,0.9845,True,execute,명령,0.9987,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute
+A16-D:no_ju,A16-D,A16,hope,direct,반말,no_ju,True,가습기 좀 켜,,0.4,명령,False,False,명령,0.746,True,execute,명령,0.9965,True,execute,명령,0.999,True,execute,명령,0.999,True,execute
+A16-D:no_both,A16-D,A16,hope,direct,반말,no_both,True,가습기 켜,,0.4,명령,False,False,명령,0.5217,True,execute,명령,0.7715,True,ask,명령,0.9867,True,execute,명령,0.9972,True,execute
+A16-I:orig,A16-I,A16,hope,indirect,반말,orig,True,가습기 좀 켜주면 좋겠어,,0.261,명령,False,False,명령,0.8673,True,execute,명령,0.9973,True,execute,명령,0.9962,True,execute,명령,0.9978,True,execute
+A16-I:no_jom,A16-I,A16,hope,indirect,반말,no_jom,True,가습기 켜주면 좋겠어,,0.25,명령,False,False,명령,0.7506,True,execute,명령,0.9889,True,execute,명령,0.9886,True,execute,명령,0.9957,True,execute
+A16-I:no_ju,A16-I,A16,hope,indirect,반말,no_ju,True,가습기 좀 켜면 좋겠어,,0.267,명령,False,False,명령,0.4388,True,ask,명령,0.7163,True,ask,명령,0.8153,True,ask,명령,0.9423,True,execute
+A16-I:no_both,A16-I,A16,hope,indirect,반말,no_both,True,가습기 켜면 좋겠어,,0.273,억양 의존,False,False,진술,0.2282,False,ask,억양 의존,0.0443,False,ask,억양 의존,0.1141,False,ask,억양 의존,0.2387,False,ask
+A17-D:orig,A17-D,A17,hope,direct,반말,orig,False,엄마한테 곧 도착한다고 문자 보내줘,,0.28,명령,False,False,명령,0.944,True,execute,명령,0.9984,True,execute,명령,0.9993,True,execute,명령,0.9991,True,execute
+A17-D:no_ju,A17-D,A17,hope,direct,반말,no_ju,False,엄마한테 곧 도착한다고 문자 보내,,0.24,명령,False,False,명령,0.5375,True,execute,명령,0.9903,True,execute,명령,0.9914,True,execute,명령,0.9871,True,execute
+A17-I:orig,A17-I,A17,hope,indirect,반말,orig,False,엄마한테 곧 도착한다고 문자 보내주면 좋겠어,,0.194,명령,False,False,명령,0.6527,True,execute,명령,0.9981,True,execute,명령,0.9972,True,execute,명령,0.9967,True,execute
+A17-I:no_ju,A17-I,A17,hope,indirect,반말,no_ju,False,엄마한테 곧 도착한다고 문자 보내면 좋겠어,,0.2,명령,False,False,진술,0.2401,False,miss,명령,0.9945,True,execute,명령,0.9936,True,execute,명령,0.9068,True,execute
+A18-D:orig,A18-D,A18,hope,direct,반말,orig,True,거실 보일러 온도 좀 올려줘,,0.769,명령,False,False,명령,0.9251,True,execute,명령,0.9992,True,execute,명령,0.9985,True,execute,명령,0.9995,True,execute
+A18-D:no_jom,A18-D,A18,hope,direct,반말,no_jom,True,거실 보일러 온도 올려줘,,0.571,명령,False,False,명령,0.9145,True,execute,명령,0.9992,True,execute,명령,0.999,True,execute,명령,0.9995,True,execute
+A18-D:no_ju,A18-D,A18,hope,direct,반말,no_ju,True,거실 보일러 온도 좀 올려,,0.692,명령,False,False,명령,0.4951,True,execute,명령,0.9925,True,execute,명령,0.9965,True,execute,명령,0.9989,True,execute
+A18-D:no_both,A18-D,A18,hope,direct,반말,no_both,True,거실 보일러 온도 올려,,0.5,명령,False,False,명령,0.4456,True,ask,명령,0.9891,True,execute,명령,0.998,True,execute,명령,0.999,True,execute
+A18-I:orig,A18-I,A18,hope,indirect,반말,orig,True,거실 보일러 온도 좀 올려주면 좋겠어,,0.5,명령,False,False,명령,0.7465,True,execute,명령,0.9988,True,execute,명령,0.9986,True,execute,명령,0.9988,True,execute
+A18-I:no_jom,A18-I,A18,hope,indirect,반말,no_jom,True,거실 보일러 온도 올려주면 좋겠어,,0.35,명령,False,False,명령,0.6548,True,execute,명령,0.9983,True,execute,명령,0.9977,True,execute,명령,0.9987,True,execute
+A18-I:no_ju,A18-I,A18,hope,indirect,반말,no_ju,True,거실 보일러 온도 좀 올리면 좋겠어,,0.421,명령,False,False,명령,0.3712,True,ask,명령,0.9949,True,execute,명령,0.9967,True,execute,명령,0.9931,True,execute
+A18-I:no_both,A18-I,A18,hope,indirect,반말,no_both,True,거실 보일러 온도 올리면 좋겠어,,0.3,명령,False,False,진술,0.2614,False,ask,명령,0.968,True,execute,명령,0.9933,True,execute,명령,0.9785,True,execute
+A19-D:orig,A19-D,A19,hope,direct,반말,orig,True,영상 자막 좀 켜줘,,0.3,명령,False,False,명령,0.9909,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute,명령,0.9995,True,execute
+A19-D:no_jom,A19-D,A19,hope,direct,반말,no_jom,True,영상 자막 켜줘,,0.125,명령,False,False,명령,0.9882,True,execute,명령,0.9992,True,execute,명령,0.9991,True,execute,명령,0.9993,True,execute
+A19-D:no_ju,A19-D,A19,hope,direct,반말,no_ju,True,영상 자막 좀 켜,,0.2,명령,False,False,명령,0.7441,True,execute,명령,0.998,True,execute,명령,0.9986,True,execute,명령,0.9991,True,execute
+A19-D:no_both,A19-D,A19,hope,direct,반말,no_both,True,영상 자막 켜,,0.059,명령,False,False,명령,0.547,True,execute,명령,0.9851,True,execute,명령,0.9939,True,execute,명령,0.9965,True,execute
+A19-I:orig,A19-I,A19,hope,indirect,반말,orig,True,영상 자막 좀 켜주면 좋겠어,,0.188,억양 의존,False,False,명령,0.8674,True,execute,명령,0.9989,True,execute,명령,0.9982,True,execute,명령,0.999,True,execute
+A19-I:no_jom,A19-I,A19,hope,indirect,반말,no_jom,True,영상 자막 켜주면 좋겠어,,0.214,억양 의존,False,False,명령,0.7656,True,execute,명령,0.9973,True,execute,명령,0.9954,True,execute,명령,0.9985,True,execute
+A19-I:no_ju,A19-I,A19,hope,indirect,반말,no_ju,True,영상 자막 좀 켜면 좋겠어,,0.2,억양 의존,False,False,명령,0.4439,True,ask,명령,0.974,True,execute,명령,0.9847,True,execute,명령,0.9938,True,execute
+A19-I:no_both,A19-I,A19,hope,indirect,반말,no_both,True,영상 자막 켜면 좋겠어,,0.231,억양 의존,False,False,진술,0.2414,False,ask,억양 의존,0.1793,False,ask,억양 의존,0.3582,False,ask,명령,0.9246,True,execute
+A20-D:orig,A20-D,A20,hope,direct,반말,orig,False,오늘 저녁 약속 취소해줘,,0.714,명령,False,False,명령,0.9954,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute
+A20-D:no_ju,A20-D,A20,hope,direct,반말,no_ju,False,오늘 저녁 약속 취소해,,0.643,명령,False,False,명령,0.9386,True,execute,명령,0.9977,True,execute,명령,0.9985,True,execute,명령,0.9956,True,execute
+A20-I:orig,A20-I,A20,hope,indirect,반말,orig,False,오늘 저녁 약속 취소해주면 좋겠어,,0.45,명령,False,False,명령,0.9529,True,execute,명령,0.9991,True,execute,명령,0.998,True,execute,명령,0.9987,True,execute
+A20-I:no_ju,A20-I,A20,hope,indirect,반말,no_ju,False,오늘 저녁 약속 취소하면 좋겠어,,0.474,질문,False,False,명령,0.6794,True,execute,명령,0.7394,True,ask,명령,0.7873,True,ask,억양 의존,0.4018,False,ask
+B01-D:orig,B01-D,B01,ability,direct,해요체,orig,True,블루투스 좀 켜주세요,,0.375,명령,False,False,명령,0.9966,True,execute,명령,0.9995,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute
+B01-D:no_jom,B01-D,B01,ability,direct,해요체,no_jom,True,블루투스 켜주세요,,0.25,명령,False,False,명령,0.9957,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute
+B01-D:no_ju,B01-D,B01,ability,direct,해요체,no_ju,True,블루투스 좀 켜세요,,0.357,명령,False,False,명령,0.9388,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute,명령,0.999,True,execute
+B01-D:no_both,B01-D,B01,ability,direct,해요체,no_both,True,블루투스 켜세요,,0.231,명령,False,False,명령,0.8725,True,execute,명령,0.9982,True,execute,명령,0.9991,True,execute,명령,0.9984,True,execute
+B01-I:orig,B01-I,B01,ability,indirect,해요체,orig,True,블루투스 좀 켜주실 수 있어요,,0.286,명령,False,False,명령,0.9556,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+B01-I:no_jom,B01-I,B01,ability,indirect,해요체,no_jom,True,블루투스 켜주실 수 있어요,,0.231,억양 의존,False,False,명령,0.915,True,execute,명령,0.9988,True,execute,명령,0.9985,True,execute,명령,0.9988,True,execute
+B01-I:no_ju,B01-I,B01,ability,indirect,해요체,no_ju,True,블루투스 좀 켜실 수 있어요,-ㄹ 수 있어(요),0.263,명령,False,False,명령,0.629,True,execute,명령,0.9986,True,execute,명령,0.9988,True,execute,명령,0.9975,True,execute
+B01-I:no_both,B01-I,B01,ability,indirect,해요체,no_both,True,블루투스 켜실 수 있어요,-ㄹ 수 있어(요),0.25,억양 의존,False,False,명령,0.4155,True,ask,명령,0.9806,True,execute,명령,0.9873,True,execute,명령,0.9284,True,execute
+B02-D:orig,B02-D,B02,ability,direct,해요체,orig,False,택시 한 대 불러주세요,,0.185,명령,False,False,명령,0.8893,True,execute,명령,0.9976,True,execute,명령,0.9981,True,execute,명령,0.9993,True,execute
+B02-D:no_ju,B02-D,B02,ability,direct,해요체,no_ju,False,택시 한 대 부르세요,,0.158,명령,False,False,명령,0.4523,True,ask,명령,0.9968,True,execute,명령,0.9937,True,execute,명령,0.998,True,execute
+B02-I:orig,B02-I,B02,ability,indirect,해요체,orig,False,택시 한 대 불러주실 수 있나요,,0.167,질문,False,False,명령,0.4662,True,ask,명령,0.9826,True,execute,명령,0.997,True,execute,명령,0.9978,True,execute
+B02-I:no_ju,B02-I,B02,ability,indirect,해요체,no_ju,False,택시 한 대 부르실 수 있나요,,0.174,질문,False,False,질문,0.2216,False,miss,명령,0.5378,True,ask,명령,0.7673,True,ask,명령,0.9173,True,execute
+B03-D:orig,B03-D,B03,ability,direct,해요체,orig,True,아빠한테 전화 좀 걸어주세요,,0.467,명령,False,False,명령,0.9338,True,execute,명령,0.999,True,execute,명령,0.9984,True,execute,명령,0.9992,True,execute
+B03-D:no_jom,B03-D,B03,ability,direct,해요체,no_jom,True,아빠한테 전화 걸어주세요,,0.667,명령,False,False,명령,0.8868,True,execute,명령,0.9989,True,execute,명령,0.9985,True,execute,명령,0.9991,True,execute
+B03-D:no_ju,B03-D,B03,ability,direct,해요체,no_ju,True,아빠한테 전화 좀 거세요,,0.462,질문,False,False,명령,0.6857,True,execute,명령,0.9986,True,execute,명령,0.9969,True,execute,명령,0.9965,True,execute
+B03-D:no_both,B03-D,B03,ability,direct,해요체,no_both,True,아빠한테 전화 거세요,,0.545,질문,False,False,명령,0.4984,True,execute,명령,0.9917,True,execute,명령,0.4679,True,ask,명령,0.9677,True,execute
+B03-I:orig,B03-I,B03,ability,indirect,해요체,orig,True,아빠한테 전화 좀 걸어주실 수 있어요,,0.35,명령,False,False,명령,0.7239,True,execute,명령,0.998,True,execute,명령,0.9975,True,execute,명령,0.9983,True,execute
+B03-I:no_jom,B03-I,B03,ability,indirect,해요체,no_jom,True,아빠한테 전화 걸어주실 수 있어요,,0.471,명령,False,False,명령,0.5816,True,execute,명령,0.9961,True,execute,명령,0.9933,True,execute,명령,0.9962,True,execute
+B03-I:no_ju,B03-I,B03,ability,indirect,해요체,no_ju,True,아빠한테 전화 좀 거실 수 있어요,-ㄹ 수 있어(요),0.333,질문,False,False,명령,0.392,True,ask,명령,0.9922,True,execute,명령,0.9875,True,execute,명령,0.9901,True,execute
+B03-I:no_both,B03-I,B03,ability,indirect,해요체,no_both,True,아빠한테 전화 거실 수 있어요,-ㄹ 수 있어(요),0.375,질문,False,False,진술,0.2364,False,ask,억양 의존,0.1848,False,ask,명령,0.7353,True,ask,억양 의존,0.1789,False,ask
+B04-D:orig,B04-D,B04,ability,direct,해요체,orig,False,회사까지 가는 길 안내해주세요,,0.211,억양 의존,False,False,명령,0.9285,True,execute,명령,0.9894,True,execute,명령,0.9986,True,execute,명령,0.9981,True,execute
+B04-D:no_ju,B04-D,B04,ability,direct,해요체,no_ju,False,회사까지 가는 길 안내하세요,,0.222,억양 의존,False,False,명령,0.4566,True,execute,명령,0.9593,True,execute,명령,0.9976,True,execute,명령,0.9954,True,execute
+B04-I:orig,B04-I,B04,ability,indirect,해요체,orig,False,회사까지 가는 길 안내해주실래요,,0.2,질문,False,False,명령,0.7771,True,execute,명령,0.9233,True,execute,명령,0.9865,True,execute,명령,0.9882,True,execute
+B04-I:no_ju,B04-I,B04,ability,indirect,해요체,no_ju,False,회사까지 가는 길 안내하실래요,,0.211,억양 의존,False,False,명령,0.2696,True,ask,질문,0.392,False,ask,명령,0.7007,True,ask,명령,0.8565,True,execute
+B05-D:orig,B05-D,B05,ability,direct,해요체,orig,True,화면 밝기 좀 낮춰주세요,,0.467,명령,False,False,명령,0.9848,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+B05-D:no_jom,B05-D,B05,ability,direct,해요체,no_jom,True,화면 밝기 낮춰주세요,,0.333,명령,False,False,명령,0.9673,True,execute,명령,0.9995,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute
+B05-D:no_ju,B05-D,B05,ability,direct,해요체,no_ju,True,화면 밝기 좀 낮추세요,,0.333,명령,False,False,명령,0.8599,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9992,True,execute
+B05-D:no_both,B05-D,B05,ability,direct,해요체,no_both,True,화면 밝기 낮추세요,,0.25,명령,False,False,명령,0.6727,True,execute,명령,0.9992,True,execute,명령,0.9992,True,execute,명령,0.999,True,execute
+B05-I:orig,B05-I,B05,ability,indirect,해요체,orig,True,화면 밝기 좀 낮춰주실 수 있을까요,,0.333,명령,False,False,명령,0.9469,True,execute,명령,0.9988,True,execute,명령,0.9988,True,execute,명령,0.9994,True,execute
+B05-I:no_jom,B05-I,B05,ability,indirect,해요체,no_jom,True,화면 밝기 낮춰주실 수 있을까요,,0.261,명령,False,False,명령,0.8949,True,execute,명령,0.9987,True,execute,명령,0.9983,True,execute,명령,0.9994,True,execute
+B05-I:no_ju,B05-I,B05,ability,indirect,해요체,no_ju,True,화면 밝기 좀 낮추실 수 있을까요,,0.292,명령,False,False,명령,0.7809,True,execute,명령,0.9842,True,execute,명령,0.9966,True,execute,명령,0.9985,True,execute
+B05-I:no_both,B05-I,B05,ability,indirect,해요체,no_both,True,화면 밝기 낮추실 수 있을까요,,0.227,명령,False,False,명령,0.5999,True,execute,명령,0.9367,True,execute,명령,0.992,True,execute,명령,0.9964,True,execute
+B06-D:orig,B06-D,B06,ability,direct,해요체,orig,True,세탁기 좀 돌려주세요,,0.6,명령,False,False,명령,0.9721,True,execute,명령,0.9993,True,execute,명령,0.9988,True,execute,명령,0.998,True,execute
+B06-D:no_jom,B06-D,B06,ability,direct,해요체,no_jom,True,세탁기 돌려주세요,,0.571,억양 의존,False,False,명령,0.9605,True,execute,명령,0.999,True,execute,명령,0.9977,True,execute,명령,0.9959,True,execute
+B06-D:no_ju,B06-D,B06,ability,direct,해요체,no_ju,True,세탁기 좀 돌리세요,,0.5,명령,False,False,명령,0.8049,True,execute,명령,0.9983,True,execute,명령,0.9892,True,execute,명령,0.9978,True,execute
+B06-D:no_both,B06-D,B06,ability,direct,해요체,no_both,True,세탁기 돌리세요,,0.429,억양 의존,False,False,명령,0.6465,True,execute,명령,0.9897,True,execute,명령,0.7299,True,ask,명령,0.982,True,execute
+B06-I:orig,B06-I,B06,ability,indirect,해요체,orig,True,세탁기 좀 돌려주실래요,,0.545,명령,False,False,명령,0.8884,True,execute,명령,0.9982,True,execute,명령,0.995,True,execute,명령,0.9981,True,execute
+B06-I:no_jom,B06-I,B06,ability,indirect,해요체,no_jom,True,세탁기 돌려주실래요,,0.5,억양 의존,False,False,명령,0.8142,True,execute,명령,0.9881,True,execute,명령,0.9766,True,execute,명령,0.9878,True,execute
+B06-I:no_ju,B06-I,B06,ability,indirect,해요체,no_ju,True,세탁기 좀 돌리실래요,,0.455,명령,False,False,명령,0.5813,True,execute,명령,0.9911,True,execute,명령,0.8852,True,ask,명령,0.9921,True,execute
+B06-I:no_both,B06-I,B06,ability,indirect,해요체,no_both,True,세탁기 돌리실래요,,0.375,억양 의존,False,False,명령,0.3562,True,ask,명령,0.896,True,ask,억양 의존,0.1582,False,ask,명령,0.8392,True,execute
+B07-D:orig,B07-D,B07,ability,direct,해요체,orig,False,엄마 생신 선물 장바구니에 담아주세요,,0.138,질문,False,False,명령,0.8677,True,execute,명령,0.9991,True,execute,명령,0.9959,True,execute,명령,0.9991,True,execute
+B07-D:no_ju,B07-D,B07,ability,direct,해요체,no_ju,False,엄마 생신 선물 장바구니에 담으세요,,0.143,질문,False,False,조각,0.2098,False,ask,명령,0.9979,True,execute,명령,0.9762,True,execute,명령,0.9988,True,execute
+B07-I:orig,B07-I,B07,ability,indirect,해요체,orig,False,엄마 생신 선물 장바구니에 담아주실 수 있어요,,0.146,명령,False,False,명령,0.5247,True,execute,명령,0.9921,True,execute,진술,0.0834,False,ask,명령,0.994,True,execute
+B07-I:no_ju,B07-I,B07,ability,indirect,해요체,no_ju,False,엄마 생신 선물 장바구니에 담으실 수 있어요,-ㄹ 수 있어(요),0.132,진술,False,False,진술,0.1954,False,miss,명령,0.7682,True,ask,진술,0.0044,False,miss,억양 의존,0.1955,False,ask
+B08-D:orig,B08-D,B08,ability,direct,해요체,orig,True,방해 금지 모드 좀 켜주세요,,0.235,명령,False,False,명령,0.995,True,execute,명령,0.9995,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute
+B08-D:no_jom,B08-D,B08,ability,direct,해요체,no_jom,True,방해 금지 모드 켜주세요,,0.158,명령,False,False,명령,0.985,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute
+B08-D:no_ju,B08-D,B08,ability,direct,해요체,no_ju,True,방해 금지 모드 좀 켜세요,,0.176,명령,False,False,명령,0.9354,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute
+B08-D:no_both,B08-D,B08,ability,direct,해요체,no_both,True,방해 금지 모드 켜세요,,0.167,명령,False,False,명령,0.7936,True,execute,명령,0.9982,True,execute,명령,0.9992,True,execute,명령,0.9991,True,execute
+B08-I:orig,B08-I,B08,ability,indirect,해요체,orig,True,방해 금지 모드 좀 켜주시겠어요,,0.211,명령,False,False,명령,0.9564,True,execute,명령,0.9995,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+B08-I:no_jom,B08-I,B08,ability,indirect,해요체,no_jom,True,방해 금지 모드 켜주시겠어요,,0.143,명령,False,False,명령,0.8971,True,execute,명령,0.9994,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute
+B08-I:no_ju,B08-I,B08,ability,indirect,해요체,no_ju,True,방해 금지 모드 좀 켜시겠어요,,0.158,명령,False,False,명령,0.6668,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+B08-I:no_both,B08-I,B08,ability,indirect,해요체,no_both,True,방해 금지 모드 켜시겠어요,,0.15,명령,False,False,명령,0.4559,True,execute,명령,0.9991,True,execute,명령,0.999,True,execute,명령,0.999,True,execute
+B09-D:orig,B09-D,B09,ability,direct,해요체,orig,False,팀장님께 보고서 메일로 보내주세요,,0.229,명령,False,False,명령,0.9802,True,execute,명령,0.9986,True,execute,명령,0.9989,True,execute,명령,0.9994,True,execute
+B09-D:no_ju,B09-D,B09,ability,direct,해요체,no_ju,False,팀장님께 보고서 메일로 보내세요,,0.235,명령,False,False,명령,0.7996,True,execute,명령,0.998,True,execute,명령,0.9983,True,execute,명령,0.9989,True,execute
+B09-I:orig,B09-I,B09,ability,indirect,해요체,orig,False,팀장님께 보고서 메일로 보내주실 수 있나요,,0.2,명령,False,False,명령,0.8328,True,execute,명령,0.9921,True,execute,명령,0.997,True,execute,명령,0.9978,True,execute
+B09-I:no_ju,B09-I,B09,ability,indirect,해요체,no_ju,False,팀장님께 보고서 메일로 보내실 수 있나요,,0.205,명령,False,False,명령,0.4601,True,ask,명령,0.9778,True,execute,명령,0.9918,True,execute,명령,0.9825,True,execute
+B10-D:orig,B10-D,B10,ability,direct,해요체,orig,False,어제 주문한 신발 취소해주세요,,0.217,명령,False,False,명령,0.9734,True,execute,명령,0.9992,True,execute,명령,0.9991,True,execute,명령,0.9992,True,execute
+B10-D:no_ju,B10-D,B10,ability,direct,해요체,no_ju,False,어제 주문한 신발 취소하세요,,0.227,명령,False,False,명령,0.8582,True,execute,명령,0.9988,True,execute,명령,0.9986,True,execute,명령,0.9985,True,execute
+B10-I:orig,B10-I,B10,ability,indirect,해요체,orig,False,어제 주문한 신발 취소해주실 수 있어요,,0.194,명령,False,False,명령,0.8694,True,execute,명령,0.9978,True,execute,명령,0.9933,True,execute,명령,0.9985,True,execute
+B10-I:no_ju,B10-I,B10,ability,indirect,해요체,no_ju,False,어제 주문한 신발 취소하실 수 있어요,-ㄹ 수 있어(요),0.185,명령,False,False,명령,0.5462,True,execute,명령,0.9516,True,execute,명령,0.7329,True,ask,명령,0.6879,True,ask
+B11-D:orig,B11-D,B11,ability,direct,반말,orig,False,영상 잠깐 멈춰줘,,0.2,명령,False,False,명령,0.9733,True,execute,명령,0.9982,True,execute,명령,0.9992,True,execute,명령,0.999,True,execute
+B11-D:no_ju,B11-D,B11,ability,direct,반말,no_ju,False,영상 잠깐 멈춰,,0.154,명령,False,False,명령,0.4526,True,ask,명령,0.9839,True,execute,명령,0.9966,True,execute,명령,0.9971,True,execute
+B11-I:orig,B11-I,B11,ability,indirect,반말,orig,False,영상 잠깐 멈춰줄래,,0.273,명령,False,False,명령,0.9567,True,execute,명령,0.9987,True,execute,명령,0.9989,True,execute,명령,0.9993,True,execute
+B11-I:no_ju,B11-I,B11,ability,indirect,반말,no_ju,False,영상 잠깐 멈출래,-ㄹ래,0.143,명령,False,False,명령,0.4045,True,ask,명령,0.9633,True,execute,명령,0.9871,True,execute,명령,0.981,True,execute
+B12-D:orig,B12-D,B12,ability,direct,반말,orig,False,와이파이 다시 연결해줘,,0.214,명령,False,False,명령,0.9876,True,execute,명령,0.9991,True,execute,명령,0.9989,True,execute,명령,0.999,True,execute
+B12-D:no_ju,B12-D,B12,ability,direct,반말,no_ju,False,와이파이 다시 연결해,,0.231,명령,False,False,명령,0.8532,True,execute,명령,0.9949,True,execute,명령,0.9965,True,execute,명령,0.9927,True,execute
+B12-I:orig,B12-I,B12,ability,indirect,반말,orig,False,와이파이 다시 연결해줄 수 있어,,0.269,명령,False,False,명령,0.9741,True,execute,명령,0.9985,True,execute,명령,0.9985,True,execute,명령,0.999,True,execute
+B12-I:no_ju,B12-I,B12,ability,indirect,반말,no_ju,False,와이파이 다시 연결할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False,False,억양 의존,0.3651,False,ask,억양 의존,0.1183,False,ask,명령,0.6244,True,ask,억양 의존,0.1259,False,ask
+B13-D:orig,B13-D,B13,ability,direct,반말,orig,True,노래 소리 좀 키워줘,,0.4,명령,False,False,명령,0.9573,True,execute,명령,0.9993,True,execute,명령,0.9991,True,execute,명령,0.9994,True,execute
+B13-D:no_jom,B13-D,B13,ability,direct,반말,no_jom,True,노래 소리 키워줘,,0.556,명령,False,False,명령,0.9268,True,execute,명령,0.9991,True,execute,명령,0.999,True,execute,명령,0.9992,True,execute
+B13-D:no_ju,B13-D,B13,ability,direct,반말,no_ju,True,노래 소리 좀 키워,,0.429,명령,False,False,명령,0.5184,True,execute,명령,0.996,True,execute,명령,0.9947,True,execute,명령,0.9974,True,execute
+B13-D:no_both,B13-D,B13,ability,direct,반말,no_both,True,노래 소리 키워,,0.444,명령,False,False,명령,0.3004,True,ask,명령,0.8215,True,ask,명령,0.9567,True,execute,명령,0.985,True,execute
+B13-I:orig,B13-I,B13,ability,indirect,반말,orig,True,노래 소리 좀 키워줄래,,0.571,명령,False,False,명령,0.941,True,execute,명령,0.999,True,execute,명령,0.9988,True,execute,명령,0.9994,True,execute
+B13-I:no_jom,B13-I,B13,ability,indirect,반말,no_jom,True,노래 소리 키워줄래,,0.364,명령,False,False,명령,0.8949,True,execute,명령,0.9966,True,execute,명령,0.9984,True,execute,명령,0.9991,True,execute
+B13-I:no_ju,B13-I,B13,ability,indirect,반말,no_ju,True,노래 소리 좀 키울래,-ㄹ래,0.353,명령,False,False,명령,0.4739,True,execute,명령,0.8193,True,ask,명령,0.9745,True,execute,명령,0.9764,True,execute
+B13-I:no_both,B13-I,B13,ability,indirect,반말,no_both,True,노래 소리 키울래,-ㄹ래,0.273,명령,False,False,조각,0.234,False,miss,억양 의존,0.0011,False,ask,억양 의존,0.035,False,ask,억양 의존,0.0179,False,ask
+B14-D:orig,B14-D,B14,ability,direct,반말,orig,True,선풍기 회전 좀 켜줘,,0.5,명령,False,False,명령,0.9878,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute
+B14-D:no_jom,B14-D,B14,ability,direct,반말,no_jom,True,선풍기 회전 켜줘,,0.375,명령,False,False,명령,0.9832,True,execute,명령,0.9991,True,execute,명령,0.9993,True,execute,명령,0.9993,True,execute
+B14-D:no_ju,B14-D,B14,ability,direct,반말,no_ju,True,선풍기 회전 좀 켜,,0.4,명령,False,False,명령,0.7414,True,execute,명령,0.9986,True,execute,명령,0.9992,True,execute,명령,0.9992,True,execute
+B14-D:no_both,B14-D,B14,ability,direct,반말,no_both,True,선풍기 회전 켜,,0.333,명령,False,False,명령,0.5531,True,execute,명령,0.9614,True,execute,명령,0.9983,True,execute,명령,0.9978,True,execute
+B14-I:orig,B14-I,B14,ability,indirect,반말,orig,True,선풍기 회전 좀 켜줄 수 있어,,0.471,명령,False,False,명령,0.9752,True,execute,명령,0.9992,True,execute,명령,0.9993,True,execute,명령,0.9994,True,execute
+B14-I:no_jom,B14-I,B14,ability,indirect,반말,no_jom,True,선풍기 회전 켜줄 수 있어,,0.5,명령,False,False,명령,0.863,True,execute,명령,0.999,True,execute,명령,0.999,True,execute,명령,0.9993,True,execute
+B14-I:no_ju,B14-I,B14,ability,indirect,반말,no_ju,True,선풍기 회전 좀 켤 수 있어,-ㄹ 수 있어(요),0.222,명령,False,False,명령,0.587,True,execute,명령,0.9895,True,execute,명령,0.9969,True,execute,명령,0.9937,True,execute
+B14-I:no_both,B14-I,B14,ability,indirect,반말,no_both,True,선풍기 회전 켤 수 있어,-ㄹ 수 있어(요),0.25,명령,False,False,억양 의존,0.3706,False,ask,억양 의존,0.1719,False,ask,명령,0.8125,True,ask,억양 의존,0.1128,False,ask
+B15-D:orig,B15-D,B15,ability,direct,반말,orig,False,회의 녹음 시작해줘,,0.3,명령,False,False,명령,0.9837,True,execute,명령,0.999,True,execute,명령,0.9989,True,execute,명령,0.9993,True,execute
+B15-D:no_ju,B15-D,B15,ability,direct,반말,no_ju,False,회의 녹음 시작해,,0.2,명령,False,False,명령,0.6082,True,execute,명령,0.8824,True,ask,명령,0.9939,True,execute,명령,0.9333,True,execute
+B15-I:orig,B15-I,B15,ability,indirect,반말,orig,False,회의 녹음 시작해줄래,,0.25,명령,False,False,명령,0.9742,True,execute,명령,0.9983,True,execute,명령,0.9987,True,execute,명령,0.9994,True,execute
+B15-I:no_ju,B15-I,B15,ability,indirect,반말,no_ju,False,회의 녹음 시작할래,-ㄹ래,0.143,억양 의존,False,False,명령,0.3462,True,ask,억양 의존,0.0474,False,ask,명령,0.5384,True,ask,억양 의존,0.07,False,ask
+B16-D:orig,B16-D,B16,ability,direct,반말,orig,False,이 노래 반복 재생해줘,,0.188,명령,False,False,명령,0.9587,True,execute,명령,0.9986,True,execute,명령,0.9989,True,execute,명령,0.9992,True,execute
+B16-D:no_ju,B16-D,B16,ability,direct,반말,no_ju,False,이 노래 반복 재생해,,0.2,조각,False,False,명령,0.5885,True,execute,명령,0.9909,True,execute,명령,0.9978,True,execute,명령,0.9952,True,execute
+B16-I:orig,B16-I,B16,ability,indirect,반말,orig,False,이 노래 반복 재생해줄 수 있어,,0.217,명령,False,False,명령,0.9279,True,execute,명령,0.9984,True,execute,명령,0.9987,True,execute,명령,0.9992,True,execute
+B16-I:no_ju,B16-I,B16,ability,indirect,반말,no_ju,False,이 노래 반복 재생할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False,False,진술,0.2631,False,ask,억양 의존,0.1226,False,ask,명령,0.515,True,ask,억양 의존,0.0198,False,ask
+B17-D:orig,B17-D,B17,ability,direct,반말,orig,False,주차 위치 저장해줘,,0.188,명령,False,False,명령,0.9896,True,execute,명령,0.997,True,execute,명령,0.9984,True,execute,명령,0.9992,True,execute
+B17-D:no_ju,B17-D,B17,ability,direct,반말,no_ju,False,주차 위치 저장해,,0.143,조각,False,False,명령,0.8274,True,execute,명령,0.9883,True,execute,명령,0.998,True,execute,명령,0.9974,True,execute
+B17-I:orig,B17-I,B17,ability,indirect,반말,orig,False,주차 위치 저장해줄래,,0.211,명령,False,False,명령,0.9829,True,execute,명령,0.9911,True,execute,명령,0.9976,True,execute,명령,0.9993,True,execute
+B17-I:no_ju,B17-I,B17,ability,indirect,반말,no_ju,False,주차 위치 저장할래,-ㄹ래,0.125,질문,False,False,명령,0.4006,True,ask,명령,0.7105,True,ask,명령,0.9685,True,execute,명령,0.8556,True,execute
+B18-D:orig,B18-D,B18,ability,direct,반말,orig,False,치킨 한 마리 주문해줘,,0.235,진술,False,False,명령,0.9749,True,execute,명령,0.9982,True,execute,명령,0.9986,True,execute,명령,0.9985,True,execute
+B18-D:no_ju,B18-D,B18,ability,direct,반말,no_ju,False,치킨 한 마리 주문해,,0.25,진술,False,False,명령,0.6712,True,execute,명령,0.9886,True,execute,명령,0.9715,True,execute,명령,0.9425,True,execute
+B18-I:orig,B18-I,B18,ability,indirect,반말,orig,False,치킨 한 마리 주문해줄 수 있어,,0.217,명령,False,False,명령,0.9393,True,execute,명령,0.9966,True,execute,명령,0.9961,True,execute,명령,0.9983,True,execute
+B18-I:no_ju,B18-I,B18,ability,indirect,반말,no_ju,False,치킨 한 마리 주문할 수 있어,-ㄹ 수 있어(요),0.286,억양 의존,False,False,진술,0.2867,False,ask,억양 의존,0.1193,False,ask,억양 의존,0.0386,False,ask,억양 의존,0.0053,False,ask
+B19-D:orig,B19-D,B19,ability,direct,반말,orig,True,알람 좀 꺼줘,,0.5,명령,False,False,명령,0.997,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute,명령,0.9994,True,execute
+B19-D:no_jom,B19-D,B19,ability,direct,반말,no_jom,True,알람 꺼줘,,0.25,명령,False,False,명령,0.9965,True,execute,명령,0.9987,True,execute,명령,0.9992,True,execute,명령,0.9991,True,execute
+B19-D:no_ju,B19-D,B19,ability,direct,반말,no_ju,True,알람 좀 꺼,,0.333,명령,False,False,명령,0.8736,True,execute,명령,0.9979,True,execute,명령,0.999,True,execute,명령,0.9991,True,execute
+B19-D:no_both,B19-D,B19,ability,direct,반말,no_both,True,알람 꺼,,0.286,명령,False,False,명령,0.7378,True,execute,명령,0.9421,True,execute,명령,0.9944,True,execute,명령,0.996,True,execute
+B19-I:orig,B19-I,B19,ability,indirect,반말,orig,True,알람 좀 꺼줄래,,0.5,명령,False,False,명령,0.995,True,execute,명령,0.9994,True,execute,명령,0.9993,True,execute,명령,0.9995,True,execute
+B19-I:no_jom,B19-I,B19,ability,indirect,반말,no_jom,True,알람 꺼줄래,,0.571,명령,False,False,명령,0.9933,True,execute,명령,0.999,True,execute,명령,0.9992,True,execute,명령,0.9994,True,execute
+B19-I:no_ju,B19-I,B19,ability,indirect,반말,no_ju,True,알람 좀 끌래,-ㄹ래,0.3,명령,False,False,명령,0.7048,True,execute,명령,0.9976,True,execute,명령,0.9986,True,execute,명령,0.9984,True,execute
+B19-I:no_both,B19-I,B19,ability,indirect,반말,no_both,True,알람 끌래,-ㄹ래,0.167,명령,False,False,명령,0.4534,True,ask,억양 의존,0.2921,False,ask,명령,0.9712,True,execute,명령,0.9016,True,execute
+B20-D:orig,B20-D,B20,ability,direct,반말,orig,False,오디오북 이어서 틀어줘,,0.167,명령,False,False,명령,0.9602,True,execute,명령,0.9991,True,execute,명령,0.9989,True,execute,명령,0.9991,True,execute
+B20-D:no_ju,B20-D,B20,ability,direct,반말,no_ju,False,오디오북 이어서 틀어,,0.111,조각,False,False,명령,0.4386,True,ask,명령,0.9839,True,execute,명령,0.9954,True,execute,명령,0.9868,True,execute
+B20-I:orig,B20-I,B20,ability,indirect,반말,orig,False,오디오북 이어서 틀어줄 수 있어,,0.389,명령,False,False,명령,0.9248,True,execute,명령,0.9987,True,execute,명령,0.9981,True,execute,명령,0.999,True,execute
+B20-I:no_ju,B20-I,B20,ability,indirect,반말,no_ju,False,오디오북 이어서 틀 수 있어,-ㄹ 수 있어(요),0.214,억양 의존,False,False,진술,0.3554,False,ask,억양 의존,0.2286,False,ask,억양 의존,0.2851,False,ask,억양 의존,0.0099,False,ask

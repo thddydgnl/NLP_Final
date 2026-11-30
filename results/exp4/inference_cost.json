@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "mean_ms": 1.3107575111789629,
+    "median_ms": 1.2969375020475127,
+    "p95_ms": 1.5495955511141801,
+    "sentences_per_second": 762.9176193699996,
+    "pass_means_ms": [
+      1.3252885940964916,
+      1.2926741569754086,
+      1.3107575111789629
+    ]
+  },
+  "full_s42": {
+    "mean_ms": 40.86839702796715,
+    "median_ms": 39.25477050506743,
+    "p95_ms": 48.64597259656875,
+    "sentences_per_second": 24.468784506416483,
+    "pass_means_ms": [
+      38.81748400295328,
+      40.86839702796715,
+      48.84697382969898
+    ]
+  },
+  "size": {
+    "baseline": {
+      "parameters": 873565,
+      "tfidf_vocabulary": 124794,
+      "file_mb": 7.199733734130859,
+      "kiwi_model_mb": 104.17023658752441
+    },
+    "full_s42": {
+      "parameters": 110622727,
+      "file_mb": 422.0146598815918
+    }
+  },
+  "environment": {
+    "cpu": "Apple M2",
+    "machine": "arm64",
+    "python": "3.13.18",
+    "torch": "2.11.0",
+    "torch_threads": 4,
+    "n": 1000,
+    "warmup": 50,
+    "repeats": 3,
+    "seed": 42
+  }
+}
