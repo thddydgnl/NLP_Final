@@ -8,7 +8,8 @@ Checks the design rules in docs/preregistration.md (section 7 and the change log
 - eojeol-count difference <= 2 inside a pair;
 - hope/ability pairs differ only in the request frame: the indirect sentence
   starts with the direct sentence minus its final '주세요'/'줘';
-- auxiliary 주- written attached to the verb (the 3i4K convention, about 94%);
+- auxiliary 주- written attached to the verb (the 3i4K convention: 91% of Kiwi 주/VX
+  tokens in official Train, see src/eda_request_forms.py);
 - no punctuation, no duplicates, gold labels consistent with the design;
 - no exact overlap with 3i4K and no near-duplicate of an official-Train
   sentence (character 3-gram Jaccard >= 0.8, the project's near-dup rule).
@@ -125,6 +126,7 @@ def main() -> None:
         "# 전이 평가 세트", "",
         f"원본: `{path.relative_to(ROOT)}`. 초안은 생성형 AI(Claude)가 작성했고, 작성자가 문장과 라벨을 검토해 확정한다. "
         "검수자 1명이 라벨 정의 안내문만 읽고 순서를 섞은 문장에 독립적으로 라벨을 붙인다(`src/make_reviewer_sheet.py`). "
+        "검수자에게는 정답이 없는 시트만 주고 저장소 권한은 주지 않는다. "
         "개정 내역은 [transfer_set_changes.md](transfer_set_changes.md)에 있다.", "",
         "## 자동 점검 결과", "",
         ("모든 규칙을 통과했다." if not problems else "\n".join(f"- {p}" for p in problems)), "",
@@ -136,13 +138,15 @@ def main() -> None:
         "문장마다 공식 Train에서 가장 가까운 문장과의 문자 3-gram 자카드 유사도다(`data/transfer/transfer_nearest.csv`).", "",
         md_table(["유형", "형태", "문장 수", "평균", "최댓값"], dist_rows), "",
         "## 라벨 기준", "",
-        "- 정답은 요청 여부로 매긴다. 직접 표현과 희망·가능 간접 표현은 '명령'(요청)이다. 3i4K 주석 지침은 '~해줄 수 있겠니' 같은 의문형 부탁을 "
+        "- 정답은 4분류(요청, 질문, 진술, 문맥 의존)로 매기고, 요청 여부는 '요청' 대 나머지로 계산한다. 요청은 3i4K의 명령에 해당한다. "
+        "직접 표현과 희망·가능 간접 표현은 요청이다. 3i4K 주석 지침은 '~해줄 수 있겠니' 같은 의문형 부탁을 "
         "요구에 포함하되 질문과의 경계는 주석자 재량에 맡기고, 청자의 행동을 일으키는 소망 표현은 요구에 넣을 수 있다고 본다.",
-        "- 3i4K 공식 Train에서 '-면 좋겠-'이 든 58문장은 진술 44, 명령 4로 주석돼 있고, '주다'가 함께 든 경우는 6문장뿐이다. "
-        "'-어 줄 수 있-'이 든 1,038문장은 명령 812, 질문 220이다. 희망 유형은 학습 데이터에 드문 표현이다.",
+        "- 3i4K 공식 Train에서 '면 좋겠'이 든 58문장은 진술 44, 수사명령 5, 명령 4, 억양 의존 3, 질문 2이고, 그중 보조용언 '주다'가 든 문장은 6개다. "
+        "'줄 수 있'이 든 1,038문장은 명령 812, 질문 220, 진술 4, 억양 의존 2다(집계와 정의: `results/eda/request_forms.md`). "
+        "희망 유형은 학습 데이터에 드문 표현이다.",
         "- 암시는 문맥 없이 요청인지 정할 수 없어 '문맥 의존'으로 두고 주 분석에서 뺀다. 3i4K 지침은 요구를 짐작할 수 있는 "
         "감정 표현 서술도 일단 '서술'로 분류하도록 권하므로, 지침 기준 라벨(guideline_intent)은 '진술'이다. "
-        "암시 간접 문장 20개 가운데 12개는 '-네(요)'로 끝나며, 이 어미는 3i4K에서 89~98%가 진술이다.",
+        "암시 간접 문장 20개 가운데 12개는 '-네(요)'로 끝나며, 공식 Train에서 마지막 어미가 '-네'인 문장의 90%, '-네요'인 문장의 98%가 진술이다.",
         "- 통제 문장은 요청이 아닌 진술과 의문사가 있는 정보 질문이다. 같은 생활 기기 어휘를 써서 내용어만으로는 요청과 구분되지 않게 했다.", "",
     ]
     for t in ("hope", "ability", "hint"):

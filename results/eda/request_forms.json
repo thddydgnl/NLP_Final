@@ -1,0 +1,79 @@
+{
+  "n_official_train": 55134,
+  "hope": {
+    "regex": "면 좋겠",
+    "n": 58,
+    "labels": {
+      "진술": 44,
+      "수사명령": 5,
+      "명령": 4,
+      "억양 의존": 3,
+      "질문": 2
+    }
+  },
+  "hope_with_juda": {
+    "regex": "(줬|주었|주셨|주시|주)(으)?면 좋겠",
+    "n": 6,
+    "labels": {
+      "진술": 3,
+      "명령": 2,
+      "질문": 1
+    }
+  },
+  "ability": {
+    "regex": "줄 수 있",
+    "n": 1038,
+    "labels": {
+      "명령": 812,
+      "질문": 220,
+      "진술": 4,
+      "억양 의존": 2
+    }
+  },
+  "polite_endings": {
+    "regex": "(요|니다|니까|시오)$",
+    "n": 8876,
+    "share": 0.161,
+    "labels": {
+      "진술": 5906,
+      "명령": 935,
+      "질문": 798,
+      "억양 의존": 669,
+      "수사명령": 401,
+      "수사의문": 148,
+      "조각": 19
+    }
+  },
+  "aux_ju": {
+    "definition": "Kiwi 주/VX; spaced if preceded by a space",
+    "tokens_attached": 11453,
+    "tokens_spaced": 1132,
+    "attached_share": 0.9101,
+    "sentences_with_attached": 11419,
+    "sentences_with_spaced": 1117
+  },
+  "ne_endings": {
+    "네": {
+      "n": 359,
+      "statement_share": 0.8969,
+      "labels": {
+        "진술": 322,
+        "질문": 13,
+        "수사의문": 12,
+        "조각": 5,
+        "수사명령": 4,
+        "명령": 2,
+        "억양 의존": 1
+      }
+    },
+    "네요": {
+      "n": 352,
+      "statement_share": 0.983,
+      "labels": {
+        "진술": 346,
+        "수사의문": 4,
+        "질문": 2
+      }
+    }
+  }
+}
