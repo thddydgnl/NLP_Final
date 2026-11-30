@@ -7,8 +7,12 @@ Usage:  python -I src/exp1_posthoc.py
    pre-registered 'content words' condition also drops auxiliaries (VX), affixes (XS*),
    copulas (VC*), determiners (MM) and others, so its gap mixes two factors; the
    remaining part of that gap is reported as well.
-2. Multinomial naive Bayes with alpha chosen on Validation (alpha = 1.0 never predicts
-   fragment or rhetorical command). Chosen and scored on the same Validation, so optimistic.
+2. Multinomial naive Bayes with alpha chosen on the selection half of Validation and scored
+   on the other half (results/exp3/val_halves.csv); alpha = 1.0 never predicts fragment or
+   rhetorical command.
+3. Intervals for hypothesis 1 from experiment 1's saved predictions: (a) the gap between the
+   lowest other condition and 'nouns only' (minimum taken inside each resample), (b) 'endings and
+   particles only' minus 'nouns only'.
 Same Pipeline (TF-IDF over token 1-2-grams) as experiment 1; paired bootstrap 1,000 (seed 42).
 Outputs: results/exp1/posthoc.json, results/exp1/posthoc.md
 """
@@ -18,6 +22,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.naive_bayes import MultinomialNB
@@ -63,19 +68,41 @@ def main() -> None:
     ci = lambda a: [float(np.percentile(a, 2.5)), float(np.percentile(a, 97.5))]  # noqa: E731
 
     d_all, d_tr = docs("morph_all", va), docs("morph_all", tr)
+    halves = pd.read_csv(RESULTS / "exp3" / "val_halves.csv").set_index("id").loc[va["id"], "half"].to_numpy()
+    sel, sco = halves == "A_select", halves == "B_score"
     nb = []
     for a in ALPHAS:
         pipe = Pipeline([("tfidf", vec()), ("clf", MultinomialNB(alpha=a))])
         pipe.fit(d_tr, y_tr)
         p = pipe.predict(d_all)
-        nb.append({"alpha": a, "macro_f1": macro_f1_from_counts(y_va, p), "predicted_per_class": np.bincount(p, minlength=7).tolist()})
-    best = max(nb, key=lambda r: r["macro_f1"])
+        nb.append({"alpha": a, "macro_f1_select_half": macro_f1_from_counts(y_va[sel], p[sel]),
+                   "macro_f1_score_half": macro_f1_from_counts(y_va[sco], p[sco]),
+                   "predicted_per_class": np.bincount(p, minlength=7).tolist()})
+    best = max(nb, key=lambda r: (r["macro_f1_select_half"], -r["alpha"]))
+    lr_score_half = macro_f1_from_counts(y_va[sco], preds["morph_all"][sco])
+
+    e1 = pd.read_csv(RESULTS / "exp1" / "val_predictions.csv").set_index("id").loc[va["id"]]
+    conds = ["whitespace", "morph_all", "nouns", "content", "function"]
+    pe = {c: e1[f"pred_LR:{c}"].to_numpy() for c in conds}
+    rng = np.random.default_rng(SEED)
+    h1a, h1b = np.empty(N_BOOT), np.empty(N_BOOT)
+    for b in range(N_BOOT):
+        idx = rng.integers(0, len(y_va), len(y_va))
+        m = {c: macro_f1_from_counts(y_va[idx], pe[c][idx]) for c in conds}
+        h1a[b] = min(m[c] for c in conds if c != "nouns") - m["nouns"]
+        h1b[b] = m["function"] - m["nouns"]
+    pt = {c: macro_f1_from_counts(y_va, pe[c]) for c in conds}
+    h1 = {"a_lowest_other_minus_nouns": {"point": min(pt[c] for c in conds if c != "nouns") - pt["nouns"], "ci95": ci(h1a),
+                                         "lowest_other": min((c for c in conds if c != "nouns"), key=pt.get)},
+          "b_function_minus_nouns": {"point": pt["function"] - pt["nouns"], "ci95": ci(h1b)}}
 
     res = {"stage": "post-hoc (after experiment 1), Validation only",
            "macro_f1": f1,
            "endings_particles_removed_minus_all": {"point": f1["no_endings_particles"] - f1["morph_all"], "ci95": ci(d_ej)},
            "content_minus_endings_particles_removed": {"point": f1["content"] - f1["no_endings_particles"], "ci95": ci(d_rest)},
-           "naive_bayes_alpha": nb, "naive_bayes_best_alpha": best["alpha"]}
+           "naive_bayes_alpha": nb, "naive_bayes_best_alpha": best["alpha"],
+           "naive_bayes_best_score_half": best["macro_f1_score_half"], "lr_morph_all_score_half": lr_score_half,
+           "hypothesis_1_intervals": h1}
     write_json(OUT / "posthoc.json", res)
     e, r = res["endings_particles_removed_minus_all"], res["content_minus_endings_particles_removed"]
     md = ["# 실험 1 사후 비교 (Validation, 기준선 선택에 쓰지 않음)", "",
@@ -86,10 +113,17 @@ def main() -> None:
                                           ["내용어만(사전 등록)", f"{f1['content']:.3f}"]]), "",
           f"- 어미·조사를 뺀 효과: {e['point']:+.3f} [{e['ci95'][0]:+.3f}, {e['ci95'][1]:+.3f}] (연구 질문 1의 답)",
           f"- 그 밖의 품사(VX·XS·VC·MM 등)를 더 뺀 효과: {r['point']:+.3f} [{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", "",
+          "## 가설 1의 구간 (실험 1의 예측으로 계산)", "",
+          f"- (a) 다음으로 낮은 조건({h1['a_lowest_other_minus_nouns']['lowest_other']}) − 명사만: "
+          f"{h1['a_lowest_other_minus_nouns']['point']:+.3f} [{h1['a_lowest_other_minus_nouns']['ci95'][0]:+.3f}, {h1['a_lowest_other_minus_nouns']['ci95'][1]:+.3f}] "
+          "(재표본마다 명사만 외 네 조건의 최솟값과 비교)",
+          f"- (b) 어미·조사만 − 명사만: {h1['b_function_minus_nouns']['point']:+.3f} "
+          f"[{h1['b_function_minus_nouns']['ci95'][0]:+.3f}, {h1['b_function_minus_nouns']['ci95'][1]:+.3f}]", "",
           "## 나이브 베이즈의 alpha (형태소 전체)", "",
-          "Validation으로 고르고 Validation에서 잰 값이라 낙관적이다. 분류기 비교는 사전 등록한 기본 설정(alpha=1.0)끼리의 결과로 쓴다.", "",
-          md_table(["alpha", "macro-F1", "클래스별 예측 수 (" + ", ".join(LABEL_KO) + ")"],
-                   [[r_["alpha"], f"{r_['macro_f1']:.3f}", ", ".join(map(str, r_["predicted_per_class"]))] for r_ in nb]), ""]
+          "alpha는 Validation 앞 절반(실험 3과 같은 나눔)으로 고르고 뒤 절반에서 쟀다. 분류기 비교는 사전 등록한 기본 설정(alpha=1.0)끼리의 결과로 쓴다. "
+          f"고른 alpha는 {best['alpha']}이고, 뒤 절반 macro-F1은 나이브 베이즈 {best['macro_f1_score_half']:.3f}, 같은 절반의 로지스틱 회귀(형태소 전체) {lr_score_half:.3f}이다.", "",
+          md_table(["alpha", "앞 절반 macro-F1(선택)", "뒤 절반 macro-F1(보고)", "클래스별 예측 수 (" + ", ".join(LABEL_KO) + ")"],
+                   [[r_["alpha"], f"{r_['macro_f1_select_half']:.3f}", f"{r_['macro_f1_score_half']:.3f}", ", ".join(map(str, r_["predicted_per_class"]))] for r_ in nb]), ""]
     (OUT / "posthoc.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 

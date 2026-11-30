@@ -22,7 +22,8 @@
   "naive_bayes_alpha": [
     {
       "alpha": 0.001,
-      "macro_f1": 0.597481764958097,
+      "macro_f1_select_half": 0.6046035521116531,
+      "macro_f1_score_half": 0.5903362990984432,
       "predicted_per_class": [
         64,
         3419,
@@ -35,7 +36,8 @@
     },
     {
       "alpha": 0.003,
-      "macro_f1": 0.6091701306162772,
+      "macro_f1_select_half": 0.6181380740492208,
+      "macro_f1_score_half": 0.6000138735676925,
       "predicted_per_class": [
         69,
         3402,
@@ -48,7 +50,8 @@
     },
     {
       "alpha": 0.01,
-      "macro_f1": 0.6166978965251856,
+      "macro_f1_select_half": 0.6241067118991099,
+      "macro_f1_score_half": 0.6091217879899293,
       "predicted_per_class": [
         69,
         3401,
@@ -61,7 +64,8 @@
     },
     {
       "alpha": 0.03,
-      "macro_f1": 0.6042286117664865,
+      "macro_f1_select_half": 0.6054658726757202,
+      "macro_f1_score_half": 0.6027392284094677,
       "predicted_per_class": [
         59,
         3479,
@@ -74,7 +78,8 @@
     },
     {
       "alpha": 0.1,
-      "macro_f1": 0.5339826109660313,
+      "macro_f1_select_half": 0.5496698522301211,
+      "macro_f1_score_half": 0.5170131536767126,
       "predicted_per_class": [
         28,
         3650,
@@ -87,7 +92,8 @@
     },
     {
       "alpha": 0.3,
-      "macro_f1": 0.4369321535255585,
+      "macro_f1_select_half": 0.4430502923400986,
+      "macro_f1_score_half": 0.4306787791627588,
       "predicted_per_class": [
         8,
         3804,
@@ -100,7 +106,8 @@
     },
     {
       "alpha": 1.0,
-      "macro_f1": 0.3869681583499748,
+      "macro_f1_select_half": 0.3953252371913793,
+      "macro_f1_score_half": 0.37849510721312873,
       "predicted_per_class": [
         0,
         3939,
@@ -112,5 +119,24 @@
       ]
     }
   ],
-  "naive_bayes_best_alpha": 0.01
+  "naive_bayes_best_alpha": 0.01,
+  "naive_bayes_best_score_half": 0.6091217879899293,
+  "lr_morph_all_score_half": 0.7225608626621509,
+  "hypothesis_1_intervals": {
+    "a_lowest_other_minus_nouns": {
+      "point": 0.08491450695993491,
+      "ci95": [
+        0.06287546498493661,
+        0.10689987633669379
+      ],
+      "lowest_other": "whitespace"
+    },
+    "b_function_minus_nouns": {
+      "point": 0.175347043128875,
+      "ci95": [
+        0.1526919418633476,
+        0.19836067424343057
+      ]
+    }
+  }
 }
