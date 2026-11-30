@@ -1,0 +1,44 @@
+{
+  "halves_fingerprint": "97b61d0a460246a0",
+  "n_half_b": 3871,
+  "epochs_selected_on_half_a": {},
+  "curve": [
+    {
+      "condition": "1%",
+      "baseline_mean": 0.3434407289916343,
+      "baseline_sd": 0.006543517945739865,
+      "bert_mean": null,
+      "bert_sd": null,
+      "gap": null,
+      "n_bert_runs": 0
+    },
+    {
+      "condition": "10%",
+      "baseline_mean": 0.546899454727691,
+      "baseline_sd": 0.0063171047550689835,
+      "bert_mean": null,
+      "bert_sd": null,
+      "gap": null,
+      "n_bert_runs": 0
+    },
+    {
+      "condition": "100%",
+      "baseline_mean": 0.7225608626621508,
+      "baseline_sd": 0.0,
+      "bert_mean": null,
+      "bert_sd": null,
+      "gap": null,
+      "n_bert_runs": 0
+    },
+    {
+      "condition": "1% (3 에포크)",
+      "baseline_mean": 0.3434407289916343,
+      "baseline_sd": 0.006543517945739865,
+      "bert_mean": null,
+      "bert_sd": null,
+      "gap": null,
+      "n_bert_runs": 0
+    }
+  ],
+  "hypothesis_3": null
+}
